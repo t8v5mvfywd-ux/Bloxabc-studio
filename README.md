@@ -152,7 +152,7 @@ ffprobe -v error -show_entries format=duration -of default=nw=1:nk=1 "$BLOX_EP_D
 | --- | --- |
 | `id` | `ep-10` 처럼 편 번호. 파일명·링크 기록의 키 |
 | `title` | 업로드 제목 (이모지 포함, `| BloxABC #shorts` 로 끝) |
-| `series` | `Phonics Egg` / `Opposite Words` / `3-Second Riddle` / `3-Second Quiz` / `Colors` / `Coco's Silly Weekend` — 유튜브 재생목록과 1:1 |
+| `series` | `Phonics Egg` / `Opposite Words` / `3-Second Riddle` / `3-Second Quiz` / `Colors` / `Coco's Silly Weekend` / `Mystery Box` / `Count with Coco` — 유튜브 재생목록과 1:1 (사이트 연동: `Mystery Box` → `games/mystery-box.html`, `Count with Coco` → `games/count-with-coco.html`) |
 | `target_age` | `3-5` / `6-8` 등 |
 | `platforms` | `{"youtube": "08:00", "tiktok": "08:00", "instagram": "08:00"}` (KST 공개 시각) |
 | `status` | `idea` / `ready` / `scheduled` / `published` |

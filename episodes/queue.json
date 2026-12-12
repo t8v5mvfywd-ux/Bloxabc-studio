@@ -218,15 +218,15 @@
     },
     {
       "id": "ep-13",
-      "title": "1 2 3 Number Blocks! 🔢 Numbers #1 | BloxABC #shorts",
-      "series": "Numbers",
+      "title": "1 2 3 Count with Coco! 🔢 Count with Coco #1 | BloxABC #shorts",
+      "series": "Count with Coco",
       "target_age": "3-5",
       "platforms": { "youtube": "08:00", "tiktok": "08:00", "instagram": "08:00" },
       "status": "idea",
       "date": "2026-12-15",
-      "hook": "Badge `Numbers #1` + giant 1 2 3 blocks stacking. 「One, two, three!」",
+      "hook": "Badge `Count #1` + giant 1 2 3 Blox blocks stacking, Coco on top. 「One, two, three!」",
       "scenes": [
-        { "t": 0.0, "visual": "Blox Park, number blocks 1 2 3 on the grass", "caption": "1 2 3 🔢", "sfx": "whoosh + pop" },
+        { "t": 0.0, "visual": "Blox Park, three big Blox blocks with 1 2 3 painted on them, Coco sits on block 1", "caption": "1 2 3 🔢", "sfx": "whoosh + pop" },
         { "t": 4.0, "visual": "Bibo stacks one apple on block 1", "caption": "ONE 🍎", "sfx": "pop" },
         { "t": 9.0, "visual": "Bobi puts two balls on block 2, Coco bounces on them", "caption": "TWO ⚽⚽", "sfx": "boing x2" },
         { "t": 14.0, "visual": "Three ducks land on block 3, Coco counts along", "caption": "THREE 🦆🦆🦆", "sfx": "quack x3" }
@@ -237,8 +237,8 @@
         [9.20, "Two balls!"], [10.20, "Two!"], [11.20, "Coco! Careful!"],
         [14.20, "Three ducks!"], [15.20, "Three!"], [16.20, "One, two, three!"]
       ],
-      "cta": "Can you count to three? Comment 1-2-3! 👇 · Like & Follow · Next: Numbers #2",
-      "notes": "색깔·숫자 시리즈 첫 편 후보. 숫자 블록은 알록달록 원색으로."
+      "cta": "Count again with Coco on our site! (link in profile) · Like & Follow · Next: Count with Coco #2",
+      "notes": "Count with Coco 시리즈 첫 편 (12/13 정건 선택, Numbers에서 이름 변경). BBC Numberblocks와 헷갈리지 않게 'Number Blocks' 표현은 쓰지 않음. 숫자 블록은 알록달록 원색으로. 사이트 games/count-with-coco.html 1~3라운드가 이 편과 같은 사과·공·오리. 유튜브 아동용 쇼츠는 댓글이 막혀 있어 CTA는 사이트 안내로."
     },
     {
       "id": "ep-14",
@@ -263,6 +263,30 @@
       ],
       "cta": "Did you beat Bibo? Comment your speed! 👇 · Like & Follow · Next: Challenge #2",
       "notes": "참여형 포맷. 3배속 대사는 TTS로 자연스럽지 않으면 2배속까지만."
+    },
+    {
+      "id": "ep-15",
+      "title": "What's in the Box? 🎁 Mystery Box #1 | BloxABC #shorts",
+      "series": "Mystery Box",
+      "target_age": "3-5",
+      "platforms": { "youtube": "08:00", "tiktok": "08:00", "instagram": "08:00" },
+      "status": "idea",
+      "date": null,
+      "hook": "Badge `Mystery Box #1` + Coco shaking a big wrapped gift box. 「What's in the box?」",
+      "scenes": [
+        { "t": 0.0, "visual": "Blox House, a big red gift box with a yellow ribbon; Coco (small cream-and-yellow blocky puppy) shakes it, Bibo (boy, red cap, yellow t-shirt) and Bobi (girl, mint ribbon, pastel pink t-shirt) lean in", "caption": "What's in the box? 🎁", "sfx": "whoosh + egg tap ding" },
+        { "t": 4.0, "visual": "The box wobbles by itself; Bibo cups his ear; sound waves pop out of the box", "caption": "Listen! 👂", "sfx": "quack x2" },
+        { "t": 9.0, "visual": "A duck-shaped shadow shows on the box side; big 3-2-1 countdown; Bobi holds a finger to her lips", "caption": "3... 2... 1!", "sfx": "ding x3" },
+        { "t": 14.0, "visual": "The lid pops off, a yellow duck jumps out, Bibo's cap lifts, Bobi claps, Coco chases the duck", "caption": "DUCK! 🦆", "sfx": "pop + quack + sparkle" }
+      ],
+      "narration": [
+        [0.35, "What's in the box?"], [1.60, "Can you guess?"],
+        [4.20, "Listen!"], [5.20, "Quack, quack!"],
+        [9.20, "Look! A shadow!"], [10.40, "Three... two... one!"],
+        [14.20, "D-D-Duck!"], [15.30, "It's a duck!"], [16.30, "Quack!"]
+      ],
+      "cta": "Open Box #1 again on our site! (link in profile) · Like & Follow · Next: Mystery Box #2",
+      "notes": "Mystery Box 시리즈 첫 편 (12/13 정건 선택). 3~5세, 소리 힌트 → 그림자 힌트 → 3초 멈춤 → 단어 하나 공개. Ep 7 수수께끼(6~8세, 글 힌트)와 구분. 첫 프레임에 정답이 보이지 않게. 사이트 games/mystery-box.html의 Box #1(오리)·#2(소) 순서와 맞출 것. 유튜브 아동용 쇼츠는 댓글이 막혀 있어 CTA는 사이트 안내로. date는 편성 때 정함."
     }
   ]
 }
