@@ -27,6 +27,8 @@ images / videos (AI 생성) → 클립 4개 → build_base.sh → base.mp4 (19�
 이 저장소는 **Claude(맥북/로컬)** 와 **하피(자동 실행)** 가 같은 `main` 브랜치를 통해 이어서 일하는 구조입니다.
 서로의 작업은 커밋으로만 주고받고, 계정·비밀번호·실제 영상 파일은 저장소 밖(각자 로컬, 또는 하피의 볼트)에 둡니다.
 
+> 댓글·답글·카피·홍보글을 쓰거나 올릴 때는 모두 [`docs/community-guidelines.md`](docs/community-guidelines.md) 를 따릅니다.
+
 ### Claude (맥북/로컬 — 사람과 함께 하는 제작·개발)
 
 - `engine/` 렌더·자막·오디오·이펙트 코드 고도화 (`vlib.py`, `audiolib.py`, `segs.py`, `asr.py`)
@@ -114,6 +116,7 @@ examples/ep6-def-phonics/   기준 예제 (Ep 6 · D E F Phonics Egg #2)
   mix_audio.py              나레이션 + SFX + BGM 믹스 → mix_v2.wav
   ep6-upload-copy.md        3채널 업로드 문안(제목·설명·해시태그) 예시
 
+docs/community-guidelines.md 커뮤니티·홍보 활동 지침 (댓글·카피·홍보글 공통)
 episodes/queue.json         앞으로 만들 편성 큐 (스키마 + 예시)
 analytics/channel-status.md 채널 현황, 에피소드 로그, 반응 요약
 ```
