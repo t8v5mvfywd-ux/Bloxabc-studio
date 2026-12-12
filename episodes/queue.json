@@ -1,0 +1,268 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-13T07:20:00+09:00",
+  "updated_by": "hapi",
+  "brand": {
+    "channel": "BloxABC",
+    "handles": {
+      "youtube": "@bloxabc_kids",
+      "tiktok": "@bloxabc_kids",
+      "instagram": "@bloxabc_kids"
+    },
+    "youtube_channel_id": "UCjVpb0DmikMrMwCruIiKGAQ",
+    "site": "https://t8v5mvfywd-ux.github.io/",
+    "characters": {
+      "Bibo": "boy, red baseball cap, yellow t-shirt — reactions and hat-lift moments",
+      "Bobi": "girl, mint/lavender ribbon headband, pastel pink t-shirt — claps and explains",
+      "Coco": "small cream-and-yellow blocky puppy — mischief, gags, weekend episodes"
+    },
+    "settings": ["Blox House", "Blox Park"]
+  },
+  "spec": {
+    "resolution": "1080x1920",
+    "fps": 30,
+    "duration_s": 19.0,
+    "duration_range_s": [18.0, 19.0],
+    "loop": true,
+    "voice": "en-US-AnaNeural",
+    "voice_rate": "-8%",
+    "loudness_lufs": -14,
+    "bgm": "120BPM upbeat, ducked -11dB under narration",
+    "signature_sfx": "egg-tap ding within first 0.5s",
+    "ending_cta_s": 1.5,
+    "ending_notes": ["ding-dong! two-note sign-off at ~18.25s"]
+  },
+  "slots_kst": {
+    "youtube": ["08:00", "13:30", "19:30"],
+    "tiktok": ["08:00", "12:30", "17:00", "21:00"],
+    "instagram": ["08:00", "13:30", "19:30"]
+  },
+  "status_values": {
+    "idea": "제목·컨셉만 있는 후보. 하피는 손대지 않음",
+    "ready": "훅·장면·나레이션·CTA 확정. 하피가 제작 착수 가능",
+    "scheduled": "3채널 예약 업로드 완료",
+    "published": "공개 완료, links 기록됨"
+  },
+  "episodes": [
+    {
+      "id": "ep-06",
+      "title": "D E F Phonics Egg! 🥚 Phonics #2 | BloxABC #shorts",
+      "series": "Phonics Egg",
+      "target_age": "3-5",
+      "platforms": { "youtube": "08:00", "tiktok": "08:00", "instagram": "08:00" },
+      "status": "scheduled",
+      "date": "2026-12-13",
+      "hook": "Badge `Phonics #2` + big D E F letters. 「D, E, F! Phonics egg time!」",
+      "scenes": [
+        { "t": 0.0, "visual": "Blox Park, three big eggs in a row, Bibo points, Bobi claps, Coco sniffs", "caption": "D E F + Egg time! 🥚", "sfx": "whoosh + egg tap ding" },
+        { "t": 4.0, "visual": "D egg cracks open: a puppy twin of Coco pops out", "caption": "DOG", "sfx": "crack + pop" },
+        { "t": 9.0, "visual": "E egg cracks open and there is an egg inside the egg", "caption": "EGG", "sfx": "crack + bloop" },
+        { "t": 14.0, "visual": "F egg turns into a frog and splashes everyone", "caption": "FROG", "sfx": "splash + boing" }
+      ],
+      "narration": [
+        [0.40, "D!"], [0.72, "E!"], [1.04, "F!"], [1.52, "D, E, F! Phonics egg time!"],
+        [4.20, "D! D!"], [4.56, "D!"], [4.92, "Dog!"], [5.95, "D is for dog!"], [8.10, "Not you, Coco!"],
+        [9.18, "E! E!"], [9.54, "E!"], [9.90, "Egg!"], [11.05, "E is for egg!"], [13.10, "Another egg?"],
+        [14.18, "F! F!"], [14.54, "F!"], [14.90, "Frog!"], [15.95, "F is for frog!"]
+      ],
+      "cta": "Like & Follow to get smarter! 🧠 · Which egg? Comment! 👇 · Next: G H I",
+      "notes": "19.0s, -14.0 LUFS. 12/13 08:00 3채널 예약. 하피가 제작.",
+      "links": { "youtube": "https://youtube.com/shorts/zGRYMCWM3yg" }
+    },
+    {
+      "id": "ep-07",
+      "title": "What Am I? 🎁 Santa's Gift Box Riddle! | 3-Second Riddle #1 | BloxABC #shorts",
+      "series": "3-Second Riddle",
+      "target_age": "6-8",
+      "platforms": { "youtube": "13:30", "tiktok": "12:30", "instagram": "13:30" },
+      "status": "scheduled",
+      "date": "2026-12-13",
+      "hook": "Badge `Riddle #1` + shaking Santa gift box. 「Three clues. Three seconds. What am I?」",
+      "scenes": [
+        { "t": 0.0, "visual": "Blox House winter, wrapped gift box shaking on the table, Coco eyeing it", "caption": "What am I? 🎁", "sfx": "whoosh + sparkle" },
+        { "t": 4.0, "visual": "Clue 1: a carrot, a scarf and two coal buttons appear", "caption": "1. Carrot nose", "sfx": "pop" },
+        { "t": 9.0, "visual": "Clue 2: three big countdown numbers 3-2-1 over the box", "caption": "2. Three... two... one!", "sfx": "ding per count" },
+        { "t": 14.0, "visual": "Box opens, a tiny snowman pops out and Coco steals the carrot", "caption": "A SNOWMAN! ⛄", "sfx": "crack + giggle" }
+      ],
+      "narration": [
+        [0.35, "Three clues!"], [1.10, "Three seconds!"], [1.85, "What am I?"],
+        [4.20, "Carrot nose!"], [5.10, "Coal buttons!"], [6.00, "And a scarf!"],
+        [9.20, "Three..."], [9.90, "two..."], [10.50, "one!"],
+        [14.20, "A snowman!"], [15.10, "Coco! Not the carrot!"]
+      ],
+      "cta": "Did you get it? Comment YES! 👇 · Like & Follow · Next: What Am I? #2",
+      "notes": "19.0s. 12/13 유튜브 13:30 · 틱톡 12:30 예약 완료, 인스타 릴스 진행.",
+      "links": {}
+    },
+    {
+      "id": "ep-08",
+      "title": "G H I Phonics Egg! 🥚 Phonics #3 | BloxABC #shorts",
+      "series": "Phonics Egg",
+      "target_age": "3-5",
+      "platforms": { "youtube": "19:30", "tiktok": "17:00", "instagram": "19:30" },
+      "status": "scheduled",
+      "date": "2026-12-13",
+      "hook": "Badge `Phonics #3` + G H I letters in the snow. 「G, H, I! Snowy phonics egg time!」",
+      "scenes": [
+        { "t": 0.0, "visual": "Blox House in the snow, three eggs under the Christmas tree", "caption": "G H I + Egg time! 🥚❄️", "sfx": "whoosh + egg tap ding" },
+        { "t": 4.0, "visual": "G egg opens into a wrapped gift box", "caption": "GIFT 🎁", "sfx": "crack + pop" },
+        { "t": 9.0, "visual": "H egg gives Coco a Santa hat that falls over its eyes", "caption": "HAT 🎅", "sfx": "boing + giggle" },
+        { "t": 14.0, "visual": "I egg becomes a small igloo; Coco squeezes in, almost fits", "caption": "IGLOO 🧊", "sfx": "splash + pop" }
+      ],
+      "narration": [
+        [0.40, "G!"], [0.72, "H!"], [1.04, "I!"], [1.52, "Snowy phonics egg time!"],
+        [4.20, "G! G!"], [4.56, "G!"], [4.92, "Gift!"], [5.95, "G is for gift!"], [8.10, "For me? Thanks, Coco!"],
+        [9.18, "H! H!"], [9.54, "H!"], [9.90, "Hat!"], [11.05, "H is for hat!"], [13.10, "Coco! You can't see!"],
+        [14.18, "I! I!"], [14.54, "I!"], [14.90, "Igloo!"], [15.95, "I is for igloo!"]
+      ],
+      "cta": "Like & Follow to get smarter! 🧠 · Which one made Coco silliest? Comment! 👇 · Next: J K L",
+      "notes": "19.0s, -13.8 LUFS. 12/13 유튜브 19:30 · 틱톡 17:00 예약, 인스타 릴스 진행.",
+      "links": {}
+    },
+    {
+      "id": "ep-09",
+      "title": "RED BLUE YELLOW 🎨 Colors #1 | BloxABC #shorts",
+      "series": "Colors",
+      "target_age": "3-5",
+      "platforms": { "tiktok": "21:00" },
+      "status": "scheduled",
+      "date": "2026-12-13",
+      "hook": "Badge `Colors #1` + three paint buckets. 「Red! Blue! Yellow!」",
+      "scenes": [
+        { "t": 0.0, "visual": "Blox Park, red/blue/yellow paint buckets, Coco sniffs the yellow one", "caption": "RED BLUE YELLOW 🎨", "sfx": "whoosh + pop" },
+        { "t": 4.0, "visual": "Coco pops out of the red bucket covered in red paint, red ball bouncing", "caption": "RED 🔴", "sfx": "pop + boing" },
+        { "t": 9.0, "visual": "Blue balloon lifts Coco off the ground by its tangled string", "caption": "BLUE 🔵", "sfx": "whoosh + squeak" },
+        { "t": 14.0, "visual": "Yellow rubber duck in the yellow bucket, Coco's face painted yellow", "caption": "YELLOW 🟡", "sfx": "splash + giggle" }
+      ],
+      "narration": [
+        [0.40, "Red!"], [0.80, "Blue!"], [1.20, "Yellow!"], [1.70, "Let's paint with Coco!"],
+        [4.20, "Red! Red!"], [4.90, "Red ball!"], [5.80, "Coco is red!"],
+        [9.20, "Blue! Blue!"], [9.90, "Blue balloon!"], [10.90, "Coco is flying!"],
+        [14.20, "Yellow! Yellow!"], [14.90, "Yellow duck!"], [15.90, "Coco is yellow!"]
+      ],
+      "cta": "Which color is your favorite? Comment! 👇 · Like & Follow · Next: Green Orange Purple",
+      "notes": "틱톡 21:00 전용. 12/13 하피가 제작.",
+      "links": {}
+    },
+    {
+      "id": "ep-10",
+      "title": "Find the Odd One! 🔍 3-Second Quiz #1 | BloxABC #shorts",
+      "series": "3-Second Quiz",
+      "target_age": "6-8",
+      "platforms": { "youtube": "08:00", "tiktok": "08:00", "instagram": "08:00" },
+      "status": "ready",
+      "date": "2026-12-14",
+      "hook": "Badge `Quiz #1`. Three big blocks on screen, one is clearly different. 「One of these is NOT like the others!」",
+      "scenes": [
+        { "t": 0.0, "visual": "Blox Park, Bibo holds up three floating cards: 🍎 🍎 🍌", "caption": "Find the odd one! 🔍", "sfx": "whoosh + egg tap ding" },
+        { "t": 4.0, "visual": "Countdown 3-2-1 over the three fruit cards, Coco tilts its head", "caption": "🍎 🍎 🍌 — 3... 2... 1!", "sfx": "ding x3" },
+        { "t": 9.0, "visual": "Banana card jumps out and spins, Bibo lifts his cap, Bobi claps", "caption": "The BANANA! 🍌", "sfx": "pop + sparkle" },
+        { "t": 14.0, "visual": "Round 2 flash card set: 🐶 🐶 🐱 with a fast 3s reveal", "caption": "Bonus: 🐶 🐶 🐱", "sfx": "whoosh + ding" }
+      ],
+      "narration": [
+        [0.35, "One of these is not like the others!"], [1.60, "Find the odd one!"],
+        [4.20, "Three..."], [4.80, "two..."], [5.40, "one!"],
+        [9.20, "The banana!"], [10.10, "Both apples are red!"],
+        [14.20, "Bonus round!"], [15.00, "Dog, dog... cat!"], [16.20, "Got it?"]
+      ],
+      "cta": "Did you get both? Comment YES! 👇 · Like & Follow · Next: 3-Second Quiz #2",
+      "notes": "6~8세 첫 퀴즈 편. 첫 프레임에 정답이 보이지 않게 카드 순서를 섞을 것. 보너스 라운드는 3초 안에 끝나야 함."
+    },
+    {
+      "id": "ep-11",
+      "title": "J K L Phonics Egg! 🥚 Phonics #4 | BloxABC #shorts",
+      "series": "Phonics Egg",
+      "target_age": "3-5",
+      "platforms": { "youtube": "13:30", "tiktok": "12:30", "instagram": "13:30" },
+      "status": "ready",
+      "date": "2026-12-14",
+      "hook": "Badge `Phonics #4` + J K L letters on three eggs. 「J, K, L! Phonics egg time!」",
+      "scenes": [
+        { "t": 0.0, "visual": "Blox House kitchen, three eggs on the table, Bobi pours juice", "caption": "J K L + Egg time! 🥚", "sfx": "whoosh + egg tap ding" },
+        { "t": 4.0, "visual": "J egg opens into a glass of orange juice, Coco slurps it", "caption": "JUICE 🧃", "sfx": "crack + splash" },
+        { "t": 9.0, "visual": "K egg becomes a red kite that lifts Bobi's ribbon", "caption": "KITE 🪁", "sfx": "whoosh + squeak" },
+        { "t": 14.0, "visual": "L egg becomes a friendly block lion with a big mane, Coco roars along", "caption": "LION 🦁", "sfx": "pop + tiny roar" }
+      ],
+      "narration": [
+        [0.40, "J!"], [0.72, "K!"], [1.04, "L!"], [1.52, "J, K, L! Phonics egg time!"],
+        [4.20, "J! J!"], [4.56, "J!"], [4.92, "Juice!"], [5.95, "J is for juice!"], [8.10, "Coco! That's mine!"],
+        [9.18, "K! K!"], [9.54, "K!"], [9.90, "Kite!"], [11.05, "K is for kite!"], [13.10, "Up, up, up!"],
+        [14.18, "L! L!"], [14.54, "L!"], [14.90, "Lion!"], [15.95, "L is for lion!"]
+      ],
+      "cta": "Like & Follow to get smarter! 🧠 · Which one did Coco steal? Comment! 👇 · Next: M N O",
+      "notes": "Phonics Egg 다섯 번째 알파벳 묶음. J 소리는 'ㅈ'보다 'dʒ'로 또렷하게."
+    },
+    {
+      "id": "ep-12",
+      "title": "Coco's Silly Weekend! 🧢 Where's Bibo's Hat? | BloxABC #shorts",
+      "series": "Coco's Silly Weekend",
+      "target_age": "3-5",
+      "platforms": { "youtube": "19:30", "tiktok": "17:00", "instagram": "19:30" },
+      "status": "idea",
+      "date": "2026-12-14",
+      "hook": "Badge `Coco's Weekend` + Bibo looking around with no hat. 「Where is my hat?」",
+      "scenes": [
+        { "t": 0.0, "visual": "Blox House living room, Bibo pats his head — the red cap is gone", "caption": "Where's my hat? 🧢", "sfx": "whoosh + pop" },
+        { "t": 4.0, "visual": "Bobi searches the sofa, Bibo checks the toy box, both shrug", "caption": "Not here... not here!", "sfx": "pop x2" },
+        { "t": 9.0, "visual": "Coco waddles by wearing the red cap pulled over its eyes", "caption": "Coco?! 🐶", "sfx": "giggle + boing" },
+        { "t": 14.0, "visual": "Coco runs off with the cap, Bibo chases, Bobi laughs", "caption": "COME BACK! 🏃", "sfx": "whoosh + squeak" }
+      ],
+      "narration": [
+        [0.35, "Where is my hat?"], [1.30, "Not on the sofa!"], [2.30, "Not in the toy box!"],
+        [4.20, "Hmm..."], [5.00, "Bobi, do you see it?"], [6.20, "No!"],
+        [9.20, "Coco!"], [10.00, "That's my hat!"], [11.00, "Coco can't see!"],
+        [14.20, "Come back, Coco!"], [15.30, "Silly Coco!"]
+      ],
+      "cta": "Silly Coco! 🐶 Comment where you think the hat is! 👇 · Like & Follow · Next: Coco's Weekend #2",
+      "notes": "주말 편(토·일 최소 1편). 시리즈 배지는 `Coco's Weekend`. 대사는 짧게, 코코 동작 위주."
+    },
+    {
+      "id": "ep-13",
+      "title": "1 2 3 Number Blocks! 🔢 Numbers #1 | BloxABC #shorts",
+      "series": "Numbers",
+      "target_age": "3-5",
+      "platforms": { "youtube": "08:00", "tiktok": "08:00", "instagram": "08:00" },
+      "status": "idea",
+      "date": "2026-12-15",
+      "hook": "Badge `Numbers #1` + giant 1 2 3 blocks stacking. 「One, two, three!」",
+      "scenes": [
+        { "t": 0.0, "visual": "Blox Park, number blocks 1 2 3 on the grass", "caption": "1 2 3 🔢", "sfx": "whoosh + pop" },
+        { "t": 4.0, "visual": "Bibo stacks one apple on block 1", "caption": "ONE 🍎", "sfx": "pop" },
+        { "t": 9.0, "visual": "Bobi puts two balls on block 2, Coco bounces on them", "caption": "TWO ⚽⚽", "sfx": "boing x2" },
+        { "t": 14.0, "visual": "Three ducks land on block 3, Coco counts along", "caption": "THREE 🦆🦆🦆", "sfx": "quack x3" }
+      ],
+      "narration": [
+        [0.40, "One!"], [0.80, "Two!"], [1.20, "Three!"], [1.70, "Count with us!"],
+        [4.20, "One apple!"], [5.20, "One!"],
+        [9.20, "Two balls!"], [10.20, "Two!"], [11.20, "Coco! Careful!"],
+        [14.20, "Three ducks!"], [15.20, "Three!"], [16.20, "One, two, three!"]
+      ],
+      "cta": "Can you count to three? Comment 1-2-3! 👇 · Like & Follow · Next: Numbers #2",
+      "notes": "색깔·숫자 시리즈 첫 편 후보. 숫자 블록은 알록달록 원색으로."
+    },
+    {
+      "id": "ep-14",
+      "title": "Can You Beat Bibo? ⚡ 3-Speed Challenge #1 | BloxABC #shorts",
+      "series": "Can You Beat Bibo?",
+      "target_age": "6-8",
+      "platforms": { "youtube": "13:30", "tiktok": "12:30", "instagram": "13:30" },
+      "status": "idea",
+      "date": "2026-12-15",
+      "hook": "Badge `Challenge #1` + speed meter 1x. 「Say it three times, faster each round!」",
+      "scenes": [
+        { "t": 0.0, "visual": "Blox Park, Bibo holding a speed meter at 1x", "caption": "Can you beat Bibo? ⚡", "sfx": "whoosh + ding" },
+        { "t": 4.0, "visual": "Round 1 slow: 'red lorry yellow lorry'", "caption": "1x 🐢", "sfx": "pop" },
+        { "t": 9.0, "visual": "Round 2 double speed, Bibo's cap shakes", "caption": "2x 🐰", "sfx": "bloop" },
+        { "t": 14.0, "visual": "Round 3 triple speed, Bibo tangles his tongue, Coco laughs", "caption": "3x 🚀", "sfx": "boing + giggle" }
+      ],
+      "narration": [
+        [0.35, "Can you beat Bibo?"], [1.40, "Three speeds!"], [2.20, "Ready?"],
+        [4.20, "Red lorry, yellow lorry!"],
+        [9.20, "Red lorry, yellow lorry, red lorry, yellow lorry!"],
+        [14.20, "Red lorry, yellow lorry, red lorry, yellow lorry, red lorry!"], [16.40, "Too fast!"]
+      ],
+      "cta": "Did you beat Bibo? Comment your speed! 👇 · Like & Follow · Next: Challenge #2",
+      "notes": "참여형 포맷. 3배속 대사는 TTS로 자연스럽지 않으면 2배속까지만."
+    }
+  ]
+}
