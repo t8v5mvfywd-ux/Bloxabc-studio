@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T07:20:00+09:00",
+  "updated_at": "2026-12-14T10:30:00+09:00",
   "updated_by": "hapi",
   "brand": {
     "channel": "BloxABC",
@@ -150,7 +150,7 @@
       "series": "3-Second Quiz",
       "target_age": "6-8",
       "platforms": { "youtube": "08:00", "tiktok": "08:00", "instagram": "08:00" },
-      "status": "ready",
+      "status": "scheduled",
       "date": "2026-12-14",
       "hook": "Badge `Quiz #1`. Three big blocks on screen, one is clearly different. 「One of these is NOT like the others!」",
       "scenes": [
@@ -166,7 +166,12 @@
         [14.20, "Bonus round!"], [15.00, "Dog, dog... cat!"], [16.20, "Got it?"]
       ],
       "cta": "Did you get both? Comment YES! 👇 · Like & Follow · Next: 3-Second Quiz #2",
-      "notes": "6~8세 첫 퀴즈 편. 첫 프레임에 정답이 보이지 않게 카드 순서를 섞을 것. 보너스 라운드는 3초 안에 끝나야 함."
+      "notes": "19.0s, -14.2 LUFS, TP -1.5. 12/14 유튜브 08:00 · 틱톡 08:00 · 인스타 08:00 예약 완료(하피 제작). 첫 프레임에는 '?' 카드 3장만 보이고 정답은 9초에 공개, 카드 순서는 사과-바나나-사과로 섞음. 보너스 라운드는 1.5초 안에 끝냄. 하피가 재생목록 `3-Second Quiz` 신규 생성.",
+      "links": {
+        "youtube": "https://youtube.com/shorts/UMOHjXTMtlc",
+        "tiktok": "12/14 08:00 예약 (공개 후 영상 ID 기록)",
+        "instagram": "12/14 08:00 예약 (릴스)"
+      }
     },
     {
       "id": "ep-11",
@@ -174,7 +179,7 @@
       "series": "Phonics Egg",
       "target_age": "3-5",
       "platforms": { "youtube": "13:30", "tiktok": "12:30", "instagram": "13:30" },
-      "status": "ready",
+      "status": "scheduled",
       "date": "2026-12-14",
       "hook": "Badge `Phonics #4` + J K L letters on three eggs. 「J, K, L! Phonics egg time!」",
       "scenes": [
@@ -190,7 +195,12 @@
         [14.18, "L! L!"], [14.54, "L!"], [14.90, "Lion!"], [15.95, "L is for lion!"]
       ],
       "cta": "Like & Follow to get smarter! 🧠 · Which one did Coco steal? Comment! 👇 · Next: M N O",
-      "notes": "Phonics Egg 다섯 번째 알파벳 묶음. J 소리는 'ㅈ'보다 'dʒ'로 또렷하게."
+      "notes": "19.0s, -14.5 LUFS, TP -1.4. 12/14 유튜브 13:30 · 틱톡 12:30 · 인스타 13:30 예약 완료(하피 제작). J 소리는 'dʒ'로 또렷하게, Coco가 주스를 훔치는 개그 유지. 'J, K, L! Phonics egg time!'이 4.2초로 길어 'Phonics egg time!'으로 줄여 훅 안에 맞춤.",
+      "links": {
+        "youtube": "https://youtube.com/shorts/_jT30B6BFXM",
+        "tiktok": "12/14 12:30 예약 (공개 후 영상 ID 기록)",
+        "instagram": "12/14 13:30 예약 (릴스)"
+      }
     },
     {
       "id": "ep-12",
