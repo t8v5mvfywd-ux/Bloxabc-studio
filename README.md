@@ -116,6 +116,7 @@ examples/ep6-def-phonics/   기준 예제 (Ep 6 · D E F Phonics Egg #2)
   mix_audio.py              나레이션 + SFX + BGM 믹스 → mix_v2.wav
   ep6-upload-copy.md        3채널 업로드 문안(제목·설명·해시태그) 예시
 
+examples/longform-compilation/ 롱폼 합본 빌더 — 쇼츠 9편 → 3분 16:9/9:16 + 썸네일
 docs/community-guidelines.md 커뮤니티·홍보 활동 지침 (댓글·카피·홍보글 공통)
 episodes/queue.json         앞으로 만들 편성 큐 (스키마 + 예시)
 analytics/channel-status.md 채널 현황, 에피소드 로그, 반응 요약

@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "kind": "longform-compilation",
+  "channel": "BloxABC",
+  "title_working": "Bibo, Bobi & Coco's Big English Compilation! | Opposites, Phonics & Colors (3 Mins)",
+  "built_at": "2026-12-14",
+  "built_by": "hapi",
+  "source_policy": "에피소드 쇼츠 mp4는 저장소에 넣지 않는다. media/ 에 두고 이 JSON의 file 이름으로 참조한다.",
+  "spec": {
+    "fps": 30,
+    "landscape": { "width": 1920, "height": 1080, "note": "YouTube 일반 롱폼용. Shorts 자동 분류를 피하려면 반드시 16:9." },
+    "portrait": { "width": 1080, "height": 1920, "note": "TikTok 롱폼(1분 이상 오리지널)용." },
+    "video_codec": "h264 high, yuv420p, crf 18, keyint 60",
+    "audio_codec": "aac-lc 48kHz stereo 192kbps",
+    "lufs_target": -14.0,
+    "true_peak_target_dbtp": -1.0,
+    "measured": { "duration_s": 184.5, "frames": 5535, "lufs": -14.04, "true_peak_dbtp": -0.89, "lra_lu": 2.8 }
+  },
+  "timing": {
+    "intro_s": 2.9,
+    "episode_s": 19.0,
+    "chapter_bumper_s": 0.8,
+    "outro_s": 4.2,
+    "total_s": 184.5
+  },
+  "transitions": {
+    "episode_out": "fade to white 0.25s",
+    "episode_in": "fade from white 0.12s",
+    "bumper_audio": "reverse whoosh + pop + ding on entry, whoosh + low ding on exit (no silent gap)"
+  },
+  "chapters": [
+    { "n": 1, "start": 2.9, "title": "BIG & SMALL", "series": "Opposite Words", "series_no": 1, "file": "roblox-english-ep1-big-small-v2.mp4" },
+    { "n": 2, "start": 22.7, "card_at": 21.9, "title": "HOT & COLD", "series": "Opposite Words", "series_no": 2, "file": "roblox-english-ep2-hot-cold.mp4" },
+    { "n": 3, "start": 42.5, "card_at": 41.7, "title": "UP & DOWN", "series": "Opposite Words", "series_no": 3, "file": "roblox-english-ep3-up-down.mp4" },
+    { "n": 4, "start": 62.3, "card_at": 61.5, "title": "A B C", "series": "Phonics Egg", "series_no": 1, "file": "roblox-english-ep4-abc-phonics.mp4", "words": ["APPLE", "BALL", "CAT"] },
+    { "n": 5, "start": 82.1, "card_at": 81.3, "title": "FAST & SLOW", "series": "Opposite Words", "series_no": 4, "file": "roblox-english-ep5-fast-slow.mp4" },
+    { "n": 6, "start": 101.9, "card_at": 101.1, "title": "D E F", "series": "Phonics Egg", "series_no": 2, "file": "roblox-english-ep6-def-phonics.mp4", "words": ["DOG", "EGG", "FROG"] },
+    { "n": 7, "start": 121.7, "card_at": 120.9, "title": "WHAT AM I?", "series": "3-Second Riddle", "series_no": 1, "file": "roblox-english-ep7-xmas-riddle.mp4", "answer": "SNOWMAN" },
+    { "n": 8, "start": 141.5, "card_at": 140.7, "title": "G H I", "series": "Phonics Egg", "series_no": 3, "file": "roblox-english-ep8-ghi-phonics.mp4", "words": ["GIFT", "HAT", "IGLOO"] },
+    { "n": 9, "start": 161.3, "card_at": 160.5, "title": "RED BLUE YELLOW", "series": "Colors", "series_no": 1, "file": "roblox-english-ep9-colors.mp4" }
+  ],
+  "outro_start": 180.3,
+  "outputs": {
+    "landscape": "out/bloxabc_compilation_landscape_raw.mp4",
+    "portrait": "out/bloxabc_compilation_portrait_raw.mp4",
+    "thumbnail": "thumbnail.png (1280x720)"
+  },
+  "delivered": {
+    "dir": "downloads/longform",
+    "landscape": "BloxABC_Big-English-Compilation_16x9_1080p.mp4",
+    "portrait": "BloxABC_Big-English-Compilation_9x16_1080x1920_tiktok.mp4",
+    "thumbnail_jpg": "BloxABC_Big-English-Compilation_thumbnail_1280x720.jpg"
+  },
+  "status": "built, not uploaded",
+  "notes": [
+    "업로드 전 확인: 유튜브는 16:9 파일 + 썸네일, 틱톡은 9:16 파일.",
+    "에피소드 자체 CTA(다음 편 예고)는 원본 그대로라 합본 순서와 다를 수 있다(예: Ep6 'Next: G H I' → 실제 다음 챕터는 Riddle). 필요하면 다음 합본 때 컷 조정."
+  ]
+}
