@@ -42,9 +42,12 @@ SCENES = {
     7: "snowy winter village at night, wooden log cabin with warm glowing windows, pine trees covered in snow, falling snow, deep blue sky",
     8: "snowy winter village at golden hour, wooden log cabin, snow covered pine trees, soft blue sky",
     9: "toy-block park with green grass, block trees, playground slide, balloons and paint buckets, blue sky",
+    11: "bright toy-block house kitchen, pastel block cabinets, a big window with blue sky, a kite and a toy lion nearby",
+    16: "snowy toy-block park, a friendly snowman, snow covered block trees, soft falling snow, pale blue winter sky",
 }
 
-JOBS = {n: [(f"s{i}", n) for i in (1, 2, 3, 4)] for n in range(1, 10)}
+EPS = list(range(1, 10)) + [11, 16]          # 11 = J K L, 16 = M N O (Phonics Egg A~O compilation)
+JOBS = {n: [(f"s{i}", n) for i in (1, 2, 3, 4)] for n in EPS}
 
 
 def gen(ep, shot, scene_ep):
@@ -67,7 +70,7 @@ def gen(ep, shot, scene_ep):
 
 if __name__ == "__main__":
     want = sys.argv[1:] or ["all"]
-    eps = list(range(1, 10)) if want[0] == "all" else [int(x) for x in want]
+    eps = EPS if want[0] == "all" else [int(x) for x in want]
     for ep in eps:
         for shot, scene_ep in JOBS[ep]:
             gen(ep, shot, scene_ep)

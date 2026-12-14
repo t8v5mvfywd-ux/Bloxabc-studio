@@ -14,6 +14,8 @@ env:
     BLOX_LF_DIR     work dir holding assets/, audio/ (default: .)
     BLOX_WIDE_DIR   dir holding plates/ (default: $BLOX_LF_DIR/wide)
     BLOX_FONT       Baloo2.ttf path (default: $BLOX_LF_DIR/assets/Baloo2.ttf)
+    BLOX_WIDE_CFG   compilation config json (default: wide.json next to this file)
+                    e.g. BLOX_WIDE_CFG=phonics_wide.json for the Phonics Egg A~O compilation
 """
 from __future__ import annotations
 
@@ -31,7 +33,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.environ.get("BLOX_LF_DIR", ".")
 WIDE = os.environ.get("BLOX_WIDE_DIR", os.path.join(ROOT, "wide"))
 FONT_PATH = os.environ.get("BLOX_FONT", os.path.join(ROOT, "assets", "Baloo2.ttf"))
-CFG = json.load(open(os.path.join(HERE, "wide.json"), encoding="utf-8"))
+CFG_PATH = os.environ.get("BLOX_WIDE_CFG", "wide.json")
+if not os.path.isabs(CFG_PATH):
+    CFG_PATH = os.path.join(HERE, CFG_PATH)
+CFG = json.load(open(CFG_PATH, encoding="utf-8"))
+OUT_STEM = CFG.get("output_stem", "bloxabc_compilation_wide")
 
 W, H, FPS = 1920, 1080, 30
 SS = 2                       # supersample factor for text sprites
@@ -319,7 +325,7 @@ def build_timeline():
     chs = CFG["chapters"]
     for i, ch in enumerate(chs):
         if i:
-            segs.append(dict(kind="card", ch=chs[i]["n"], dur=CARD_D))
+            segs.append(dict(kind="card", ch=chs[i]["n"], dur=chs[i].get("card_s", CARD_D)))
         segs.append(dict(kind="ep", n=ch["n"], dur=EP_D))
     segs.append(dict(kind="outro", dur=OUTRO_D))
     t = 0.0
@@ -470,19 +476,21 @@ _intro_cache = {}
 def intro_sprites():
     if _intro_cache:
         return _intro_cache
-    _intro_cache["l1"] = line_sprite([("BIBO, BOBI & COCO'S", 56, WHITE, col("coral"))])
-    _intro_cache["l2"] = line_sprite([("BIG ENGLISH", 176, col("yellow"), col("yellow"))])
-    _intro_cache["l3"] = line_sprite([("COMPILATION!", 150, col("coral"), col("coral"))])
-    _intro_cache["l4"] = line_sprite([("9 EPISODES", 40, WHITE, col("blue")),
-                                      ("·", 40, WHITE, col("blue")),
-                                      ("OPPOSITES", 40, WHITE, col("coral")),
-                                      ("·", 40, WHITE, col("blue")),
-                                      ("PHONICS", 40, WHITE, col("green")),
-                                      ("·", 40, WHITE, col("blue")),
-                                      ("RIDDLES", 40, WHITE, col("purple")),
-                                      ("·", 40, WHITE, col("blue")),
-                                      ("COLORS", 40, WHITE, col("orange"))],
-                                     chip=CREAM, pad=(40, 16), radius=40)
+    ic = CFG.get("intro", {})
+    l1 = ic.get("l1", ["BIBO, BOBI & COCO'S", "coral"])
+    l2 = ic.get("l2", ["BIG ENGLISH", "yellow"])
+    l3 = ic.get("l3", ["COMPILATION!", "coral"])
+    chips = ic.get("chips", [["9 EPISODES", "blue"], ["OPPOSITES", "coral"], ["PHONICS", "green"],
+                             ["RIDDLES", "purple"], ["COLORS", "orange"]])
+    _intro_cache["l1"] = line_sprite([(l1[0], 56, WHITE, col(l1[1]))])
+    _intro_cache["l2"] = line_sprite([(l2[0], 176, col(l2[1]), col(l2[1]))])
+    _intro_cache["l3"] = line_sprite([(l3[0], 150, col(l3[1]), col(l3[1]))])
+    parts = []
+    for i, (txt, c) in enumerate(chips):
+        if i:
+            parts.append(("·", 40, WHITE, col("blue")))
+        parts.append((txt, 40, WHITE, col(c)))
+    _intro_cache["l4"] = line_sprite(parts, chip=CREAM, pad=(40, 16), radius=40)
     _intro_cache["badge"] = badge_sprite("BloxABC  ·  KIDS ENGLISH", 38, col("coral"))
     return _intro_cache
 
@@ -515,18 +523,20 @@ _card_cache = {}
 def card_sprites(ch):
     if ch["n"] in _card_cache:
         return _card_cache[ch["n"]]
-    title = line_sprite([(ch["title"], 168, WHITE, col("blue"))])
-    label = badge_sprite(f"CHAPTER {ch['n']}  ·  {ch['series']}", 44, INK)
+    ttxt = ch.get("card_title", ch["title"])
+    title = line_sprite([(ttxt, 168, WHITE, col("blue"))])
+    label = badge_sprite(ch.get("card_label", f"CHAPTER {ch['n']}  ·  {ch['series']}"), 44, INK)
     fsz = 168
     while title.img.width > W * 0.86 and fsz > 90:
         fsz -= 8
-        title = line_sprite([(ch["title"], fsz, WHITE, col("blue"))])
+        title = line_sprite([(ttxt, fsz, WHITE, col("blue"))])
     _card_cache[ch["n"]] = (title, label)
     return _card_cache[ch["n"]]
 
 
 def card_frame(ch, t):
-    base = plate_frame(ch["plates"][0], zoom=1.02 + 0.05 * ease_in_out(t / CARD_D),
+    cd = ch.get("card_s", CARD_D)
+    base = plate_frame(ch["plates"][0], zoom=1.02 + 0.05 * ease_in_out(t / cd),
                        blur=7, darken=0.54)
     # soft vignette behind the title so the type always pops
     vig = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -537,10 +547,11 @@ def card_frame(ch, t):
     paste(base, label, W / 2, 356, s, a)
     s, a = pop(t, 0.04, 0.30)
     paste(base, title, W / 2, 540, s, a)
-    # 9 progress dots along the bottom
+    # one progress dot per chapter along the bottom
     d = ImageDraw.Draw(base, "RGBA")
-    for i in range(9):
-        cx = W / 2 + (i - 4) * 66
+    nch = len(CFG["chapters"])
+    for i in range(nch):
+        cx = W / 2 + (i - (nch - 1) / 2) * 66
         on = i + 1 == ch["n"]
         r = 14 if on else 10
         a2 = int(240 * clamp01((t - 0.08) / 0.16))
@@ -650,7 +661,7 @@ def outro_frame(t):
     paste(base, S["s"], W / 2, 396, s, a)
     for i, ch in enumerate(S["chips"]):
         s2, a2 = pop(t, 0.38 + i * 0.09, 0.30)
-        paste(base, ch, W / 2 + (i - 1.5) * 250, 520, s2, a2)
+        paste(base, ch, W / 2 + (i - (len(S["chips"]) - 1) / 2) * 250, 520, s2, a2)
     s, a = pop(t, 0.62, 0.34)
     paste(base, S["line"], W / 2, 640, s, a)
     s, a = pop(t, 0.74, 0.36)
@@ -658,7 +669,7 @@ def outro_frame(t):
           dy=4 * math.sin(2 * math.pi * 0.8 * max(0.0, t - 0.9)))
     s, a = pop(t, 0.90, 0.34)
     paste(base, S["site"], W / 2, 876, s, a)
-    tag, lock = chrome(CH[9])
+    tag, lock = chrome(CH[CFG["chapters"][-1]["n"]])
     paste(base, lock, W / 2, H - 44, 0.92, 0.95, anchor="bottom")
     return base
 
@@ -696,7 +707,7 @@ def stills(times):
 
 
 def video(out=None, f0=0, f1=None):
-    out = out or os.path.join(ROOT, "out", "picture_w.mp4")
+    out = out or os.path.join(ROOT, "out", CFG.get("picture", "picture_w.mp4"))
     os.makedirs(os.path.dirname(out), exist_ok=True)
     nframes = int(round(TOTAL * FPS))
     f1 = nframes if f1 is None else min(f1, nframes)
@@ -728,13 +739,13 @@ def measure_loudness(path):
 
 
 def mux():
-    pic = os.path.join(ROOT, "out", "picture_w.mp4")
-    src = os.path.join(ROOT, "audio", "mix_master.wav")
+    pic = os.path.join(ROOT, "out", CFG.get("picture", "picture_w.mp4"))
+    src = os.path.join(ROOT, "audio", CFG.get("audio_mix", "mix_master.wav"))
     m = measure_loudness(src)
     fn = (f"loudnorm=I=-14:TP=-1.0:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:"
           f"measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:"
           f"offset={m['target_offset']}:linear=true")
-    out = os.path.join(ROOT, "out", "bloxabc_compilation_wide_raw.mp4")
+    out = os.path.join(ROOT, "out", f"{OUT_STEM}_raw.mp4")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", pic, "-i", src,
                     "-map", "0:v:0", "-map", "1:a:0", "-c:v", "copy", "-af", fn,
                     "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
