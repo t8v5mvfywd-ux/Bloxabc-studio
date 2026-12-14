@@ -301,29 +301,13 @@
       ],
       "shots": [
         {
-          "kind": "line",
-          "sub": "PHONICS EGG #4",
-          "parts": [
-            [
-              "What's",
-              78,
-              "purple"
-            ],
-            [
-              "in",
-              78,
-              "purple"
-            ],
-            [
-              "the",
-              78,
-              "purple"
-            ],
-            [
-              "egg?",
-              92,
-              "orange"
-            ]
+          "kind": "letters",
+          "letters": "JKL",
+          "sub": "Egg time!",
+          "colors": [
+            "orange",
+            "red",
+            "yellow"
           ]
         },
         {
@@ -366,29 +350,13 @@
       ],
       "shots": [
         {
-          "kind": "line",
-          "sub": "PHONICS EGG #5",
-          "parts": [
-            [
-              "What's",
-              78,
-              "purple"
-            ],
-            [
-              "in",
-              78,
-              "purple"
-            ],
-            [
-              "the",
-              78,
-              "purple"
-            ],
-            [
-              "egg?",
-              92,
-              "orange"
-            ]
+          "kind": "letters",
+          "letters": "MNO",
+          "sub": "Egg time!",
+          "colors": [
+            "red",
+            "orange",
+            "purple"
           ]
         },
         {
@@ -601,29 +569,13 @@
       ],
       "shots": [
         {
-          "kind": "line",
-          "sub": "PHONICS EGG #4",
-          "parts": [
-            [
-              "What's",
-              78,
-              "purple"
-            ],
-            [
-              "in",
-              78,
-              "purple"
-            ],
-            [
-              "the",
-              78,
-              "purple"
-            ],
-            [
-              "egg?",
-              92,
-              "orange"
-            ]
+          "kind": "letters",
+          "letters": "JKL",
+          "sub": "Egg time!",
+          "colors": [
+            "orange",
+            "red",
+            "yellow"
           ]
         },
         {
@@ -667,29 +619,13 @@
       ],
       "shots": [
         {
-          "kind": "line",
-          "sub": "PHONICS EGG #5",
-          "parts": [
-            [
-              "What's",
-              78,
-              "purple"
-            ],
-            [
-              "in",
-              78,
-              "purple"
-            ],
-            [
-              "the",
-              78,
-              "purple"
-            ],
-            [
-              "egg?",
-              92,
-              "orange"
-            ]
+          "kind": "letters",
+          "letters": "MNO",
+          "sub": "Egg time!",
+          "colors": [
+            "red",
+            "orange",
+            "purple"
           ]
         },
         {
