@@ -97,6 +97,22 @@ python3 render_wide.py mux                         # 오디오 붙여 loudnorm 2
 | 라우드니스 | 통합 -14.04 LUFS · True Peak -0.89 dBTP · LRA 2.8 LU |
 | 무음 | -45dB 기준 0.35초 이상 무음 구간 없음 |
 
+## 설정 파일로 다른 합본 만들기 (2026-12-15 듀엣)
+
+`render_wide.py` 와 새 `build_audio_wide.py` 는 `BLOX_WIDE_CFG` 로 설정 JSON을 고릅니다(기본 `wide.json` = 합본 #1, 결과 동일).
+
+- `phonics_wide.json` — 합본 #2 **Phonics Egg A to O** (5편 × 2라운드, 3:26). 기획·문안: `docs/campaigns/longform-02-phonics-a-to-o.md`
+- 설정에서 바꿀 수 있는 것: `intro`(타이틀 3줄 + 칩), `outro`, 챕터별 `card_s`·`card_title`·`card_label`·`card_tts`(긴 범퍼 + 대사),
+  `file`(에피소드 mp4), `output_stem`·`picture`·`audio_mix`(출력 파일 이름)
+- 진행 점·아웃트로 칩 개수는 챕터·칩 수에 맞춰 자동 배치
+
+```bash
+export BLOX_WIDE_CFG=phonics_wide.json
+python3 build_audio_wide.py plan     # 타임라인 + 유튜브 챕터 출력
+python3 build_audio_wide.py          # audio/mix_phonics.wav
+python3 render_wide.py video && python3 render_wide.py mux
+```
+
 ## 가로 프레임 (v1 — 폐기: 좌우 패널)
 
 9:16 원본을 556×988로 줄여 가운데에 흰 매트와 그림자로 앉히고, 양옆 패널이 수업 자료 역할을 합니다.
