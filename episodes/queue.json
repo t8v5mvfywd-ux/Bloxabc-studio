@@ -209,13 +209,13 @@
       "target_age": "3-5",
       "platforms": { "youtube": "19:30", "tiktok": "17:00", "instagram": "19:30" },
       "status": "idea",
-      "date": "2026-12-14",
+      "date": "2026-12-19",
       "hook": "Badge `Coco's Weekend` + Bibo looking around with no hat. 「Where is my hat?」",
       "scenes": [
-        { "t": 0.0, "visual": "Blox House living room, Bibo pats his head — the red cap is gone", "caption": "Where's my hat? 🧢", "sfx": "whoosh + pop" },
-        { "t": 4.0, "visual": "Bobi searches the sofa, Bibo checks the toy box, both shrug", "caption": "Not here... not here!", "sfx": "pop x2" },
-        { "t": 9.0, "visual": "Coco waddles by wearing the red cap pulled over its eyes", "caption": "Coco?! 🐶", "sfx": "giggle + boing" },
-        { "t": 14.0, "visual": "Coco runs off with the cap, Bibo chases, Bobi laughs", "caption": "COME BACK! 🏃", "sfx": "whoosh + squeak" }
+        { "t": 0.0, "visual": "Roblox-style blocky characters: Bibo (boy, red baseball cap, yellow t-shirt), Bobi (girl, mint ribbon headband, pastel pink t-shirt), Coco (small cream-and-yellow blocky puppy). Blox House living room with a small Christmas tree; Bibo pats his bare head — his red cap is gone; Bobi and Coco look on", "caption": "Where's my hat? 🧢", "sfx": "whoosh + egg tap ding", "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 4s. Open mid-action: tight shot on Bibo's bare blocky head as his hand pats it twice, then quick pull-back to show the living room and the small Christmas tree; Bobi and Coco turn toward him. Camera: fast push-out, slight bounce." },
+        { "t": 4.0, "visual": "Roblox-style blocky characters: Bibo (boy, red baseball cap, yellow t-shirt), Bobi (girl, mint ribbon headband, pastel pink t-shirt), Coco (small cream-and-yellow blocky puppy). Bobi searches the sofa, Bibo checks the toy box, both shrug; Coco sneaks behind the tree", "caption": "Not here... not here!", "sfx": "pop x2", "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 5s. Bobi lifts sofa cushions, Bibo digs in the toy box and toys pop up; both turn to camera and shrug at the same time. Camera: whip-pan sofa to toy box, hold on the double shrug." },
+        { "t": 9.0, "visual": "Roblox-style blocky characters: Bibo (boy, red baseball cap, yellow t-shirt), Bobi (girl, mint ribbon headband, pastel pink t-shirt), Coco (small cream-and-yellow blocky puppy). Coco waddles out wearing Bibo's red cap pulled over its eyes and bumps into the tree", "caption": "Coco?! 🐶", "sfx": "giggle + boing", "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 5s. Behind the tree a red cap bobs; Coco waddles out with the cap over its eyes and bumps softly into the tree, ornaments jingle. Camera: low angle at puppy height, slow push-in on Coco." },
+        { "t": 14.0, "visual": "Roblox-style blocky characters: Bibo (boy, red baseball cap, yellow t-shirt), Bobi (girl, mint ribbon headband, pastel pink t-shirt), Coco (small cream-and-yellow blocky puppy). Coco runs off with the red cap, Bibo chases, Bobi laughs and claps", "caption": "COME BACK! 🏃", "sfx": "whoosh + squeak", "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 5s. Coco trots off in a little circle with the cap, Bibo chases, Bobi laughs and claps; end with Coco stopping beside Bibo's head in the same framing as the first shot (loop). Camera: follow-pan, then settle back to the opening close-up." }
       ],
       "narration": [
         [0.35, "Where is my hat?"], [1.30, "Not on the sofa!"], [2.30, "Not in the toy box!"],
@@ -223,8 +223,8 @@
         [9.20, "Coco!"], [10.00, "That's my hat!"], [11.00, "Coco can't see!"],
         [14.20, "Come back, Coco!"], [15.30, "Silly Coco!"]
       ],
-      "cta": "Silly Coco! 🐶 Comment where you think the hat is! 👇 · Like & Follow · Next: Coco's Weekend #2",
-      "notes": "주말 편(토·일 최소 1편). 시리즈 배지는 `Coco's Weekend`. 대사는 짧게, 코코 동작 위주."
+      "cta": "Like & Follow to get smarter! 🧠 · Silly Coco! Comment 🐶 if you laughed! 👇 · Next: Coco's Weekend #2",
+      "notes": "12/14 듀엣: 주말 편이라 날짜를 12/19(토)로 옮김. 장면마다 3인조 외형·첫 장면 알 소리·표준 CTA 추가. 주말 편(토·일 최소 1편). 시리즈 배지는 `Coco's Weekend`. 대사는 짧게, 코코 동작 위주."
     },
     {
       "id": "ep-13",
@@ -234,21 +234,22 @@
       "platforms": { "youtube": "08:00", "tiktok": "08:00", "instagram": "08:00" },
       "status": "idea",
       "date": "2026-12-15",
-      "hook": "Badge `Count #1` + giant 1 2 3 Blox blocks stacking, Coco on top. 「One, two, three!」",
+      "hook": "Badge `Count #1` + giant 1 2 3 Blox blocks, Coco on top. 「One, two, three! Count with us!」",
       "scenes": [
-        { "t": 0.0, "visual": "Blox Park, three big Blox blocks with 1 2 3 painted on them, Coco sits on block 1", "caption": "1 2 3 🔢", "sfx": "whoosh + pop" },
-        { "t": 4.0, "visual": "Bibo stacks one apple on block 1", "caption": "ONE 🍎", "sfx": "pop" },
-        { "t": 9.0, "visual": "Bobi puts two balls on block 2, Coco bounces on them", "caption": "TWO ⚽⚽", "sfx": "boing x2" },
-        { "t": 14.0, "visual": "Three ducks land on block 3, Coco counts along", "caption": "THREE 🦆🦆🦆", "sfx": "quack x3" }
+        { "t": 0.0, "visual": "Roblox-style blocky characters: Bibo (boy, red baseball cap, yellow t-shirt), Bobi (girl, mint ribbon headband, pastel pink t-shirt), Coco (small cream-and-yellow blocky puppy). Blox Park in light snow, three big glossy Blox blocks painted 1 2 3 in red, blue and yellow; Coco sits on block 1, Bibo and Bobi wave", "caption": "1 2 3 🔢", "sfx": "whoosh + egg tap ding", "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 4s. Open on three giant glossy number blocks 1, 2, 3 filling the frame as they drop into the snowy park one by one with a bounce; Coco lands on block 1; Bibo and Bobi wave. Camera: static wide, slight shake on each landing." },
+        { "t": 4.0, "visual": "Roblox-style blocky characters: Bibo (boy, red baseball cap, yellow t-shirt), Bobi (girl, mint ribbon headband, pastel pink t-shirt), Coco (small cream-and-yellow blocky puppy). Bibo puts one shiny red apple on block 1; Coco sniffs it", "caption": "ONE 🍎", "sfx": "pop", "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 5s. Bibo places one shiny red apple on block 1, Coco sniffs it and the apple wobbles. Camera: slow push-in on block 1 so the single apple fills the center." },
+        { "t": 9.0, "visual": "Roblox-style blocky characters: Bibo (boy, red baseball cap, yellow t-shirt), Bobi (girl, mint ribbon headband, pastel pink t-shirt), Coco (small cream-and-yellow blocky puppy). Bobi rolls two balls onto block 2; Coco bounces on them and wobbles", "caption": "TWO ⚽⚽", "sfx": "boing x2", "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 5s. Bobi rolls two bouncy balls onto block 2, Coco hops on them and wobbles side to side. Camera: medium shot, pan from block 1 to block 2, hold so both balls are clearly countable." },
+        { "t": 14.0, "visual": "Roblox-style blocky characters: Bibo (boy, red baseball cap, yellow t-shirt), Bobi (girl, mint ribbon headband, pastel pink t-shirt), Coco (small cream-and-yellow blocky puppy). Three yellow ducks waddle onto block 3, Coco quacks along, Bibo lifts his cap, Bobi claps, the numbers 1 2 3 glow", "caption": "THREE 🦆🦆🦆", "sfx": "quack x3 + sparkle", "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 5s. Three yellow ducks waddle onto block 3 one at a time, Coco quacks with each, Bibo lifts his cap, Bobi claps, numbers 1 2 3 glow in sequence; end on the same wide shot as the opening (loop). Camera: pan to block 3, then pull back to the full row." }
       ],
       "narration": [
-        [0.40, "One!"], [0.80, "Two!"], [1.20, "Three!"], [1.70, "Count with us!"],
-        [4.20, "One apple!"], [5.20, "One!"],
-        [9.20, "Two balls!"], [10.20, "Two!"], [11.20, "Coco! Careful!"],
-        [14.20, "Three ducks!"], [15.20, "Three!"], [16.20, "One, two, three!"]
+        [0.40, "One!"], [0.80, "Two!"], [1.20, "Three!"],
+        [1.70, "Count with us!"], [4.20, "One apple!"], [5.20, "One!"],
+        [6.40, "Coco, no!"], [9.20, "Two balls!"], [10.20, "One, two!"],
+        [11.40, "Coco! Careful!"], [14.20, "Three ducks!"], [15.20, "One, two, three!"],
+        [16.50, "Quack!"]
       ],
-      "cta": "Count again with Coco on our site! (link in profile) · Like & Follow · Next: Count with Coco #2",
-      "notes": "Count with Coco 시리즈 첫 편 (12/13 정건 선택, Numbers에서 이름 변경). BBC Numberblocks와 헷갈리지 않게 'Number Blocks' 표현은 쓰지 않음. 숫자 블록은 알록달록 원색으로. 사이트 games/count-with-coco.html 1~3라운드가 이 편과 같은 사과·공·오리. 유튜브 아동용 쇼츠는 댓글이 막혀 있어 CTA는 사이트 안내로."
+      "cta": "Like & Follow to get smarter! 🧠 · Count again with Coco on our site! (link in profile) · Next: Count with Coco #2 ⭐🚗 (4 and 5!)",
+      "notes": "[카피] 설명문: One apple, two balls, three ducks! Count 1, 2, 3 with Bibo, Bobi and Coco 🔢 / 해시태그: #shorts #counting #numbersforkids #englishforkids #엄마표영어 #유아영어 #kidslearning / 틱톡 첫 댓글: Which one was your favorite: 🍎, ⚽ or 🦆? 👇 · 12/14 듀엣: ready 기준에 맞춤(장면마다 3인조 외형, 첫 장면 알 소리, 표준 CTA, 다음 편 4·5 예고 = 사이트 4 stars·5 cars). Count with Coco 시리즈 첫 편 (12/13 정건 선택, Numbers에서 이름 변경). BBC Numberblocks와 헷갈리지 않게 'Number Blocks' 표현은 쓰지 않음. 숫자 블록은 알록달록 원색으로. 사이트 games/count-with-coco.html 1~3라운드가 이 편과 같은 사과·공·오리. 유튜브 아동용 쇼츠는 댓글이 막혀 있어 CTA는 사이트 안내로."
     },
     {
       "id": "ep-14",
@@ -257,46 +258,71 @@
       "target_age": "6-8",
       "platforms": { "youtube": "13:30", "tiktok": "12:30", "instagram": "13:30" },
       "status": "idea",
-      "date": "2026-12-15",
+      "date": null,
       "hook": "Badge `Challenge #1` + speed meter 1x. 「Say it three times, faster each round!」",
       "scenes": [
-        { "t": 0.0, "visual": "Blox Park, Bibo holding a speed meter at 1x", "caption": "Can you beat Bibo? ⚡", "sfx": "whoosh + ding" },
-        { "t": 4.0, "visual": "Round 1 slow: 'red lorry yellow lorry'", "caption": "1x 🐢", "sfx": "pop" },
-        { "t": 9.0, "visual": "Round 2 double speed, Bibo's cap shakes", "caption": "2x 🐰", "sfx": "bloop" },
-        { "t": 14.0, "visual": "Round 3 triple speed, Bibo tangles his tongue, Coco laughs", "caption": "3x 🚀", "sfx": "boing + giggle" }
+        { "t": 0.0, "visual": "Blox Park, Bibo holding a speed meter at 1x", "caption": "Can you beat Bibo? ⚡", "sfx": "whoosh + ding", "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 4s. Bibo holds a big speed meter dial pointing at 1x in Blox Park, Bobi and Coco beside him. Camera: medium shot, small zoom-in on the dial." },
+        { "t": 4.0, "visual": "Round 1 slow: 'red lorry yellow lorry'", "caption": "1x 🐢", "sfx": "pop", "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 5s. Bibo says a tongue twister slowly with big mouth shapes, a toy turtle icon floats by. Camera: steady medium close-up." },
+        { "t": 9.0, "visual": "Round 2 double speed, Bibo's cap shakes", "caption": "2x 🐰", "sfx": "bloop", "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 5s. Dial jumps to 2x, Bibo talks faster, his cap shakes, a bunny icon hops by. Camera: slight shake." },
+        { "t": 14.0, "visual": "Round 3 triple speed, Bibo tangles his tongue, Coco laughs", "caption": "3x 🚀", "sfx": "boing + giggle", "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 5s. Dial hits 3x, Bibo's words tangle into cartoon swirls, Coco rolls over laughing, Bobi giggles. Camera: quick push-in then pull back to the opening shot (loop)." }
       ],
       "narration": [
         [0.35, "Can you beat Bibo?"], [1.40, "Three speeds!"], [2.20, "Ready?"],
-        [4.20, "Red lorry, yellow lorry!"],
-        [9.20, "Red lorry, yellow lorry, red lorry, yellow lorry!"],
-        [14.20, "Red lorry, yellow lorry, red lorry, yellow lorry, red lorry!"], [16.40, "Too fast!"]
+        [4.20, "Red lorry, yellow lorry!"], [9.20, "Red lorry, yellow lorry, red lorry, yellow lorry!"], [14.20, "Red lorry, yellow lorry, red lorry, yellow lorry, red lorry!"],
+        [16.40, "Too fast!"]
       ],
       "cta": "Did you beat Bibo? Comment your speed! 👇 · Like & Follow · Next: Challenge #2",
-      "notes": "참여형 포맷. 3배속 대사는 TTS로 자연스럽지 않으면 2배속까지만."
+      "notes": "12/14 듀엣: 시리즈 'Can You Beat Bibo?'가 README 5절·유튜브 재생목록에 없어 ready 후보에서 빼고 날짜를 비움. 참여형 포맷. 3배속 대사는 TTS로 자연스럽지 않으면 2배속까지만."
     },
     {
       "id": "ep-15",
       "title": "What's in the Box? 🎁 Mystery Box #1 | BloxABC #shorts",
       "series": "Mystery Box",
       "target_age": "3-5",
-      "platforms": { "youtube": "08:00", "tiktok": "08:00", "instagram": "08:00" },
+      "platforms": { "youtube": "13:30", "tiktok": "12:30", "instagram": "13:30" },
       "status": "idea",
-      "date": null,
+      "date": "2026-12-15",
       "hook": "Badge `Mystery Box #1` + Coco shaking a big wrapped gift box. 「What's in the box?」",
       "scenes": [
-        { "t": 0.0, "visual": "Blox House, a big red gift box with a yellow ribbon; Coco (small cream-and-yellow blocky puppy) shakes it, Bibo (boy, red cap, yellow t-shirt) and Bobi (girl, mint ribbon, pastel pink t-shirt) lean in", "caption": "What's in the box? 🎁", "sfx": "whoosh + egg tap ding" },
-        { "t": 4.0, "visual": "The box wobbles by itself; Bibo cups his ear; sound waves pop out of the box", "caption": "Listen! 👂", "sfx": "quack x2" },
-        { "t": 9.0, "visual": "A duck-shaped shadow shows on the box side; big 3-2-1 countdown; Bobi holds a finger to her lips", "caption": "3... 2... 1!", "sfx": "ding x3" },
-        { "t": 14.0, "visual": "The lid pops off, a yellow duck jumps out, Bibo's cap lifts, Bobi claps, Coco chases the duck", "caption": "DUCK! 🦆", "sfx": "pop + quack + sparkle" }
+        { "t": 0.0, "visual": "Roblox-style blocky characters: Bibo (boy, red baseball cap, yellow t-shirt), Bobi (girl, mint ribbon headband, pastel pink t-shirt), Coco (small cream-and-yellow blocky puppy). Blox House with a Christmas tree; a big red gift box with a yellow ribbon; Coco shakes it, Bibo and Bobi lean in", "caption": "What's in the box? 🎁", "sfx": "whoosh + egg tap ding", "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 4s. Open on a big red gift box with a yellow ribbon filling the frame in front of a Christmas tree; Coco shakes it, Bibo and Bobi lean in from both sides. Camera: slow push-in on the box; the answer is never visible." },
+        { "t": 4.0, "visual": "Roblox-style blocky characters: Bibo (boy, red baseball cap, yellow t-shirt), Bobi (girl, mint ribbon headband, pastel pink t-shirt), Coco (small cream-and-yellow blocky puppy). The gift box wobbles by itself; Bibo cups his ear; cartoon sound waves pop out of the box", "caption": "Listen! 👂", "sfx": "quack x2", "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 5s. The box wobbles by itself twice in rhythm with two quacks, Bibo cups his ear, cartoon sound-wave rings pulse out of the box. Camera: static, box centered, small shake on each wobble." },
+        { "t": 9.0, "visual": "Roblox-style blocky characters: Bibo (boy, red baseball cap, yellow t-shirt), Bobi (girl, mint ribbon headband, pastel pink t-shirt), Coco (small cream-and-yellow blocky puppy). A duck-shaped shadow shows on the side of the box; big 3-2-1 countdown; Bobi holds a finger to her lips, Coco hides its eyes", "caption": "3... 2... 1!", "sfx": "ding x3", "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 5s. Lights dim slightly and a clear duck-shaped shadow appears on the side of the box; Bobi puts a finger to her lips, Coco covers its eyes with its paws; hold still for the 3-2-1 pause. Camera: hold steady, no cuts." },
+        { "t": 14.0, "visual": "Roblox-style blocky characters: Bibo (boy, red baseball cap, yellow t-shirt), Bobi (girl, mint ribbon headband, pastel pink t-shirt), Coco (small cream-and-yellow blocky puppy). The lid pops off, a yellow duck jumps out, Bibo's cap lifts, Bobi claps, Coco chases the duck", "caption": "DUCK! 🦆", "sfx": "pop + quack + sparkle", "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 5s. The lid pops off, a yellow duck jumps out and flaps, Bibo's cap lifts, Bobi claps, Coco chases the duck around the box; the lid drops back on and the box sits closed again as in the first shot (loop). Camera: quick pull-back, then settle to the opening framing." }
       ],
       "narration": [
-        [0.35, "What's in the box?"], [1.60, "Can you guess?"],
-        [4.20, "Listen!"], [5.20, "Quack, quack!"],
-        [9.20, "Look! A shadow!"], [10.40, "Three... two... one!"],
-        [14.20, "D-D-Duck!"], [15.30, "It's a duck!"], [16.30, "Quack!"]
+        [0.35, "What's in the box?"], [1.60, "Can you guess?"], [4.20, "Listen!"],
+        [5.20, "Quack, quack!"], [6.60, "Who says quack?"], [9.20, "Look! A shadow!"],
+        [10.40, "Three... two... one!"], [14.20, "D-D-Duck!"], [15.30, "It's a duck!"],
+        [16.30, "Quack!"]
       ],
-      "cta": "Open Box #1 again on our site! (link in profile) · Like & Follow · Next: Mystery Box #2",
-      "notes": "Mystery Box 시리즈 첫 편 (12/13 정건 선택). 3~5세, 소리 힌트 → 그림자 힌트 → 3초 멈춤 → 단어 하나 공개. Ep 7 수수께끼(6~8세, 글 힌트)와 구분. 첫 프레임에 정답이 보이지 않게. 사이트 games/mystery-box.html의 Box #1(오리)·#2(소) 순서와 맞출 것. 유튜브 아동용 쇼츠는 댓글이 막혀 있어 CTA는 사이트 안내로. date는 편성 때 정함."
+      "cta": "Like & Follow to get smarter! 🧠 · Open Box #1 again on our site! (link in profile) · Next: Mystery Box #2 🎁",
+      "notes": "[카피] 설명문: What's in the gift box? Listen, look at the shadow, and guess in 3 seconds! 🎁 / 해시태그: #shorts #guessinggame #englishforkids #kidslearning #엄마표영어 #유아영어 #christmas / 틱톡 첫 댓글: Did you guess before 1? Comment 🦆 if you got it! 👇 · 12/14 듀엣: 12/15 낮 슬롯으로 편성안, 크리스마스 소품(트리·선물상자) 유지, 장면마다 3인조 외형, 표준 CTA. Mystery Box 시리즈 첫 편 (12/13 정건 선택). 3~5세, 소리 힌트 → 그림자 힌트 → 3초 멈춤 → 단어 하나 공개. Ep 7 수수께끼(6~8세, 글 힌트)와 구분. 첫 프레임에 정답이 보이지 않게. 사이트 games/mystery-box.html의 Box #1(오리)·#2(소) 순서와 맞출 것. 유튜브 아동용 쇼츠는 댓글이 막혀 있어 CTA는 사이트 안내로."
+    },
+    {
+      "id": "ep-16",
+      "title": "M N O Phonics Egg! 🥚 Phonics #5 | BloxABC #shorts",
+      "series": "Phonics Egg",
+      "target_age": "3-5",
+      "platforms": { "youtube": "19:30", "tiktok": "17:00", "instagram": "19:30" },
+      "status": "idea",
+      "date": "2026-12-15",
+      "hook": "Badge `Phonics #5` + M N O letters on three eggs in the snow. 「M, N, O! Phonics egg time!」",
+      "scenes": [
+        { "t": 0.0, "visual": "Roblox-style blocky characters: Bibo (boy, red baseball cap, yellow t-shirt), Bobi (girl, mint ribbon headband, pastel pink t-shirt), Coco (small cream-and-yellow blocky puppy). Blox Park in the snow beside a snowman with no nose; three big eggs lettered M, N, O sit in the snow", "caption": "M N O + Egg time! 🥚❄️", "sfx": "whoosh + egg tap ding", "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 4s. Open on three big speckled eggs lettered M, N, O filling the frame in the snow, a noseless snowman behind them; the eggs tap and wiggle in turn. Camera: slow push-in, slight bounce on each wiggle." },
+        { "t": 4.0, "visual": "Roblox-style blocky characters: Bibo (boy, red baseball cap, yellow t-shirt), Bobi (girl, mint ribbon headband, pastel pink t-shirt), Coco (small cream-and-yellow blocky puppy). M egg cracks open into a pair of red mittens; Coco pulls them onto its front paws and claps", "caption": "MITTENS 🧤", "sfx": "crack + pop", "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 5s. M egg cracks and two red mittens pop out; Coco pulls them onto its front paws and claps them together. Camera: close-up on the egg, then tilt down to Coco's paws." },
+        { "t": 9.0, "visual": "Roblox-style blocky characters: Bibo (boy, red baseball cap, yellow t-shirt), Bobi (girl, mint ribbon headband, pastel pink t-shirt), Coco (small cream-and-yellow blocky puppy). N egg cracks open and an orange carrot nose flies onto the snowman's face; Coco jumps up to bite it", "caption": "NOSE ⛄", "sfx": "boing + giggle", "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 5s. N egg cracks and an orange carrot nose flies in an arc onto the snowman's face; Coco jumps up to nibble it, Bobi gently pulls Coco back. Camera: follow the carrot's arc, hold on the snowman's new face." },
+        { "t": 14.0, "visual": "Roblox-style blocky characters: Bibo (boy, red baseball cap, yellow t-shirt), Bobi (girl, mint ribbon headband, pastel pink t-shirt), Coco (small cream-and-yellow blocky puppy). O egg cracks open into a friendly purple block octopus that waves eight arms and hugs Coco; Bibo lifts his cap, Bobi claps", "caption": "OCTOPUS 🐙", "sfx": "pop + splash", "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 5s. O egg cracks into a friendly purple blocky octopus that waves eight arms and hugs Coco; Bibo lifts his cap, Bobi claps; end on the three open shells in the same wide framing as the opening (loop). Camera: medium shot, then pull back to the opening wide." }
+      ],
+      "narration": [
+        [0.40, "M!"], [0.72, "N!"], [1.04, "O!"],
+        [1.52, "Phonics egg time!"], [4.20, "M! M!"], [4.56, "M!"],
+        [4.92, "Mittens!"], [5.95, "M is for mittens!"], [8.10, "Warm paws, Coco!"],
+        [9.18, "N! N!"], [9.54, "N!"], [9.90, "Nose!"],
+        [11.05, "N is for nose!"], [13.10, "Coco, don't eat it!"], [14.18, "O! O!"],
+        [14.54, "O!"], [14.90, "Octopus!"], [15.95, "O is for octopus!"]
+      ],
+      "cta": "Like & Follow to get smarter! 🧠 · Which egg was the silliest? Comment! 👇 · Next: P Q R",
+      "notes": "[카피] 설명문: M, N, O! Crack three snowy phonics eggs with Bibo, Bobi and Coco 🥚❄️ / 해시태그: #shorts #phonics #alphabet #abc #englishforkids #엄마표영어 #유아영어 #kidslearning / 틱톡 첫 댓글: Team 🧤, Team ⛄ or Team 🐙? 👇 · 12/14 듀엣 작성. Ep 11 CTA의 'Next: M N O' 예고를 잇는 편. 파닉스가 조회 최강(Ep4 432회)이라 저녁 슬롯안. O는 장모음 owl이 아니라 단모음 /ɒ/의 octopus. 'M, N, O!'를 훅에 다 넣으면 4초를 넘을 수 있어 Ep 11처럼 'Phonics egg time!'만 둠. 이 편으로 파닉스 5편(Ep 4·6·8·11·16)이 모여 롱폼 합본 대상. 사이트 phonics 게임은 A–L 세트만 있어 M–O 추가 필요."
     }
   ]
 }

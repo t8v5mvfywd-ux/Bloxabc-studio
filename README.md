@@ -161,7 +161,7 @@ ffprobe -v error -show_entries format=duration -of default=nw=1:nk=1 "$BLOX_EP_D
 | `platforms` | `{"youtube": "08:00", "tiktok": "08:00", "instagram": "08:00"}` (KST 공개 시각) |
 | `status` | `idea` / `ready` / `scheduled` / `published` |
 | `hook` | 0~4초 훅. 첫 프레임 배지 문구 + 첫 대사 |
-| `scenes` | 장면 배열: `t`(시작 초), `visual`(AI 생성 프롬프트 요지), `caption`, `sfx` |
+| `scenes` | 장면 배열: `t`(시작 초), `visual`(AI 생성 프롬프트 요지), `caption`, `sfx`, `video`(선택 · 이미지→영상 클립 생성용 모션·카메라 프롬프트, 장면 길이·루프 연결 포함) |
 | `narration` | `[초, 대사]` 배열 — `tts.sh` 의 문장과 일치해야 함 |
 | `cta` | 엔딩 1.5초 문구 + 다음 편 예고 |
 | `notes` | 제작 메모(검증 결과, 반응, 다음 편에 반영할 점) |
