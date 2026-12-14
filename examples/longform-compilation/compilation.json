@@ -41,19 +41,37 @@
   ],
   "outro_start": 180.3,
   "outputs": {
-    "landscape": "out/bloxabc_compilation_landscape_raw.mp4",
+    "landscape": "out/bloxabc_compilation_landscape_raw.mp4 (v1 패널 버전, 폐기)",
+    "landscape_wide": "out/bloxabc_compilation_wide_raw.mp4 (v2 풀화면 16:9, 현재 배포본)",
     "portrait": "out/bloxabc_compilation_portrait_raw.mp4",
     "thumbnail": "thumbnail.png (1280x720)"
   },
   "delivered": {
     "dir": "downloads/longform",
     "landscape": "BloxABC_Big-English-Compilation_16x9_1080p.mp4",
+    "landscape_preview": "preview_16x9_720p.mp4",
     "portrait": "BloxABC_Big-English-Compilation_9x16_1080x1920_tiktok.mp4",
     "thumbnail_jpg": "BloxABC_Big-English-Compilation_thumbnail_1280x720.jpg"
   },
+  "wide_rebuild": {
+    "built_at": "2026-12-14",
+    "reason": "정건 피드백 - 좌우 패널 없이 1920x1080 풀화면 16:9",
+    "method": "편당 4숏(4/5/5/5s, Ep7 4.5/4.5/4.5/5.5) 대표 프레임 36장을 AI 16:9 아웃페인트(화면 글자 제거) → 와이드 플레이트. 느린 푸시/드리프트 + 컷마다 화이트 플래시·콘페티 + 16:9 안전영역 스티커 자막. 오디오·대본·챕터 순서·길이는 승인된 v1과 동일(같은 mix_master.wav 재사용).",
+    "config": "wide.json",
+    "renderer": "render_wide.py",
+    "plate_generator": "gen_plates.py",
+    "plates": "36장 (1672x941 → 1920x1080 변환, 저장소 미포함)",
+    "measured": { "duration_s": 184.5, "frames": 5535, "lufs": -14.04, "true_peak_dbtp": -0.89, "lra_lu": 2.8, "silence_over_0.35s": 0 },
+    "files": {
+      "master": "downloads/longform/BloxABC_Big-English-Compilation_16x9_1080p.mp4 (136MB, 5.9Mbps)",
+      "preview": "downloads/longform/preview_16x9_720p.mp4 (18.3MB, 1280x720 h264 main crf31 faststart)"
+    },
+    "previous_panel_version": "work/longform/out/archive_panel/BloxABC_Big-English-Compilation_16x9_1080p_panel_version.mp4"
+  },
   "status": "built, not uploaded",
   "notes": [
-    "업로드 전 확인: 유튜브는 16:9 파일 + 썸네일, 틱톡은 9:16 파일.",
-    "에피소드 자체 CTA(다음 편 예고)는 원본 그대로라 합본 순서와 다를 수 있다(예: Ep6 'Next: G H I' → 실제 다음 챕터는 Riddle). 필요하면 다음 합본 때 컷 조정."
+    "업로드 전 확인: 유튜브는 16:9 풀화면 파일 + 썸네일, 틱톡은 9:16 파일.",
+    "에피소드 자체 CTA(다음 편 예고)는 원본 그대로라 합본 순서와 다를 수 있다(예: Ep6 'Next: G H I' → 실제 다음 챕터는 Riddle). 필요하면 다음 합본 때 컷 조정.",
+    "v2(풀화면)는 정지 플레이트에 카메라 무빙을 준 형태라 원본 숏의 캐릭터 동작은 들어가지 않는다. 캐릭터 애니메이션을 살리려면 16:9 AI 영상 생성(과금 큼)이 필요."
   ]
 }

@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "kind": "longform-compilation-wide",
+  "channel": "BloxABC",
+  "title_working": "Bibo, Bobi & Coco's Big English Compilation! | Opposites, Phonics & Colors (3 Mins)",
+  "note": "16:9 full-frame rebuild. Every shot was re-composed as a wide landscape plate (AI outpaint of the approved 9:16 frame, on-screen text removed), then animated with a slow push and brand captions inside the 16:9 safe area. Audio timeline is identical to the approved 9:16 build.",
+  "spec": {
+    "fps": 30,
+    "width": 1920,
+    "height": 1080,
+    "video_codec": "h264 high, yuv420p, crf 18",
+    "audio_codec": "aac-lc 48kHz stereo 192kbps",
+    "lufs_target": -14.0,
+    "true_peak_target_dbtp": -1.0
+  },
+  "timing": {
+    "intro_s": 2.9,
+    "episode_s": 19.0,
+    "chapter_bumper_s": 0.8,
+    "outro_s": 4.2,
+    "total_s": 184.5
+  },
+  "layout": {
+    "caption_y": 872,
+    "caption_max_w": 1600,
+    "safe_top": 60,
+    "safe_bottom": 1010
+  },
+  "palette": {
+    "coral": [255, 92, 92],
+    "yellow": [255, 205, 60],
+    "green": [86, 200, 120],
+    "blue": [72, 149, 255],
+    "purple": [160, 120, 240],
+    "mint": [94, 214, 190],
+    "pink": [255, 148, 190],
+    "orange": [255, 152, 62],
+    "red": [255, 72, 72],
+    "ink": [28, 42, 66]
+  },
+  "chapters": [
+    {
+      "n": 1, "title": "BIG & SMALL", "series": "OPPOSITE WORDS", "series_no": 1,
+      "shoot_cuts": [4.0, 9.0, 14.0],
+      "plates": ["ep01_s1.png", "ep01_s2.png", "ep01_s3.png", "ep01_s4.png"],
+      "shots": [
+        { "kind": "line", "parts": [["BIG", 118, "coral"], ["or", 86, "purple"], ["SMALL?", 118, "blue"]] },
+        { "kind": "word", "text": "BIG", "size": 210, "color": "coral" },
+        { "kind": "word", "text": "SMALL", "size": 200, "color": "blue" },
+        { "kind": "line", "parts": [["Which", 84, "purple"], ["one", 84, "purple"], ["is", 84, "purple"], ["BIG?", 96, "coral"]] }
+      ]
+    },
+    {
+      "n": 2, "title": "HOT & COLD", "series": "OPPOSITE WORDS", "series_no": 2,
+      "shoot_cuts": [4.0, 9.0, 14.0],
+      "plates": ["ep02_s1.png", "ep02_s2.png", "ep02_s3.png", "ep02_s4.png"],
+      "shots": [
+        { "kind": "line", "parts": [["HOT", 118, "orange"], ["or", 86, "purple"], ["COLD?", 118, "blue"]] },
+        { "kind": "word", "text": "HOT", "size": 210, "color": "orange" },
+        { "kind": "word", "text": "COLD", "size": 200, "color": "blue" },
+        { "kind": "line", "parts": [["Which", 84, "purple"], ["one", 84, "purple"], ["is", 84, "purple"], ["HOT?", 96, "orange"]] }
+      ]
+    },
+    {
+      "n": 3, "title": "UP & DOWN", "series": "OPPOSITE WORDS", "series_no": 3,
+      "shoot_cuts": [4.0, 9.0, 14.0],
+      "plates": ["ep03_s1.png", "ep03_s2.png", "ep03_s3.png", "ep03_s4.png"],
+      "shots": [
+        { "kind": "line", "parts": [["UP", 132, "red"], ["or", 86, "purple"], ["DOWN?", 118, "blue"]] },
+        { "kind": "word", "text": "UP", "size": 230, "color": "red" },
+        { "kind": "word", "text": "DOWN", "size": 200, "color": "blue" },
+        { "kind": "line", "parts": [["Which", 84, "purple"], ["one", 84, "purple"], ["is", 84, "purple"], ["UP?", 100, "red"]] }
+      ]
+    },
+    {
+      "n": 4, "title": "A B C", "series": "PHONICS EGG", "series_no": 1,
+      "shoot_cuts": [4.0, 9.0, 14.0],
+      "plates": ["ep04_s1.png", "ep04_s2.png", "ep04_s3.png", "ep04_s4.png"],
+      "shots": [
+        { "kind": "line", "sub": "PHONICS EGG #1", "parts": [["What's", 78, "purple"], ["in", 78, "purple"], ["the", 78, "purple"], ["egg?", 92, "orange"]] },
+        { "kind": "letterword", "letter": "A", "word": "APPLE", "color": "red" },
+        { "kind": "letterword", "letter": "B", "word": "BALL", "color": "blue" },
+        { "kind": "letterword", "letter": "C", "word": "CAT", "color": "orange" }
+      ]
+    },
+    {
+      "n": 5, "title": "FAST & SLOW", "series": "OPPOSITE WORDS", "series_no": 4,
+      "shoot_cuts": [4.0, 9.0, 14.0],
+      "plates": ["ep05_s1.png", "ep05_s2.png", "ep05_s3.png", "ep05_s4.png"],
+      "shots": [
+        { "kind": "line", "parts": [["FAST", 112, "orange"], ["or", 86, "purple"], ["SLOW?", 112, "green"]] },
+        { "kind": "word", "text": "FAST", "size": 200, "color": "orange" },
+        { "kind": "word", "text": "SLOW", "size": 200, "color": "green" },
+        { "kind": "line", "parts": [["Which", 80, "purple"], ["one", 80, "purple"], ["is", 80, "purple"], ["FAST?", 92, "orange"]] }
+      ]
+    },
+    {
+      "n": 6, "title": "D E F", "series": "PHONICS EGG", "series_no": 2,
+      "shoot_cuts": [4.0, 9.0, 14.0],
+      "plates": ["ep06_s1.png", "ep06_s2.png", "ep06_s3.png", "ep06_s4.png"],
+      "shots": [
+        { "kind": "letters", "letters": "DEF", "sub": "Egg time!", "colors": ["orange", "green", "blue"] },
+        { "kind": "letterword", "letter": "D", "word": "DOG", "color": "orange" },
+        { "kind": "letterword", "letter": "E", "word": "EGG", "color": "pink" },
+        { "kind": "letterword", "letter": "F", "word": "FROG", "color": "green" }
+      ]
+    },
+    {
+      "n": 7, "title": "WHAT AM I?", "series": "3-SECOND RIDDLE", "series_no": 1,
+      "shoot_cuts": [4.5, 9.0, 13.5],
+      "plates": ["ep07_s1.png", "ep07_s2.png", "ep07_s3.png", "ep07_s4.png"],
+      "shots": [
+        { "kind": "line", "sub": "3-SECOND RIDDLE", "parts": [["What", 96, "blue"], ["am", 96, "blue"], ["I?", 110, "red"]] },
+        { "kind": "clue", "tag": "HINT 1", "text": "I am white.", "color": "blue" },
+        { "kind": "clue", "tag": "HINT 2", "text": "I am cold.", "color": "blue" },
+        { "kind": "answer", "text": "SNOWMAN!", "sub": "You got it?", "color": "blue" }
+      ]
+    },
+    {
+      "n": 8, "title": "G H I", "series": "PHONICS EGG", "series_no": 3,
+      "shoot_cuts": [4.0, 9.0, 14.0],
+      "plates": ["ep08_s1.png", "ep08_s2.png", "ep08_s3.png", "ep08_s4.png"],
+      "shots": [
+        { "kind": "letters", "letters": "GHI", "sub": "Egg time!", "colors": ["green", "red", "blue"] },
+        { "kind": "letterword", "letter": "G", "word": "GIFT", "color": "green" },
+        { "kind": "letterword", "letter": "H", "word": "HAT", "color": "red" },
+        { "kind": "letterword", "letter": "I", "word": "IGLOO", "color": "blue" }
+      ]
+    },
+    {
+      "n": 9, "title": "RED BLUE YELLOW", "series": "COLORS", "series_no": 1,
+      "shoot_cuts": [4.0, 9.0, 14.0],
+      "plates": ["ep09_s1.png", "ep09_s2.png", "ep09_s3.png", "ep09_s4.png"],
+      "shots": [
+        { "kind": "line3", "sub": "Paint time!", "parts": [["RED", 86, "red"], ["BLUE", 86, "blue"], ["YELLOW", 86, "yellow"]] },
+        { "kind": "wordsub", "text": "RED", "size": 200, "color": "red", "sub": "BALL" },
+        { "kind": "wordsub", "text": "BLUE", "size": 196, "color": "blue", "sub": "BALLOON" },
+        { "kind": "wordsub", "text": "YELLOW", "size": 180, "color": "yellow", "sub": "DUCK" }
+      ]
+    }
+  ],
+  "outro": {
+    "headline": "GREAT JOB!",
+    "sub": "9 chapters learned today!",
+    "chips": [["BIG", "coral"], ["HOT", "orange"], ["A B C", "blue"], ["COLORS", "green"]],
+    "line": "New shorts every day at 8 AM!",
+    "cta": "LIKE & SUBSCRIBE",
+    "site": "Free worksheets & games: t8v5mvfywd-ux.github.io"
+  }
+}

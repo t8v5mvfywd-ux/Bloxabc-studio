@@ -35,7 +35,69 @@
 - 오디오는 에피소드별 통합 라우드니스를 -14.0 LUFS로 맞춰 붙이고, 전체를 다시 -14 LUFS / TP -1 dBTP로
   정규화합니다(2패스 loudnorm). 범퍼 구간에는 whoosh·ding·sparkle을 깔아 무음이 생기지 않게 했습니다.
 
-## 가로 프레임
+## 가로 프레임 — 2026-12-14 v2: 풀화면 16:9 (패널 없음)
+
+> 2026-12-14 정건 피드백: "가로형은 롱폼 처럼 좌우에 다른거넣지말고 풀화면으로".
+> 아래 1차 버전(9:16을 가운데 두고 좌우 패널)은 폐기. 현재 가로형은 **1920×1080 풀프레임**입니다.
+
+### 방식
+
+세로 원본(1080×1920)은 위/아래에 큰 자막과 캐릭터가 나뉘어 있어 중앙 크롭하면 반드시 잘립니다.
+그래서 각 편을 4개 숏(4s/5s/5s/5s, Ep7만 4.5/4.5/4.5/5.5)으로 나눠 **숏마다 대표 프레임을 16:9로
+아웃페인트**(AI 이미지 `--edit`, 화면 글자 제거)하고, 그 와이드 플레이트를 느린 푸시/드리프트로
+움직이며 브랜드 스티커 자막을 얹습니다. 오디오·대본·챕터 순서·길이는 승인된 9:16 빌드와 동일합니다.
+
+| 산출물 | 규격 | 길이 |
+| --- | --- | --- |
+| `out/bloxabc_compilation_wide_raw.mp4` (= `downloads/longform/BloxABC_Big-English-Compilation_16x9_1080p.mp4`) | 1920×1080 · 30fps · H.264 High · AAC 48k · -14 LUFS | 3:04.5 |
+| `downloads/longform/preview_16x9_720p.mp4` | 1280×720 · H.264 Main · crf31 · faststart | 3:04.5 · 18 MB |
+
+### 파일
+
+- `wide.json` — 챕터·숏·플레이트·자막 데이터 (수정은 여기서)
+- `render_wide.py` — 풀화면 프레임 렌더러 (인트로/챕터 범퍼/본편/아웃트로 + 자막 + 콘페티) · 인코딩 · mux
+- `gen_plates.py` — 플레이트 생성기(숏 대표 프레임 → `images --edit` 16:9 아웃페인트)
+
+작업 폴더(`$BLOX_WIDE_DIR`, 기본 `$BLOX_LF_DIR/wide`) 구조:
+
+```
+wide/src/ep01_s1.png … ep09_s4.png     # 원본에서 뽑은 숏 대표 프레임 (36장)
+wide/plates/ep01_s1.png … ep09_s4.png  # 16:9 아웃페인트 플레이트 (36장, 커밋 안 함)
+wide/review/                            # 검토 스틸
+```
+
+### 빌드
+
+```bash
+export BLOX_LF_DIR=/path/to/longform-work
+export BLOX_WIDE_DIR=$BLOX_LF_DIR/wide
+export BLOX_FONT=$BLOX_LF_DIR/assets/Baloo2.ttf
+
+python3 gen_plates.py all          # (최초 1회) 숏 대표 프레임 36장 → 16:9 플레이트
+python3 render_wide.py stills 1.2 10.0 126.5 183   # 검토 스틸
+python3 render_wide.py video out/picture_w.mp4     # 무음 영상(약 9분)
+python3 render_wide.py mux                         # 오디오 붙여 loudnorm 2패스
+```
+
+`render_wide.py video <out> <f0> <f1>`로 프레임 구간을 나눠 인코딩한 뒤 `ffmpeg -f concat -c copy`로 이어도 됩니다
+(한 프레임 1920×1080에 약 95ms).
+
+### 안전영역
+
+- 자막은 하단 여백 95px 이상, 폭 1600px 이내. 좌상단 `CH n · 시리즈` 태그, 우하단 `BloxABC` 락업은 항상 10px 이상 여백.
+- 모든 숏에 0.12초 화이트 플래시 + 콘페티로 컷 리듬을 주고, 챕터 경계에는 0.8초 범퍼를 둡니다.
+
+### 검증 (ffprobe / loudnorm)
+
+| 항목 | 값 |
+| --- | --- |
+| 길이 | 184.5s (3:04.5) · 5,535프레임 |
+| 영상 | 1920×1080, 30fps, H.264 High, yuv420p |
+| 오디오 | AAC-LC 48kHz 스테레오 192kbps |
+| 라우드니스 | 통합 -14.04 LUFS · True Peak -0.89 dBTP · LRA 2.8 LU |
+| 무음 | -45dB 기준 0.35초 이상 무음 구간 없음 |
+
+## 가로 프레임 (v1 — 폐기: 좌우 패널)
 
 9:16 원본을 556×988로 줄여 가운데에 흰 매트와 그림자로 앉히고, 양옆 패널이 수업 자료 역할을 합니다.
 
