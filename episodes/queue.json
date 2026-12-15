@@ -706,7 +706,7 @@
         "instagram": "19:30"
       },
       "status": "idea",
-      "date": "2026-12-19",
+      "date": null,
       "hook": "Badge `Coco's Weekend` + Bibo looking around with no hat. 「Where is my hat?」",
       "scenes": [
         {
@@ -785,7 +785,7 @@
         ]
       ],
       "cta": "Like & Follow to get smarter! 🧠 · Silly Coco! Comment 🐶 if you laughed! 👇 · Next: Coco's Weekend #2",
-      "notes": "12/14 듀엣: 주말 편이라 날짜를 12/19(토)로 옮김. 장면마다 3인조 외형·첫 장면 알 소리·표준 CTA 추가. 주말 편(토·일 최소 1편). 시리즈 배지는 `Coco's Weekend`. 대사는 짧게, 코코 동작 위주."
+      "notes": "12/15 듀엣: 번호 충돌(하피 Ep 12 = Santa's Gift Box #2)로 이 대본을 ep-29(12/19 08:00, ready)로 옮김. 이 객체는 제작하지 않음. · 12/14 듀엣: 주말 편이라 날짜를 12/19(토)로 옮김. 장면마다 3인조 외형·첫 장면 알 소리·표준 CTA 추가. 주말 편(토·일 최소 1편). 시리즈 배지는 `Coco's Weekend`. 대사는 짧게, 코코 동작 위주."
     },
     {
       "id": "ep-13",
@@ -2114,6 +2114,406 @@
       "cta": "Did you get it? Comment YES! 👇 · Like & Follow · Next: What Am I? #4",
       "notes": "[카피] 설명문: Green, lights, a star on top... what am I? Guess in 3 seconds! 🎄 / 해시태그: #shorts #riddles #riddlesforkids #englishforkids #christmas #엄마표영어 #kidslearning / 틱톡 첫 댓글: Did you get it before 1? Comment 🎄! 👇 · 12/15 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). Ep 7 구조 그대로(단서 3개 → 3초 → 공개). #1 눈사람·#2 선물상자와 겹치지 않게 크리스마스 트리. 첫 프레임에 트리가 보이면 안 됨(천 아래 형태도 애매하게). 사이트 worksheets/riddles.html과 같은 시리즈.",
       "playlist": "3-Second Riddle"
+    },
+    {
+      "id": "ep-26",
+      "title": "Coco's Silly Weekend! 🎅 Santa Coco's Presents | BloxABC #shorts",
+      "series": "Coco's Silly Weekend",
+      "target_age": "3-5",
+      "platforms": {
+        "youtube": "08:00",
+        "tiktok": "08:00",
+        "instagram": "08:00"
+      },
+      "status": "ready",
+      "date": "2026-12-20",
+      "hook": "Badge `Coco's Weekend #2` + Coco in a too-big Santa hat dragging a little red sack. 「Ho, ho, ho! Is that Santa?」",
+      "scenes": [
+        {
+          "t": 0.0,
+          "visual": "Roblox-style blocky characters: Bibo (boy, red baseball cap, yellow t-shirt), Bobi (girl, mint ribbon headband, pastel pink t-shirt), Coco (small cream-and-yellow blocky puppy). Blox House living room beside the Christmas tree; Coco wears a too-big red Santa hat with a white pom-pom and drags a small red sack; Bibo and Bobi gasp",
+          "caption": "Santa Coco? 🎅🐶",
+          "sfx": "whoosh + egg tap ding + jingle bells",
+          "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 4s. Open mid-action: Coco fills the frame in a too-big red Santa hat, tugging a small red sack across the rug beside the Christmas tree, pom-pom bouncing; Bibo and Bobi peek in from both sides with surprised faces. Camera: slow push-in, small bounce on each tug."
+        },
+        {
+          "t": 4.0,
+          "visual": "Roblox-style blocky characters: Bibo (boy, red baseball cap, yellow t-shirt), Bobi (girl, mint ribbon headband, pastel pink t-shirt), Coco (small cream-and-yellow blocky puppy). Coco pulls a wrapped present from the sack and gives it to Bibo; Bibo opens it and finds his own blue sock; Bibo blinks, Bobi giggles",
+          "caption": "SOCK 🧦",
+          "sfx": "paper rip + boing",
+          "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 5s. Coco drops a small wrapped present at Bibo's feet; Bibo tears the paper and holds up his own blue sock, blinks twice and lifts his cap in surprise; Bobi giggles. Camera: medium shot, quick tilt up to Bibo's face on the reveal."
+        },
+        {
+          "t": 9.0,
+          "visual": "Roblox-style blocky characters: Bibo (boy, red baseball cap, yellow t-shirt), Bobi (girl, mint ribbon headband, pastel pink t-shirt), Coco (small cream-and-yellow blocky puppy). Coco gives Bobi a second present; Bobi opens it and finds her own fluffy pink slipper; Bobi puts hands on hips and laughs",
+          "caption": "SLIPPER 🥿",
+          "sfx": "paper rip + slide whistle",
+          "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 5s. Coco nudges a second wrapped present to Bobi; Bobi opens it and holds up her own fluffy pink slipper, puts a hand on her hip, then laughs; Coco wags its tail proudly. Camera: medium shot on Bobi, tiny bump on the reveal."
+        },
+        {
+          "t": 14.0,
+          "visual": "Roblox-style blocky characters: Bibo (boy, red baseball cap, yellow t-shirt), Bobi (girl, mint ribbon headband, pastel pink t-shirt), Coco (small cream-and-yellow blocky puppy). Coco opens the last present for itself: a big toy bone; Coco hugs it and spins; Bibo lifts his cap, Bobi claps",
+          "caption": "BONE 🦴",
+          "sfx": "pop + giggle + jingle bells",
+          "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 5s. Coco noses open the last present and finds a big toy bone, hugs it and spins once, Santa hat flopping; Bibo lifts his cap, Bobi claps; end on Coco in the Santa hat beside the sack in the opening framing (loop). Camera: pull back to the opening shot."
+        }
+      ],
+      "narration": [
+        [
+          0.35,
+          "Ho, ho, ho!"
+        ],
+        [
+          1.6,
+          "Is that Santa?"
+        ],
+        [
+          4.2,
+          "A present for Bibo!"
+        ],
+        [
+          5.7,
+          "A sock?"
+        ],
+        [
+          6.6,
+          "My sock!"
+        ],
+        [
+          9.2,
+          "A present for Bobi!"
+        ],
+        [
+          10.7,
+          "A slipper?"
+        ],
+        [
+          11.7,
+          "My slipper!"
+        ],
+        [
+          14.2,
+          "And one for Coco!"
+        ],
+        [
+          15.5,
+          "A bone! Silly Coco!"
+        ]
+      ],
+      "cta": "Like & Follow to get smarter! 🧠 · What would Santa Coco bring you? Comment an emoji! 👇 · Next: Coco's Weekend #3",
+      "notes": "[카피] 설명문: Ho, ho, ho! Santa Coco brings silly presents to Bibo and Bobi 🎅🐶🎁 / 해시태그: #shorts #christmas #englishforkids #kidsvideo #엄마표영어 #유아영어 #kidslearning / 틱톡 첫 댓글: Team 🧦, Team 🥿 or Team 🦴? 👇❤️ · 12/15 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 주말 편(일) + 크리스마스 편. 12/14 03:45 예약 작업이 쓰려던 '산타 모자 편'을 다시 씀. ep-29(토, 모자 숨기기)와 겹치지 않게 모자가 눈을 가리는 개그는 빼고 '엉뚱한 선물' 개그로 바꿈. 장면 자막이 단어(SOCK·SLIPPER·BONE) 역할. 모든 대사 17.0초 전에 끝남. 댓글 유도는 이모지로만(아이 개인정보 묻지 않음).",
+      "playlist": "Coco's Silly Weekend"
+    },
+    {
+      "id": "ep-27",
+      "title": "V W X Phonics Egg! 🥚 Phonics #8 | BloxABC #shorts",
+      "series": "Phonics Egg",
+      "target_age": "3-5",
+      "platforms": {
+        "youtube": "19:30",
+        "tiktok": "17:00",
+        "instagram": "19:30"
+      },
+      "status": "ready",
+      "date": "2026-12-18",
+      "hook": "Badge `Phonics #8` + V W X letters on three eggs under the Christmas tree. 「V, W, X! Phonics egg time!」",
+      "scenes": [
+        {
+          "t": 0.0,
+          "visual": "Roblox-style blocky characters: Bibo (boy, red baseball cap, yellow t-shirt), Bobi (girl, mint ribbon headband, pastel pink t-shirt), Coco (small cream-and-yellow blocky puppy). Blox House beside the Christmas tree; three big speckled eggs lettered V, W, X sit on the rug under twinkling lights",
+          "caption": "V W X + Egg time! 🥚🎄",
+          "sfx": "whoosh + egg tap ding",
+          "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 4s. Open on three big speckled eggs lettered V, W, X filling the frame on the rug beside the Christmas tree; the eggs tap and wiggle in turn; Bibo, Bobi and Coco peek from behind. Camera: slow push-in, slight bounce on each wiggle."
+        },
+        {
+          "t": 4.0,
+          "visual": "Roblox-style blocky characters: Bibo (boy, red baseball cap, yellow t-shirt), Bobi (girl, mint ribbon headband, pastel pink t-shirt), Coco (small cream-and-yellow blocky puppy). V egg cracks and a small shiny violin pops out; Bobi picks it up and pretends to play a jingle; Coco tilts its head and howls softly along",
+          "caption": "VIOLIN 🎻",
+          "sfx": "crack + pop + short violin jingle",
+          "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 5s. V egg cracks and a small shiny wooden violin pops out; Bobi lifts it and pretends to play a short happy jingle, Coco tilts its head and howls softly along. Camera: close on the egg, then tilt to Bobi and Coco."
+        },
+        {
+          "t": 9.0,
+          "visual": "Roblox-style blocky characters: Bibo (boy, red baseball cap, yellow t-shirt), Bobi (girl, mint ribbon headband, pastel pink t-shirt), Coco (small cream-and-yellow blocky puppy). W egg cracks and a little red wagon full of tiny presents rolls out; Coco jumps in and Bibo pulls the wagon around the tree",
+          "caption": "WAGON 🎁",
+          "sfx": "crack + rattle + giggle",
+          "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 5s. W egg cracks and a little red wagon loaded with tiny wrapped presents rolls out; Coco hops in among the presents and Bibo pulls the wagon once around the tree, Coco's ears flapping. Camera: follow the wagon around the tree."
+        },
+        {
+          "t": 14.0,
+          "visual": "Roblox-style blocky characters: Bibo (boy, red baseball cap, yellow t-shirt), Bobi (girl, mint ribbon headband, pastel pink t-shirt), Coco (small cream-and-yellow blocky puppy). X egg cracks and a small friendly blocky fox in a red scarf pops out and waves; Bibo lifts his cap, Bobi claps, Coco sniffs the fox's tail",
+          "caption": "FOX 🦊 (ends with X!)",
+          "sfx": "pop + sparkle",
+          "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 5s. X egg cracks and a small friendly blocky orange fox in a red scarf pops out and waves; Coco sniffs its fluffy tail, Bibo lifts his cap, Bobi claps; end on the three open shells in the opening framing (loop). Camera: medium shot, then pull back to the opening wide."
+        }
+      ],
+      "narration": [
+        [
+          0.4,
+          "V!"
+        ],
+        [
+          0.78,
+          "W!"
+        ],
+        [
+          1.4,
+          "X!"
+        ],
+        [
+          1.9,
+          "Phonics egg time!"
+        ],
+        [
+          4.2,
+          "V! V!"
+        ],
+        [
+          4.56,
+          "V!"
+        ],
+        [
+          4.92,
+          "Violin!"
+        ],
+        [
+          5.95,
+          "V is for violin!"
+        ],
+        [
+          8.1,
+          "La la la!"
+        ],
+        [
+          9.18,
+          "W!"
+        ],
+        [
+          9.8,
+          "W!"
+        ],
+        [
+          10.4,
+          "Wagon!"
+        ],
+        [
+          11.4,
+          "W is for wagon!"
+        ],
+        [
+          13.1,
+          "Wheee, Coco!"
+        ],
+        [
+          14.18,
+          "X! X!"
+        ],
+        [
+          14.7,
+          "X!"
+        ],
+        [
+          15.1,
+          "Fox!"
+        ],
+        [
+          15.95,
+          "Fox ends with X!"
+        ]
+      ],
+      "cta": "Like & Follow to get smarter! 🧠 · Which egg was the silliest? Comment! 👇 · Next: Y Z, the last eggs!",
+      "notes": "[카피] 설명문: V, W, X! Crack three Christmas phonics eggs with Bibo, Bobi and Coco 🥚🎄 / 해시태그: #shorts #phonics #alphabet #abc #englishforkids #엄마표영어 #유아영어 #kidslearning / 틱톡 첫 댓글: Team 🎻, Team 🎁 or Team 🦊? 👇❤️ · 12/15 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). Ep 24 CTA 'Next: V W X'를 잇는 편(12/14 예약 작업이 쓰려던 'Phonics Egg #8'). 나레이션 타이밍은 Ep 24 기준, 단 W는 'double-you'로 길어서 0.6초 간격으로 벌림 — TTS 후 14.18초 X 구간과 겹치면 'Wheee, Coco!'를 뺌. X는 끝소리 /ks/라서 'Fox ends with X!'(xylophone 아님). 파닉스는 하루 1편 저녁 슬롯 원칙. 다음 Phonics #9(Y Z)는 아직 대본 없음.",
+      "playlist": "Phonics Egg"
+    },
+    {
+      "id": "ep-28",
+      "title": "OPEN vs CLOSED 🎁 Opposite Words #6 | BloxABC #shorts",
+      "series": "Opposite Words",
+      "target_age": "3-5",
+      "platforms": {
+        "youtube": "13:30",
+        "tiktok": "12:30",
+        "instagram": "13:30"
+      },
+      "status": "ready",
+      "date": "2026-12-18",
+      "hook": "Badge `Opposite #6` + split screen: a red present box shut tight / the same box open with sparkles, Coco peeking. 「Open! Closed! Opposites!」",
+      "scenes": [
+        {
+          "t": 0.0,
+          "visual": "Roblox-style blocky characters: Bibo (boy, red baseball cap, yellow t-shirt), Bobi (girl, mint ribbon headband, pastel pink t-shirt), Coco (small cream-and-yellow blocky puppy). Split screen in Blox House by the Christmas tree: left a red present box with a gold bow shut tight, right the same box open with sparkles rising; Coco peeks over the middle line",
+          "caption": "OPEN vs CLOSED 🎁✨",
+          "sfx": "whoosh + egg tap ding",
+          "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 4s. Open on a split frame: left half a red present box with a gold bow shut tight, right half the same box with its lid off and soft sparkles rising; Coco's head pops up over the middle line. Camera: static, small bounce on each half."
+        },
+        {
+          "t": 4.0,
+          "visual": "Roblox-style blocky characters: Bibo (boy, red baseball cap, yellow t-shirt), Bobi (girl, mint ribbon headband, pastel pink t-shirt), Coco (small cream-and-yellow blocky puppy). Bibo holds the closed red present box; Coco sniffs it and taps the lid with a paw; the lid stays shut",
+          "caption": "CLOSED 🎁",
+          "sfx": "knock knock + boing",
+          "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 5s. Bibo holds the red present box with the gold bow; Coco sniffs it and taps the lid twice with a paw, the lid stays shut and Coco tilts its head. Camera: medium shot, slow push-in on the box."
+        },
+        {
+          "t": 9.0,
+          "visual": "Roblox-style blocky characters: Bibo (boy, red baseball cap, yellow t-shirt), Bobi (girl, mint ribbon headband, pastel pink t-shirt), Coco (small cream-and-yellow blocky puppy). Bobi lifts the lid off the box; soft sparkles float up and a small fluffy teddy bear peeks out and waves; Coco wags its tail",
+          "caption": "OPEN ✨",
+          "sfx": "pop + sparkle",
+          "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 5s. Bobi lifts the lid, soft golden sparkles float up and a small fluffy teddy bear gently peeks out and waves; Coco wags its tail. Calm and cozy, no sudden jump. Camera: close on the box, tilt up with the sparkles."
+        },
+        {
+          "t": 14.0,
+          "visual": "Roblox-style blocky characters: Bibo (boy, red baseball cap, yellow t-shirt), Bobi (girl, mint ribbon headband, pastel pink t-shirt), Coco (small cream-and-yellow blocky puppy). Coco plays with the lid: on, off, on, off; Bibo lifts his cap, Bobi claps and laughs",
+          "caption": "OPEN ↔ CLOSED 🔁",
+          "sfx": "pop x4 + giggle",
+          "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 5s. Coco nudges the lid on and off the box four times in rhythm, the teddy bear waving each time it opens; Bibo lifts his cap, Bobi claps and laughs; end on the split-frame layout of the opening (loop). Camera: medium shot, then settle back to the opening split."
+        }
+      ],
+      "narration": [
+        [
+          0.4,
+          "Open!"
+        ],
+        [
+          1.0,
+          "Closed!"
+        ],
+        [
+          1.8,
+          "Opposites!"
+        ],
+        [
+          4.2,
+          "Closed!"
+        ],
+        [
+          5.2,
+          "The box is closed."
+        ],
+        [
+          7.3,
+          "Knock, knock!"
+        ],
+        [
+          9.2,
+          "Open!"
+        ],
+        [
+          10.2,
+          "The box is open!"
+        ],
+        [
+          12.2,
+          "A teddy bear!"
+        ],
+        [
+          14.2,
+          "Open!"
+        ],
+        [
+          14.9,
+          "Closed!"
+        ],
+        [
+          15.6,
+          "Open!"
+        ],
+        [
+          16.3,
+          "Closed!"
+        ]
+      ],
+      "cta": "Like & Follow to get smarter! 🧠 · Team 🎁 or Team ✨? Comment! 👇 · Next: Opposite Words #7",
+      "notes": "[카피] 설명문: Open or closed? Learn opposites with a Christmas present and Bibo, Bobi and Coco 🎁✨ / 해시태그: #shorts #opposites #englishforkids #kidsvideo #엄마표영어 #유아영어 #kidslearning / 틱톡 첫 댓글: Team 🎁 or Team ✨? 👇❤️ · 12/15 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). Ep 22 CTA 'Next: Opposite Words #6'를 잇는 편. 반대말은 OPEN/CLOSED(형용사) — 'close'로 읽히지 않게 caption·대사 모두 CLOSED. 상자에서 나오는 건 곰인형이 '살짝 고개를 내미는' 정도로(깜짝 상자처럼 튀어나오면 무서울 수 있음). 마지막 반복 4회는 16.9초쯤 끝남, 길면 마지막 'Closed!' 한 번만 남김.",
+      "playlist": "Opposite Words"
+    },
+    {
+      "id": "ep-29",
+      "title": "Coco's Silly Weekend! 🧢 Where's Bibo's Hat? | BloxABC #shorts",
+      "series": "Coco's Silly Weekend",
+      "target_age": "3-5",
+      "platforms": {
+        "youtube": "08:00",
+        "tiktok": "08:00",
+        "instagram": "08:00"
+      },
+      "status": "ready",
+      "date": "2026-12-19",
+      "hook": "Badge `Coco's Weekend #1` + Bibo patting his bare head, no red cap. 「Where is my hat?」",
+      "scenes": [
+        {
+          "t": 0.0,
+          "visual": "Roblox-style blocky characters: Bibo (boy, red baseball cap, yellow t-shirt), Bobi (girl, mint ribbon headband, pastel pink t-shirt), Coco (small cream-and-yellow blocky puppy). Blox House living room with a small Christmas tree; Bibo pats his bare head — his red cap is gone; Bobi and Coco look on",
+          "caption": "Where's my hat? 🧢",
+          "sfx": "whoosh + egg tap ding",
+          "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 4s. Open mid-action: tight shot on Bibo's bare blocky head as his hand pats it twice, then quick pull-back to show the living room and the small Christmas tree; Bobi and Coco turn toward him. Camera: fast push-out, slight bounce."
+        },
+        {
+          "t": 4.0,
+          "visual": "Roblox-style blocky characters: Bibo (boy, red baseball cap, yellow t-shirt), Bobi (girl, mint ribbon headband, pastel pink t-shirt), Coco (small cream-and-yellow blocky puppy). Bobi searches the sofa, Bibo checks the toy box, both shrug; Coco sneaks behind the tree",
+          "caption": "Not here... not here! 🛋️",
+          "sfx": "pop x2",
+          "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 5s. Bobi lifts sofa cushions, Bibo digs in the toy box and toys pop up; both turn to camera and shrug at the same time. Camera: whip-pan sofa to toy box, hold on the double shrug."
+        },
+        {
+          "t": 9.0,
+          "visual": "Roblox-style blocky characters: Bibo (boy, red baseball cap, yellow t-shirt), Bobi (girl, mint ribbon headband, pastel pink t-shirt), Coco (small cream-and-yellow blocky puppy). Coco waddles out wearing Bibo's red cap pulled over its eyes and bumps into the tree",
+          "caption": "Coco?! 🐶",
+          "sfx": "giggle + boing",
+          "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 5s. Behind the tree a red cap bobs; Coco waddles out with the cap over its eyes and bumps softly into the tree, ornaments jingle. Camera: low angle at puppy height, slow push-in on Coco."
+        },
+        {
+          "t": 14.0,
+          "visual": "Roblox-style blocky characters: Bibo (boy, red baseball cap, yellow t-shirt), Bobi (girl, mint ribbon headband, pastel pink t-shirt), Coco (small cream-and-yellow blocky puppy). Coco runs off with the red cap, Bibo chases, Bobi laughs and claps",
+          "caption": "COME BACK! 🏃",
+          "sfx": "whoosh + squeak",
+          "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 5s. Coco trots off in a little circle with the cap, Bibo chases, Bobi laughs and claps; end with Coco stopping beside Bibo's head in the same framing as the first shot (loop). Camera: follow-pan, then settle back to the opening close-up."
+        }
+      ],
+      "narration": [
+        [
+          0.35,
+          "Where is my hat?"
+        ],
+        [
+          1.6,
+          "My red hat!"
+        ],
+        [
+          4.2,
+          "Not on the sofa!"
+        ],
+        [
+          5.6,
+          "Not in the toy box!"
+        ],
+        [
+          7.3,
+          "Hmm..."
+        ],
+        [
+          9.2,
+          "Coco!"
+        ],
+        [
+          10.0,
+          "That's my hat!"
+        ],
+        [
+          11.3,
+          "Coco can't see!"
+        ],
+        [
+          14.2,
+          "Come back, Coco!"
+        ],
+        [
+          15.5,
+          "Silly Coco!"
+        ]
+      ],
+      "cta": "Like & Follow to get smarter! 🧠 · Silly Coco! Comment 🐶 if you laughed! 👇 · Next: Coco's Weekend #2 🎅",
+      "notes": "[카피] 설명문: Where is Bibo's red hat? Silly Coco has it! 🧢🐶 / 해시태그: #shorts #englishforkids #kidsvideo #funnypuppy #엄마표영어 #유아영어 #kidslearning / 틱톡 첫 댓글: Team 🧢 or Team 🐶? 👇❤️ · 12/15 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). ep-12(idea) 대본을 새 번호로 옮김 — 하피가 Ep 12 번호를 'Santa's Gift Box #2'에 이미 써서 충돌했기 때문. 원본 훅 대사의 'Not on the sofa! Not in the toy box!'가 화면(4초 소파 수색)보다 먼저 나와 4.2·5.6초로 옮김. 장면은 ep-12 그대로. 다음 편은 ep-26 Santa Coco(12/20).",
+      "playlist": "Coco's Silly Weekend"
     }
   ]
 }
