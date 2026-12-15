@@ -186,3 +186,14 @@ python3 build.py portrait_mux
 | 오디오 | AAC-LC 48kHz 스테레오 192kbps |
 | 라우드니스 | 통합 -14.04 LUFS · True Peak -0.89 dBTP · LRA 2.8 LU |
 | 에피소드 간 편차 | 각 편 -14.03~-14.27 LUFS → 개별 게인 보정 후 재정규화 |
+
+### 무료 16:9 플레이트 (`free_plates.py`)
+
+AI 플레이트(`gen_plates.py`, 과금) 대신 쓸 수 있는 무료판입니다. 같은 `wide/src/ep{N}_s{1..4}.png`를 읽어 `wide/plates/ep{NN}_s{1..4}.png`를 씁니다.
+
+```bash
+python3 free_plates.py 11 16 --sheet              # blur: 세로 원본 가운데 + 흐린 양옆 (자막은 남음)
+python3 free_plates.py 11 16 --mode crop --y 0.5 --force --sheet   # 16:9 띠로 자르기 (머리·발 잘림 확인)
+```
+
+이미 있는 플레이트는 `--force` 없이는 덮어쓰지 않습니다. `--sheet`는 편마다 2×2 확인용 `contact_epNN.png`를 만듭니다.
