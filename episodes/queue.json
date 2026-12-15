@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T07:10:00+09:00",
+  "updated_at": "2026-12-16T06:50:00+09:00",
   "updated_by": "hapi",
   "brand": {
     "channel": "BloxABC",
@@ -1323,7 +1323,7 @@
         "tiktok": "08:00",
         "instagram": "08:00"
       },
-      "status": "ready",
+      "status": "scheduled",
       "date": "2026-12-16",
       "hook": "Badge `Count #2` + giant 4 and 5 Blox number blocks, Coco on top. 「Four! Five! Count with us!」",
       "scenes": [
@@ -1404,7 +1404,12 @@
       ],
       "cta": "Like & Follow to get smarter! 🧠 · Count all five with Coco on our site! (link in profile) · Next: Count with Coco #3",
       "notes": "[카피] 설명문: Four stars and five cars! Count to 5 with Bibo, Bobi and Coco 🔢⭐ / 해시태그: #shorts #counting #numbersforkids #englishforkids #엄마표영어 #유아영어 #kidslearning / 틱톡 첫 댓글: Team ⭐ or Team 🚗? 👇 · 12/15 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). Ep 13 CTA 'Next: Count with Coco #2 ⭐🚗 (4 and 5!)'를 잇는 편. 사이트 games/count-with-coco.html 4·5라운드(별 4개 Bibo, 자동차 5대 Bobi)와 같은 사물·캐릭터. 'Number Blocks' 표현은 쓰지 않음(BBC Numberblocks 혼동). 마지막 '1~5' 세기는 15.2초 시작, 17.3초 전에 끝나야 CTA와 안 겹침 — 길면 'One to five!'를 뺌.",
-      "playlist": "Count with Coco"
+      "playlist": "Count with Coco",
+      "links": {
+        "youtube": "https://youtube.com/shorts/OohBq1GSoK4",
+        "tiktok": "scheduled 2026-12-16 08:00 KST",
+        "instagram": "scheduled 2026-12-16 08:00 KST"
+      }
     },
     {
       "id": "ep-19",
@@ -1416,7 +1421,7 @@
         "tiktok": "12:30",
         "instagram": "13:30"
       },
-      "status": "ready",
+      "status": "scheduled",
       "date": "2026-12-16",
       "hook": "Badge `Mystery Box #2` + Bobi shaking a big green gift box under the Christmas tree. 「What's in the box?」",
       "scenes": [
@@ -1493,7 +1498,12 @@
       ],
       "cta": "Like & Follow to get smarter! 🧠 · Open Box #2 on our site! (link in profile) · Next: Mystery Box #3 🎁",
       "notes": "[카피] 설명문: What's in the gift box? Listen, look at the shadow, and guess in 3 seconds! 🎁🐄 / 해시태그: #shorts #guessinggame #englishforkids #kidslearning #엄마표영어 #유아영어 #christmas / 틱톡 첫 댓글: Did you guess before 1? Comment 🐄 if you got it! 👇 · 12/15 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). Ep 15 구조 그대로(소리 → 그림자 → 3초 → 단어 하나). 사이트 games/mystery-box.html Box #2 = 소(cow, 'Moo, moo!', 담당 Bobi)와 맞춤. 첫 프레임과 4초 장면에 소가 보이면 안 됨. 'moo' 효과음은 무섭지 않게 짧고 높게.",
-      "playlist": "Mystery Box"
+      "playlist": "Mystery Box",
+      "links": {
+        "youtube": "https://youtube.com/shorts/lpdzPlIIMyU",
+        "tiktok": "scheduled 2026-12-16 12:30 KST",
+        "instagram": "scheduled 2026-12-16 13:30 KST"
+      }
     },
     {
       "id": "ep-20",
@@ -1505,7 +1515,7 @@
         "tiktok": "17:00",
         "instagram": "19:30"
       },
-      "status": "ready",
+      "status": "scheduled",
       "date": "2026-12-16",
       "hook": "Badge `Phonics #6` + P Q R letters on three eggs in the snow. 「P, Q, R! Phonics egg time!」",
       "scenes": [
@@ -1614,7 +1624,12 @@
       ],
       "cta": "Like & Follow to get smarter! 🧠 · Which egg was the silliest? Comment! 👇 · Next: S T U",
       "notes": "[카피] 설명문: P, Q, R! Crack three snowy phonics eggs with Bibo, Bobi and Coco 🥚❄️ / 해시태그: #shorts #phonics #alphabet #abc #englishforkids #엄마표영어 #유아영어 #kidslearning / 틱톡 첫 댓글: Team 🐧, Team 👑 or Team 🤖? 👇 · 12/15 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). Ep 16 CTA 'Next: P Q R'를 잇는 편, 나레이션 타이밍은 Ep 16과 같음. Q는 /kw/ 소리라 'Q! Q!'를 글자 이름으로 읽음(Ep 16과 같은 방식). 파닉스가 조회 최강이라 저녁 슬롯. 사이트 phonics 게임은 A–L 세트만 있어 M–R 추가 필요(사이트 작업, 이 편 제작과는 무관).",
-      "playlist": "Phonics Egg"
+      "playlist": "Phonics Egg",
+      "links": {
+        "youtube": "https://youtube.com/shorts/OY1LV1BjIjc",
+        "tiktok": "scheduled 2026-12-16 17:00 KST",
+        "instagram": "scheduled 2026-12-16 19:30 KST"
+      }
     },
     {
       "id": "ep-21",
@@ -1624,7 +1639,7 @@
       "platforms": {
         "tiktok": "21:00"
       },
-      "status": "ready",
+      "status": "scheduled",
       "date": "2026-12-16",
       "hook": "Badge `Colors #2` + three paint buckets: green, orange, purple. 「Green! Orange! Purple!」",
       "scenes": [
@@ -1713,7 +1728,10 @@
       ],
       "cta": "Which color is your favorite? Comment! 👇 · Like & Follow · Next: Colors #3",
       "notes": "[카피] 설명문: Green, orange, purple! Paint with Bibo, Bobi and Coco 🎨 / 해시태그: #shorts #colors #colorsforkids #englishforkids #엄마표영어 #유아영어 #kidslearning / 틱톡 첫 댓글: Team 🟢, Team 🟠 or Team 🟣? 👇 · 12/15 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). Ep 9 CTA 'Next: Green Orange Purple'를 잇는 편. Ep 9처럼 틱톡 21:00 전용 안(유튜브·인스타 3슬롯은 ep-18·19·20). 하피가 21:00에 자체 편(Coco's Gag #2 등)을 넣는다면 이 편은 다른 날 3채널 슬롯으로 옮겨도 됨. 물감은 코코 몸에 살짝 묻는 정도로, 지저분하거나 놀라는 느낌 없이.",
-      "playlist": "Colors"
+      "playlist": "Colors",
+      "links": {
+        "tiktok": "scheduled 2026-12-16 21:00 KST"
+      }
     },
     {
       "id": "ep-22",
