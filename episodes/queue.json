@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T06:50:00+09:00",
+  "updated_at": "2026-12-17T07:05:00+09:00",
   "updated_by": "hapi",
   "brand": {
     "channel": "BloxABC",
@@ -1743,7 +1743,7 @@
         "tiktok": "08:00",
         "instagram": "08:00"
       },
-      "status": "ready",
+      "status": "scheduled",
       "date": "2026-12-17",
       "hook": "Badge `Opposite #5` + split screen: Coco smiling / Coco droopy-eared. 「Happy! Sad! Opposites!」",
       "scenes": [
@@ -1828,7 +1828,12 @@
       ],
       "cta": "Like & Follow to get smarter! 🧠 · Match HAPPY and SAD in our game! (link in profile) · Next: Opposite Words #6",
       "notes": "[카피] 설명문: Happy or sad? Learn opposites with Bibo, Bobi and Coco 😊😢 / 해시태그: #shorts #opposites #englishforkids #feelings #엄마표영어 #유아영어 #kidslearning / 틱톡 첫 댓글: Make a happy face! Comment 😊 👇 · 12/15 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). Opposite Words 5번째(BIG/SMALL·HOT/COLD·UP/DOWN·FAST/SLOW 다음). 사이트 games/opposite-match.html의 다섯 번째 짝 HAPPY/SAD와 맞춤. SAD 장면은 잠깐, 부드럽게 — 울거나 무서운 표현 없이 바로 HAPPY로 돌아오게.",
-      "playlist": "Opposite Words"
+      "playlist": "Opposite Words",
+      "links": {
+        "youtube": "https://youtube.com/shorts/IO9pePctxUc",
+        "tiktok": "scheduled 2026-12-17 08:00 KST",
+        "instagram": "scheduled 2026-12-17 08:00 KST"
+      }
     },
     {
       "id": "ep-23",
@@ -1840,7 +1845,7 @@
         "tiktok": "12:30",
         "instagram": "13:30"
       },
-      "status": "ready",
+      "status": "scheduled",
       "date": "2026-12-17",
       "hook": "Badge `Quiz #2`. Three '?' cards under the Christmas tree. 「One of these is NOT like the others!」",
       "scenes": [
@@ -1917,7 +1922,12 @@
       ],
       "cta": "Did you get both? Comment YES! 👇 · Like & Follow · Next: 3-Second Quiz #3",
       "notes": "[카피] 설명문: Dog, car, cat... which one is NOT like the others? Find it in 3 seconds! 🔍 / 해시태그: #shorts #quiz #oddoneout #englishforkids #kidslearning #엄마표영어 #brainteaser / 틱톡 첫 댓글: Team 🚗 or Team ⚽? Did you get both? 👇 · 12/15 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). Ep 10 구조 그대로(? 카드 → 공개+카운트다운 → 정답 → 1.5초 보너스). #1은 같은 것/다른 것, #2는 '동물이 아닌 것' 분류로 한 단계 올림. 첫 프레임에는 정답이 안 보이게. 보너스 'ball'은 과일이 아님을 화면으로만 보여 줌(대사 짧게).",
-      "playlist": "3-Second Quiz"
+      "playlist": "3-Second Quiz",
+      "links": {
+        "youtube": "https://youtube.com/shorts/ekfTcexHVWo",
+        "tiktok": "scheduled 2026-12-17 12:30 KST",
+        "instagram": "scheduled 2026-12-17 13:30 KST"
+      }
     },
     {
       "id": "ep-24",
@@ -1929,7 +1939,7 @@
         "tiktok": "17:00",
         "instagram": "19:30"
       },
-      "status": "ready",
+      "status": "scheduled",
       "date": "2026-12-17",
       "hook": "Badge `Phonics #7` + S T U letters on three eggs under the Christmas tree. 「S, T, U! Phonics egg time!」",
       "scenes": [
@@ -2038,7 +2048,12 @@
       ],
       "cta": "Like & Follow to get smarter! 🧠 · Which egg was the silliest? Comment! 👇 · Next: V W X",
       "notes": "[카피] 설명문: S, T, U! Crack three Christmas phonics eggs with Bibo, Bobi and Coco 🥚🎄 / 해시태그: #shorts #phonics #alphabet #abc #englishforkids #엄마표영어 #유아영어 #kidslearning / 틱톡 첫 댓글: Team ⛄, Team 🚂 or Team ☂️? 👇 · 12/15 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). Ep 20 CTA 'Next: S T U'를 잇는 편, 나레이션 타이밍은 Ep 16·20과 같음. U는 단모음 /ʌ/의 umbrella(장모음 unicorn 아님). 시즌 소품(트리·눈송이) 유지. 파닉스는 하루 1편 저녁 슬롯 원칙.",
-      "playlist": "Phonics Egg"
+      "playlist": "Phonics Egg",
+      "links": {
+        "youtube": "https://youtube.com/shorts/e9TkqrsOV8U",
+        "tiktok": "scheduled 2026-12-17 17:00 KST",
+        "instagram": "scheduled 2026-12-17 19:30 KST"
+      }
     },
     {
       "id": "ep-25",

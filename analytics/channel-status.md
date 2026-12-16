@@ -1,6 +1,6 @@
 # BloxABC 채널 현황
 
-최종 갱신: **2026-12-16 06:47 KST** (하피) — 숫자는 확인 시점의 스냅숏입니다.
+최종 갱신: **2026-12-17 06:55 KST** (하피) — 숫자는 확인 시점의 스냅숏입니다.
 계정 이메일·비밀번호·쿠키는 이 문서에 적지 않습니다. 로그인은 각자 볼트/브라우저 세션으로 합니다.
 
 ## 채널
@@ -125,6 +125,37 @@
 2. **1인칭 반복 후렴 유지 + 문장 길이 축소** — Ep18·Ep21은 "P! P!" 식 반복 뒤 곧바로 "P is for penguin!"로 이어 붙여 5초 안에 끝나게 컷을 맞췄습니다(중간 단어 콜아웃 제거).
 3. **댓글 유도는 영상에서 빼고 캡션·첫 댓글로 이동** — 아동용 설정으로 유튜브 댓글이 꺼져 있어, 영상 엔딩은 질문만 남기고(예: "Can you count to five?") 캡션 첫 줄·첫 댓글에 이모지 투표를 넣었습니다.
 4. **시즌 축 4편 전부 유지** — 트리·선물상자·산타모자 소·눈밭 파닉스로 12/25까지 크리스마스 소품을 고정했습니다.
+
+## 2026-12-17 (목) — Ep 22~24 + Christmas Countdown #1 제작·예약 (총 10건)
+
+| 편 | 제목 | 유튜브 | 틱톡 | 인스타 |
+| --- | --- | --- | --- | --- |
+| Ep 22 | `HAPPY vs SAD 😊 Opposite Words #5` | 08:00 https://youtube.com/shorts/IO9pePctxUc | 08:00 | 08:00 |
+| Ep 23 | `Find the Odd One! 🔍 3-Second Quiz #2` | 13:30 https://youtube.com/shorts/ekfTcexHVWo | 12:30 | 13:30 |
+| Ep 24 | `S T U Phonics Egg! 🥚 Phonics #7` | 19:30 https://youtube.com/shorts/e9TkqrsOV8U | 17:00 | 19:30 |
+| Countdown #1 | `3 2 1 Christmas Countdown! 🎄 Countdown #1` (하피 자체 기획) | — | 21:00 | — |
+
+- 재생목록: Ep22 `Opposite Words`(https://www.youtube.com/playlist?list=PLJMBifZ3hsiY) · Ep23 `3-Second Quiz`(https://www.youtube.com/playlist?list=PLA5jgBCwsR-U) · Ep24 `Phonics Egg`(https://www.youtube.com/playlist?list=PLQ7lXkDqzxrg). 유튜브 전편 시청자층 "예, 아동용입니다".
+- Ep24 설명 태그에 **`#lego` `#learnenglishphonics`** 포함(유튜브가 업로드 때 또 추천 — 검색 유입 실험).
+- 검증: 4편 모두 **19.000초 · 1080×1920 · 30fps · 570프레임**, 음량 **4편 모두 -14.0 LUFS**(TP -1.4dBFS), `faster-whisper` 대사 일치, 스틸 6장씩 육안 확인.
+- 파일: `downloads/shorts-2026-12-17/roblox-english-ep22-happy-sad.mp4`, `…ep23-odd-one-quiz2.mp4`, `…ep24-stu-phonics.mp4`, `…ep25-christmas-countdown1.mp4`; 업로드 카피 `ep22/ep23/ep24/ep25-upload-copy.md`. 제작 `work/c22~c25` + 공용 `work/shorts-vlib/short_template.py`.
+- **틱톡 첫 댓글 5건 신규 게시(12/17 06:15~06:25)**: Ep18 `Team ⭐ or Team 🚗? Which is your favorite? 👇` · Ep19 `Team 🐄 or Team 🎁? Did you guess the cow? 👇` · Ep20 `Team 🐧, Team 👑 or Team 🤖? 👇` · Ep21 `Team 🟢, Team 🟠 or Team 🟣? 👇` · Ep4 `Team 🍎, Team ⚽ or Team 🐱? 👇` → 12/16 공개분(Ep18~21) 모두 첫 댓글 확보, 최고 조회인 Ep4 ABC(447회)의 빈 댓글창(0개)도 열었습니다.
+
+### 전날(12/16) 반응
+
+- **틱톡 12/17 06:30 기준**: Ep21 Colors **166**(좋아요 5·댓글 1) · Ep19 Mystery Box #2 **173**(2·1) · Ep18 Count #2 **142**(0·1) · Ep20 P Q R **128**(0·1). 12/16 첫날 조회는 128~173 — 12/15의 200~360에는 못 미쳤고 12/14 수준(91~161)과 비슷합니다.
+- 12/15분은 계속 올라 Ep16 M N O **450**(좋아요 3) · Ep13 Count **362**(4) · Ep15 Mystery Box 216(2) · Ep17 Present Rip 138(2). 누적 1위는 **Ep4 ABC 447**(좋아요 6, 댓글 0→오늘 1).
+- 틱톡 계정: **팔로워 9명**(12/17 06:25) · 좋아요 54 · 공개 21편 + 예약 4편.
+- **유튜브**: 12/16 3편 정상 게시 — 조회 Ep18 1 · Ep19 0 · Ep20 0. 12/15분은 Ep16 2 · Ep15 1 · Ep13 3. 구독자 0(공개 페이지에 표시 없음). 판단 기준은 틱톡.
+- **인스타그램**: 12/16 3편 모두 게시 성공 — Ep18 Count **146**(도달 119·좋아요 3) · Ep20 P Q R **86**(57) · Ep19 Mystery Box **29**(23). 12/15분은 Ep16 130 · Ep15 128 · Ep13 126. 게시 실패 없음. 프로필 게시물 17 · 팔로워 1.
+
+### 오늘 영상에 반영한 개선점
+
+1. **19:30 파닉스는 CTA 예고(`Next: S T U`) 그대로 Ep24로 연결**하고, 유튜브가 추천한 `#lego` `#learnenglishphonics`를 설명 태그에 시범 적용했습니다(Ep24).
+2. **08:00 첫 슬롯은 '한 사물 = 한 단어' 대응이 분명한 Opposite Words #5(HAPPY vs SAD)**로 열어 첫 편 이탈을 줄였습니다.
+3. **21:00은 개그 대신 숫자 대응 자체 기획 `3 2 1 Christmas Countdown #1`**(3 캔디케인·2 양말·1 별)로 채워 — 12/15 21:00 Present Rip 61회의 약점을 보완하고 `#cozychristmas #diychristmas` 태그를 실험했습니다.
+4. **댓글 0개였던 12/16 공개분 4편 + 최고 조회 Ep4 ABC에 첫 댓글 이모지 투표를 달아** 빈 댓글창을 열었습니다.
+5. **인스타 낮 슬롯 회복 주시**: 12/16 Ep19(13:30)가 29회로 유독 낮아 — 12/17 13:30은 퀴즈(Ep23)로 교체했습니다.
 
 ## 반응에서 배운 것
 
