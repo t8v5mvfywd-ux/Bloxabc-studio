@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T07:05:00+09:00",
+  "updated_at": "2026-12-18T08:20:00+09:00",
   "updated_by": "hapi",
   "brand": {
     "channel": "BloxABC",
@@ -2065,7 +2065,7 @@
         "tiktok": "08:00",
         "instagram": "08:00"
       },
-      "status": "ready",
+      "status": "scheduled",
       "date": "2026-12-18",
       "hook": "Badge `Riddle #3` + a big white sheet hiding something tall, Coco tugging the corner. 「Three clues. Three seconds. What am I?」",
       "scenes": [
@@ -2146,7 +2146,13 @@
       ],
       "cta": "Did you get it? Comment YES! 👇 · Like & Follow · Next: What Am I? #4",
       "notes": "[카피] 설명문: Green, lights, a star on top... what am I? Guess in 3 seconds! 🎄 / 해시태그: #shorts #riddles #riddlesforkids #englishforkids #christmas #엄마표영어 #kidslearning / 틱톡 첫 댓글: Did you get it before 1? Comment 🎄! 👇 · 12/15 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). Ep 7 구조 그대로(단서 3개 → 3초 → 공개). #1 눈사람·#2 선물상자와 겹치지 않게 크리스마스 트리. 첫 프레임에 트리가 보이면 안 됨(천 아래 형태도 애매하게). 사이트 worksheets/riddles.html과 같은 시리즈.",
-      "playlist": "3-Second Riddle"
+      "playlist": "3-Second Riddle",
+      "links": {
+        "youtube": "https://youtube.com/shorts/ESkKfx4JH8M",
+        "tiktok": "scheduled",
+        "instagram": "scheduled"
+      },
+      "video_file": "downloads/shorts-2026-12-18/roblox-english-ep25-xmas-riddle3.mp4"
     },
     {
       "id": "ep-26",
@@ -2154,12 +2160,12 @@
       "series": "Coco's Silly Weekend",
       "target_age": "3-5",
       "platforms": {
-        "youtube": "08:00",
-        "tiktok": "08:00",
-        "instagram": "08:00"
+        "youtube": "13:30",
+        "tiktok": "12:30",
+        "instagram": "13:30"
       },
-      "status": "ready",
-      "date": "2026-12-20",
+      "status": "scheduled",
+      "date": "2026-12-18",
       "hook": "Badge `Coco's Weekend #2` + Coco in a too-big Santa hat dragging a little red sack. 「Ho, ho, ho! Is that Santa?」",
       "scenes": [
         {
@@ -2235,7 +2241,13 @@
       ],
       "cta": "Like & Follow to get smarter! 🧠 · What would Santa Coco bring you? Comment an emoji! 👇 · Next: Coco's Weekend #3",
       "notes": "[카피] 설명문: Ho, ho, ho! Santa Coco brings silly presents to Bibo and Bobi 🎅🐶🎁 / 해시태그: #shorts #christmas #englishforkids #kidsvideo #엄마표영어 #유아영어 #kidslearning / 틱톡 첫 댓글: Team 🧦, Team 🥿 or Team 🦴? 👇❤️ · 12/15 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 주말 편(일) + 크리스마스 편. 12/14 03:45 예약 작업이 쓰려던 '산타 모자 편'을 다시 씀. ep-29(토, 모자 숨기기)와 겹치지 않게 모자가 눈을 가리는 개그는 빼고 '엉뚱한 선물' 개그로 바꿈. 장면 자막이 단어(SOCK·SLIPPER·BONE) 역할. 모든 대사 17.0초 전에 끝남. 댓글 유도는 이모지로만(아이 개인정보 묻지 않음).",
-      "playlist": "Coco's Silly Weekend"
+      "playlist": "Coco's Silly Weekend",
+      "links": {
+        "youtube": "https://youtube.com/shorts/gDtDo_hGPiI",
+        "tiktok": "scheduled",
+        "instagram": "scheduled"
+      },
+      "video_file": "downloads/shorts-2026-12-18/roblox-english-ep26-santa-coco.mp4"
     },
     {
       "id": "ep-27",
@@ -2247,7 +2259,7 @@
         "tiktok": "17:00",
         "instagram": "19:30"
       },
-      "status": "ready",
+      "status": "scheduled",
       "date": "2026-12-18",
       "hook": "Badge `Phonics #8` + V W X letters on three eggs under the Christmas tree. 「V, W, X! Phonics egg time!」",
       "scenes": [
@@ -2356,7 +2368,13 @@
       ],
       "cta": "Like & Follow to get smarter! 🧠 · Which egg was the silliest? Comment! 👇 · Next: Y Z, the last eggs!",
       "notes": "[카피] 설명문: V, W, X! Crack three Christmas phonics eggs with Bibo, Bobi and Coco 🥚🎄 / 해시태그: #shorts #phonics #alphabet #abc #englishforkids #엄마표영어 #유아영어 #kidslearning / 틱톡 첫 댓글: Team 🎻, Team 🎁 or Team 🦊? 👇❤️ · 12/15 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). Ep 24 CTA 'Next: V W X'를 잇는 편(12/14 예약 작업이 쓰려던 'Phonics Egg #8'). 나레이션 타이밍은 Ep 24 기준, 단 W는 'double-you'로 길어서 0.6초 간격으로 벌림 — TTS 후 14.18초 X 구간과 겹치면 'Wheee, Coco!'를 뺌. X는 끝소리 /ks/라서 'Fox ends with X!'(xylophone 아님). 파닉스는 하루 1편 저녁 슬롯 원칙. 다음 Phonics #9(Y Z)는 아직 대본 없음.",
-      "playlist": "Phonics Egg"
+      "playlist": "Phonics Egg",
+      "links": {
+        "youtube": "https://youtube.com/shorts/hDCxGNczzww",
+        "tiktok": "scheduled",
+        "instagram": "scheduled"
+      },
+      "video_file": "downloads/shorts-2026-12-18/roblox-english-ep27-vwx-phonics.mp4"
     },
     {
       "id": "ep-28",

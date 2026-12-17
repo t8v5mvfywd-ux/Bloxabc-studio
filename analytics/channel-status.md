@@ -1,6 +1,6 @@
 # BloxABC 채널 현황
 
-최종 갱신: **2026-12-17 06:55 KST** (하피) — 숫자는 확인 시점의 스냅숏입니다.
+최종 갱신: **2026-12-18 08:20 KST** (하피) — 숫자는 확인 시점의 스냅숏입니다.
 계정 이메일·비밀번호·쿠키는 이 문서에 적지 않습니다. 로그인은 각자 볼트/브라우저 세션으로 합니다.
 
 ## 채널
@@ -177,3 +177,35 @@
 - 12/18~25 `Christmas Countdown` 미니 시리즈(매 편 다른 크리스마스 사물) 편성 검토.
 - 틱톡 첫 댓글 시드는 Ep6~Ep9·Ep15~Ep17까지 완료(12/16). 다음은 공개 후 새 편(12/16분)에 적용.
 - `episodes/queue.json`의 `ready` 대기분이 0편 — 12/15 편성부터는 새 대본이 필요합니다(Ep12~15는 `idea` 상태로 남아 있음).
+
+
+## 2026-12-18 (금) 예약 완료 — 4편 · 총 10건
+
+- **Ep 25** `What Am I? 🎄 Christmas Riddle! | 3-Second Riddle #3` — 유튜브 08:00 https://youtube.com/shorts/ESkKfx4JH8M (재생목록 `3-Second Riddle`) · 틱톡 08:00 · 인스타 08:00
+- **Ep 26** `Coco's Silly Weekend! 🎅 Santa Coco's Presents` — 유튜브 13:30 https://youtube.com/shorts/gDtDo_hGPiI (**재생목록 `Coco's Silly Weekend` 신규 생성**) · 틱톡 12:30 · 인스타 13:30
+- **Ep 27** `V W X Phonics Egg! 🥚 Phonics #8` — 유튜브 19:30 https://youtube.com/shorts/hDCxGNczzww (재생목록 `Phonics Egg`, 태그 `#lego` `#learnenglishphonics` 유지) · 틱톡 17:00 · 인스타 19:30
+- **Countdown #2** `2 1 Christmas Countdown! 🔔 Countdown #2` (하피 자체 기획, 틱톡 21:00 전용) — 2 캔디케인+리본 🍬🎀 · 1 종 🔔
+- 검증: 4편 모두 **19.000초 · 1080×1920 · 30fps · 570프레임**, 음량 **-14.1 / -14.0 / -14.0 / -14.0 LUFS**(TP -1.4~-1.5dBFS), `faster-whisper` 대사 일치(Ep27은 "Wheee, Coco!"→"Go, go, Coco!"·"Ho, ho, ho!"→"Jingle bells!"로 바꿔 재검증), 스틸 6장씩 육안 확인.
+- 파일: `downloads/shorts-2026-12-18/roblox-english-ep25-xmas-riddle3.mp4`·`…ep26-santa-coco.mp4`·`…ep27-vwx-phonics.mp4`·`…ep28-christmas-countdown2.mp4`, 카피 `ep25~ep28-upload-copy.md`, 제작 `work/d18a~d18d` + 공용 `work/shorts-vlib/short_template.py`.
+- **틱톡 첫 댓글 4건 신규(12/18 06:20~06:35)**: Countdown #1 `Team 🍬, Team 🧦 or Team ⭐? Which one is your pick? 👇❤️` · Ep24 `Team ⛄, Team 🚂 or Team ☂️? Which is your favorite? 👇❤️` · Ep23 `Team 🚗 or Team ⚽? Which one is NOT like the others? 👇❤️` · Ep22 `Team 😊 or Team 😢? Happy or sad today? 👇❤️` → 12/17 공개분 4편 전부 댓글 1 확보(각 영상 0→1).
+
+### 전날(12/17) 반응
+
+- **틱톡(12/18 06:45 기준)**: Ep22 HAPPY/SAD **174**(좋아요 2) · Ep23 Odd One **142**(0) · Ep24 S T U **130**(2) · Countdown #1 **109**(2) — 12/17 공개분 모두 댓글 0이었음(오늘 시드로 1). 누적 1위는 여전히 **Ep4 ABC 447**. 계정 **팔로워 12 · 좋아요 60 · 공개 24편**.
+- **유튜브**: Ep22 0 · Ep23 0 · Ep24 1 (구독자 0). 롱폼 합본 3:05편은 4회. `#lego` 태그 실험은 24시간 내 조회 차이를 만들지 못했습니다(0~1회 구간).
+- **인스타그램**: 12/17 3편 모두 게시 성공 — Ep22 **149**(도달 119) · Ep23 **133**(103) · Ep24 **97**(66). Ep25~27 예약 등록 확인, 실패 0건(목록의 `Ep11 게시 실패`는 12/14분 이력).
+
+### 오늘 영상에 반영한 개선점 (12/17 반응 기반)
+
+1. **08:00을 수수께끼(Ep25)로** — 대응이 분명한 '단서 3개 → 3초 → 공개' 구조를 첫 슬롯에 두고, 첫 프레임에서 정답(트리)이 보이지 않도록 배경의 트리·장식을 빼고 다시 그렸습니다.
+2. **개그 편은 '한 사물 = 한 단어'로 고정** — 12/15 Present Rip 61회의 약점을 반복하지 않도록 Ep26은 자막을 SOCK · SLIPPER · BONE 세 단어로만 두고 언박싱 리듬을 유지했습니다.
+3. **파닉스는 저녁 슬롯 원칙 유지 + 태그 실험 지속** — Ep27에 `#lego` `#learnenglishphonics`를 다시 넣어 표본을 2편으로 늘렸습니다(결과는 12/19 비교).
+4. **틱톡 첫 댓글 4건으로 12/17 전편 댓글창 개방** — 조회가 가장 높은 Ep22(174)에 먼저 달았습니다.
+5. **21:00은 Countdown 미니 시리즈 유지** — 12/17 Countdown #1이 109회(그날 4편 중 최저)였지만 21:00 슬롯 자체가 늦은 시간대라, 2→1로 이어 가며 12/25까지 시리즈 누적을 봅니다.
+
+### 다음 추천 편성 (2026-12-19~)
+
+- 12/19 08:00: **`Coco's Silly Weekend! 🧢 Where's Bibo's Hat?`**(queue ep-29 ready) — 토요일 Coco 편, 모자 찾기 참여형.
+- 12/19 13:30/19:30: **`What's in the Box? 🎁 Mystery Box #3`**(ep-30) · **`Y Z Phonics Egg! 🥚 Phonics #9`**(ep-31) — 파닉스 A~Z 완성편이라 롱폼 #2(`5-Minute Bedtime Phonics`) 합본 트리거.
+- 12/19 21:00: **Countdown #3 (1 …)** 방향 검토 — 12/25까지 매일 다른 크리스마스 사물.
+- 유튜브 구독자 0이 이어지는 동안은 틱톡·인스타 지표로 판단하고, 파닉스 A~Z가 모이는 12/19에 롱폼 합본 진행 여부를 정건님께 다시 알릴 것.
