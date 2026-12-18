@@ -8,7 +8,8 @@ Bobi and Coco come out in the same render style and scale.
 steps:
   1. cp <site repo>/assets/img/profile-icon.png $BLOX_CHAR_DIR/bibo_source.png
   2. python3 gen_refs.py cands      # 3 candidates each: bibo / bobi / coco sheets
-  3. 정건 picks one per character -> save as bibo_v1.png, bobi_v1.png, coco_v1.png
+  3. python3 gen_refs.py sheet      # numbered contact sheet per character for 정건
+     정건 picks one per character -> save as bibo_v1.png, bobi_v1.png, coco_v1.png
   4. python3 gen_refs.py trio       # trio_v1 candidates from the 3 picked sheets
   5. 정건 picks one -> trio_v1.png. Done: every still now uses these.
 
@@ -53,6 +54,30 @@ def cands(n=3):
             images(prompt, SRC, os.path.join(CHAR_DIR, f"cand_{name.lower()}_{i}.png"))
 
 
+def sheet():
+    """One contact sheet per character: candidates 1..n side by side, numbered."""
+    from PIL import Image, ImageDraw
+    for name in ("bibo", "bobi", "coco"):
+        files = sorted(f for f in os.listdir(CHAR_DIR) if f.startswith(f"cand_{name}_"))
+        if not files:
+            print("no candidates for", name)
+            continue
+        ims = [Image.open(os.path.join(CHAR_DIR, f)).convert("RGB") for f in files]
+        h = 768
+        ims = [im.resize((int(im.width * h / im.height), h)) for im in ims]
+        board = Image.new("RGB", (sum(im.width for im in ims) + 20 * (len(ims) + 1), h + 40), (255, 255, 255))
+        d = ImageDraw.Draw(board)
+        x = 20
+        for i, im in enumerate(ims, 1):
+            board.paste(im, (x, 20))
+            d.rectangle([x, 20, x + 70, 90], fill=(20, 20, 20))
+            d.text((x + 28, 45), str(i), fill=(255, 255, 255))
+            x += im.width + 20
+        out = os.path.join(CHAR_DIR, f"contact_{name}.png")
+        board.save(out)
+        print("ok", out, "=", ", ".join(files))
+
+
 def trio(n=3):
     from PIL import Image
     missing = [p for p in REF.values() if not os.path.exists(p)]
@@ -74,4 +99,4 @@ def trio(n=3):
 
 
 if __name__ == "__main__":
-    {"cands": cands, "trio": trio}.get((sys.argv[1:] or ["cands"])[0], cands)()
+    {"cands": cands, "sheet": sheet, "trio": trio}.get((sys.argv[1:] or ["cands"])[0], cands)()

@@ -44,7 +44,7 @@ git add -A && git commit -m "engine: 자막 팝인 이징 조정" && git push
 
 ### 하피 (매일 05:30 KST 자동 실행 — 그날 올릴 편의 제작·업로드)
 
-1. `main` 브랜치 pull — 최신 `engine/` 코드와 `episodes/queue.json` 을 받습니다.
+1. `main` 브랜치 pull — 최신 `engine/` 코드와 `episodes/queue.json` 을 받습니다. **캐릭터가 나오는 그림은 [`docs/characters.md`](docs/characters.md) 규칙대로**(0절 작업 메모가 있으면 먼저).
 2. `episodes/queue.json` 에서 `status: "ready"` 인 편(또는 오늘 슬롯의 다음 대기 편)을 고릅니다.
 3. 최신 `engine/` 코드로 **AI 이미지·영상 클립 생성 → TTS/BGM 믹싱 → 렌더 → 검증**
    (`ffprobe` 규격 확인 + `faster-whisper` 대사 확인 + 스틸 3장 육안 확인)

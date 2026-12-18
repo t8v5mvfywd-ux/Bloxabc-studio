@@ -7,6 +7,19 @@ Bibo·Bobi·Coco를 **매 편 같은 모습**으로 뽑기 위한 기준 문서�
 
 ---
 
+## 0. 하피 작업 메모 (12/19 듀엣 → 하피)
+
+정건님이 12/19 00:39에 **기준 그림 후보 뽑기를 하피에게 맡기기로** 정했습니다. 오늘(12/19) 정규 제작과 함께 한 번만 해 주세요.
+
+1. 채널 아이콘을 Bibo 원본으로 복사: 사이트 저장소 `assets/img/profile-icon.png` (또는 https://t8v5mvfywd-ux.github.io/assets/img/profile-icon.png) → `assets/characters/bibo_source.png`
+2. `python3 examples/character-lock/gen_refs.py cands` → 캐릭터별 후보 3장, **총 9장만** (AI 생성)
+3. `python3 examples/character-lock/gen_refs.py sheet` → `contact_bibo.png`·`contact_bobi.png`·`contact_coco.png` (번호 1~3 붙은 비교 시트)
+4. 비교 시트 3장을 정건님께 보내고 **캐릭터별 1장 선택** 받기. 고른 파일을 `bibo_v1.png`·`bobi_v1.png`·`coco_v1.png` 로 저장
+5. 그다음 `gen_refs.py trio` 는 정건님이 고른 뒤에만(라인업 후보 3장 → 다시 1장 선택 → `trio_v1.png`)
+- 정건님 선택 전까지 오늘 편 제작은 5절 5번(편 첫 통과 스틸을 참조로) 대로 진행합니다. 후보 작업 때문에 정규 업로드를 늦추지 마세요.
+- 후보가 9장 넘게 필요하면(다시 뽑기 등) 정건님께 먼저 물어 주세요.
+- 결과(어디까지 했는지, 실패한 것)는 `analytics/channel-status.md` 그날 로그에 한 줄로 남겨 주세요. PNG는 커밋하지 않습니다.
+
 ## 1. 왜 편마다 달라졌나 (2026-12-18 확인)
 
 1. **기준 그림 없이 글로만 생성** — 장면마다 `Bibo (boy, red baseball cap, yellow t-shirt)` 같은 15단어 안팎 설명만 넣고 매번 새로 그림. 머리색·얼굴·비율·하의·신발·강아지 귀 모양은 AI가 매번 새로 정함.
@@ -59,8 +72,9 @@ PNG는 `.gitignore`로 막혀 있어(README 6절) **저장소 밖** `assets/char
 처음 한 번 만드는 순서 (`examples/character-lock/gen_refs.py`):
 1. 사이트 저장소 `assets/img/profile-icon.png`(채널 아이콘, 이미 확정된 Bibo)를 `assets/characters/bibo_source.png` 로 복사
 2. `python3 gen_refs.py cands` → 캐릭터별 후보 3장 (Bibo 아이콘을 참조로 넣어 같은 화풍으로)
-3. **정건이 캐릭터별 1장 선택** → `bibo_v1.png`·`bobi_v1.png`·`coco_v1.png` 로 저장
-4. `python3 gen_refs.py trio` → 라인업 후보 3장, **정건이 1장 선택** → `trio_v1.png`
+3. **정건이 캐릭터별 1장 선택** (비교 시트: `gen_refs.py sheet`) → `bibo_v1.png`·`bobi_v1.png`·`coco_v1.png` 로 저장
+4. `python3 gen_refs.py sheet` 로 비교 시트 → 고르기 쉽게
+5. `python3 gen_refs.py trio` → 라인업 후보 3장, **정건이 1장 선택** → `trio_v1.png`
 
 ## 5. 매 편 생성 규칙 (하피·피클 공통)
 
