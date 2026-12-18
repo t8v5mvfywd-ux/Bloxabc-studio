@@ -75,9 +75,11 @@ git add -A && git commit -m "engine: 자막 팝인 이징 조정" && git push
 
 **마스코트 3인조**
 
-- **Bibo** — 빨간 모자 · 노란 티 남자아이. 리액션 담당(정답에 모자 들림, 눈 반짝임)
-- **Bobi** — 민트/라벤더 리본 · 파스텔 핑크 티 여자아이. 박수·설명 담당
-- **Coco** — 크림/노란색 작은 블록 강아지. 장난·개그·반전 담당 (주말 `Coco's Silly Weekend`)
+- **Bibo** — 뒤로 쓴 빨간 모자 · 노란 티 · 파란 반바지 남자아이. 리액션 담당(정답에 모자 들림, 눈 반짝임)
+- **Bobi** — 민트 리본 머리띠 · 파스텔 핑크 티 · 라벤더 반바지 여자아이. 박수·설명 담당
+- **Coco** — 크림 몸 · 노란 귀·꼬리 · 빨간 목걸이 작은 블록 강아지. 장난·개그·반전 담당 (주말 `Coco's Silly Weekend`)
+
+> 외형·고정 프롬프트·기준 그림·생성 규칙은 [`docs/characters.md`](docs/characters.md) 가 기준입니다(프롬프트 원문은 `engine/characters.py`). **캐릭터가 나오는 스틸은 항상 기준 그림을 참조로 넣어 생성**합니다.
 
 **배경** — `Blox House`(실내) / `Blox Park`(야외). 12월은 산타 모자·선물상자·눈송이 시즌 소품.
 
@@ -108,6 +110,7 @@ engine/                     공용 모듈 (에피소드가 공유)
   audiolib.py               나레이션 배치, 카툰 SFX 합성, 덕킹 BGM 믹스, -14 LUFS
   segs.py                   나레이션 구간(세그먼트) 분석 — 타이밍 맞출 때
   asr.py                    faster-whisper 로 완성 영상 대사 검증
+  characters.py             캐릭터 고정 프롬프트 블록 (외형 문구는 여기 한 곳만)
 
 examples/ep6-def-phonics/   기준 예제 (Ep 6 · D E F Phonics Egg #2)
   build_base.sh             클립 4개 정규화 + 4/5/5/5초 컷 → base.mp4
@@ -117,6 +120,8 @@ examples/ep6-def-phonics/   기준 예제 (Ep 6 · D E F Phonics Egg #2)
   ep6-upload-copy.md        3채널 업로드 문안(제목·설명·해시태그) 예시
 
 examples/longform-compilation/ 롱폼 합본 빌더 — 쇼츠 9편 → 3분 16:9/9:16 + 썸네일
+examples/character-lock/     캐릭터 기준 그림 만들기(gen_refs.py)·기준 그림 참조 스틸 생성(still.py)·queue 프롬프트 정리
+docs/characters.md          캐릭터 바이블 — 외형·색·금지사항·생성 규칙·스틸 검수표
 docs/community-guidelines.md 커뮤니티·홍보 활동 지침 (댓글·카피·홍보글 공통)
 episodes/queue.json         앞으로 만들 편성 큐 (스키마 + 예시)
 analytics/channel-status.md 채널 현황, 에피소드 로그, 반응 요약
@@ -168,7 +173,7 @@ ffprobe -v error -show_entries format=duration -of default=nw=1:nk=1 "$BLOX_EP_D
 | `links` | 업로드 후 채널별 URL·영상 ID (하피가 기록) |
 
 `ready` 로 올리기 전에 확인할 것: 훅 3초 안에 주제가 보이는가, 나레이션이 19초 안에 들어가는가,
-장면 프롬프트에 캐릭터 3인조의 외형이 매번 반복 서술돼 있는가(일관성), CTA에 다음 편 떡밥이 있는가.
+장면 `visual`이 `engine/characters.py` 고정 블록으로 돼 있는가(일관성, `examples/character-lock/normalize_queue.py`), CTA에 다음 편 떡밥이 있는가.
 
 ---
 
