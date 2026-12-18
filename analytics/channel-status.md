@@ -209,3 +209,30 @@
 - 12/19 13:30/19:30: **`What's in the Box? 🎁 Mystery Box #3`**(ep-30) · **`Y Z Phonics Egg! 🥚 Phonics #9`**(ep-31) — 파닉스 A~Z 완성편이라 롱폼 #2(`5-Minute Bedtime Phonics`) 합본 트리거.
 - 12/19 21:00: **Countdown #3 (1 …)** 방향 검토 — 12/25까지 매일 다른 크리스마스 사물.
 - 유튜브 구독자 0이 이어지는 동안은 틱톡·인스타 지표로 판단하고, 파닉스 A~Z가 모이는 12/19에 롱폼 합본 진행 여부를 정건님께 다시 알릴 것.
+
+## 2026-12-19 (토) 예약 완료 — 4편 · 총 10건 (유튜브 3 · 틱톡 4 · 인스타 3)
+
+- **Ep 29** `Coco's Silly Weekend! 🧢 Where's Bibo's Hat?` — 유튜브 08:00 https://youtube.com/shorts/Q59h3IFAm3A (재생목록 `Coco's Silly Weekend`, `char_lock: v1 nocap` — Bibo 모자 없음) · 틱톡 08:00 · 인스타 08:00
+- **Ep 30** `What's in the Box? 🎁 Mystery Box #3` (정답 고양이 🐱) — 유튜브 13:30 https://youtube.com/shorts/o8J4Nd1gVt8 (재생목록 `Mystery Box`) · 틱톡 12:30 · 인스타 13:30
+- **Ep 31** `Y Z Phonics Egg! 🥚 Phonics #9` (yo-yo 🪀 · zebra 🦓) — 유튜브 19:30 https://youtube.com/shorts/E9mk0iRS2rE (재생목록 `Phonics Egg`, `#lego #learnenglishphonics` 3편째) · 틱톡 17:00 · 인스타 19:30 — **파닉스 A~Z 완성**
+- **Countdown #3** `3 2 1 Santa's Gift! 🎁 Countdown #3` (하피 자체 기획, **틱톡 21:00 전용**) — 3 선물 🎁 · 2 캔디케인 🍬 · 1 테디베어 🧸, `#cozychristmas` 포함. `queue.json`의 ep-32~34는 건드리지 않음. `ep-28`(OPEN vs CLOSED)은 `date: 2026-12-21`로 재배치.
+- 검증: 4편 모두 **19.000초 · 1080×1920 · 30fps · 570프레임**, 음량 4편 모두 -14.0 LUFS(TP -1.4~-1.5dBFS), `faster-whisper` 대사 일치, 스틸 6장씩 육안 확인.
+  - ASR로 잡은 수정 1건: Ep31 마지막 "Hooray!"가 앞 giggles SFX에 묻혀 'Correct'로 잡혀 **"Hooray, hooray!"**로 바꾸고 SFX를 뒤로 옮겨 재검증("hooray, hooray" 확인).
+- 파일: `downloads/shorts-2026-12-19/roblox-english-ep29-bibo-hat.mp4`·`…ep30-mystery-box3.mp4`·`…ep31-yz-phonics.mp4`·`…ep32-christmas-countdown3.mp4`, 카피 `ep29~ep32-upload-copy.md`, 제작 `work/e19a~e19d` + 공용 `work/shorts-vlib/short_template.py`.
+- **캐릭터 고정 v1 첫 적용**: 기준 그림(시트)이 아직 없어 characters.md 5.5절대로 각 편의 첫 캐릭터 스틸을 queue의 고정 프롬프트(v1 LOCK)로 뽑아 검수표 통과 후, 그 스틸을 `--edit` 참조로 나머지 3장 생성. Countdown #3은 오늘 ep-30 kf1을 참조로 시작.
+- **캐릭터 기준 그림 후보 9장 생성**(12/19 작업 메모): `bibo_source.png`(채널 아이콘) → `cand_{bibo,bobi,coco}_{1..3}.png` + `contact_{bibo,bobi,coco}.png` → `downloads/char-refs-2026-12-19/`. 정건님 캐릭터별 1장 선택 대기(`trio`는 선택 후).
+- **Ep 29 배지 번호 조정**: queue hook은 `Coco's Weekend #1`이었으나 12/18 Ep 26이 `#2`로 공개(그리고 Ep 26 CTA가 "Next: Coco's Weekend #3")돼 있어 공개 연번에 맞춰 배지 `Coco's Weekend #3`, CTA `Next: Coco's Weekend #4`로 제작. `ep-34`(12/20) hook의 `Coco's Weekend #3`도 `#4`로 정리 필요.
+- **업로드 지연 메모**: 오늘 브라우저 업로드가 평소(1~2분)보다 크게 느림 — 틱톡 4편 모두 99%에서 수분~15분 정체 후 완료, 인스타도 70~95%에서 오래 머물다 Ep31은 95%에서 한 번 5%로 재시작 후 완료. 세 채널 모두 예정 슬롯(08:00·12:30·13:30·17:00·19:30·21:00 KST) 그대로 예약을 마쳤습니다.
+
+### 전날(12/18) 반응
+
+- **틱톡(12/19 07:00 기준)**: Ep25 Riddle **120**(좋아요 2) · **Ep26 Santa Coco 423**(5) ← 역대 2위권 · Ep27 V W X **115**(1) · Countdown #2 **132**(1). 4편 모두 댓글 0 → 오늘 첫 댓글 시드 대상. (12/17분: Ep22 179 · Ep23 143 · Ep24 138 · Countdown #1 140)
+- **유튜브**: Ep25 0 · Ep26 0 · Ep27 0 (구독자 0). `#lego` 태그 실험 3편째(12/19 Ep31에서도 유튜브가 같은 태그를 자동 추천).
+- **인스타**: 12/18 3편 모두 게시 — Ep25 도달 115·조회 151 · Ep26 103·121 · Ep27 41·54. 오늘 Ep29(08:00)·Ep30(13:30)·Ep31(19:30) `예약됨` 확인(전체 공개·교차 게시 안 함), 실패 0건.
+
+### 오늘 영상에 반영한 개선점 (12/18 반응 기반)
+
+1. **Ep26(코코 산타 개그)이 423회로 12/18 1위·역대 2위권** → 개그라도 '사물=한 단어'(SOCK·SLIPPER·BONE)가 분명하면 통한다는 근거로, 오늘 08:00 Ep29도 Coco 장난을 NOT HERE → COCO?! → COME BACK! 세 단어 대응으로 고정했습니다.
+2. **Ep27 파닉스 115회로 전일(138)보다 하락** → 그래도 파닉스는 저녁 19:30/17:00 고정이 낫고, A~Z 마지막 편은 "A TO Z!" 완성 보상 장면으로 클라이맥스를 올렸습니다.
+3. **수수께끼(Ep25 120)와 언박싱(Ep26 423) 차이** → 오늘 낮 Mystery Box #3는 3단 힌트(소리→그림자→3·2·1)를 유지해 시청 지속을 노렸습니다.
+4. **21:00 Countdown은 132·140으로 안정** → Countdown #3을 3→2→1 한 사물 대응(3 gifts/2 candy canes/1 teddy bear)으로 이어 프랜차이즈 유지, `#cozychristmas` 유지.
