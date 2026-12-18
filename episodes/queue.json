@@ -2562,7 +2562,7 @@
           "Silly Coco!"
         ]
       ],
-      "cta": "Like & Follow to get smarter! 🧠 · Silly Coco! Comment 🐶 if you laughed! 👇 · Next: Coco's Weekend #2 🎅",
+      "cta": "Like & Follow to get smarter! 🧠 · Silly Coco! Comment 🐶 if you laughed! 👇 · Next: Coco's Weekend #3 ⛄",
       "notes": "[카피] 설명문: Where is Bibo's red hat? Silly Coco has it! 🧢🐶 / 해시태그: #shorts #englishforkids #kidsvideo #funnypuppy #엄마표영어 #유아영어 #kidslearning / 틱톡 첫 댓글: Team 🧢 or Team 🐶? 👇❤️ · 12/15 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). ep-12(idea) 대본을 새 번호로 옮김 — 하피가 Ep 12 번호를 'Santa's Gift Box #2'에 이미 써서 충돌했기 때문. 원본 훅 대사의 'Not on the sofa! Not in the toy box!'가 화면(4초 소파 수색)보다 먼저 나와 4.2·5.6초로 옮김. 장면은 ep-12 그대로. 다음 편은 ep-26 Santa Coco(12/20).",
       "playlist": "Coco's Silly Weekend"
     },
@@ -2957,6 +2957,87 @@
       "cta": "Which color is your favorite? Comment! 👇 · Like & Follow · Next: Colors #4",
       "notes": "[카피] 설명문: White, brown, black! Paint a snowy day with Bibo, Bobi and Coco 🎨⛄ / 해시태그: #shorts #colors #colorsforkids #englishforkids #엄마표영어 #유아영어 #kidslearning / 틱톡 첫 댓글: Team ⚪, Team 🟤 or Team ⚫? 👇 · 12/16 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 12/16 10:20 예약 작업이 같은 칸에 쓴 대본은 푸시 거부로 저장소에 없어 새로 씀. Ep 21 CTA 'Next: Colors #3'를 잇는 편, 구조·타이밍 Ep 21 그대로. 분홍은 하피가 12/14 틱톡 편에서 이미 써서 뺐음. 배경을 Blox Park 눈밭으로 바꿔 흰색·갈색 대비를 살림(크림색 코코 몸에 흰 물감은 안 보여 코에만 묻힘). 물감은 살짝 묻는 정도로, 지저분하거나 놀라는 느낌 없이. 3채널 저녁 슬롯이라 틱톡은 17:00.",
       "playlist": "Colors"
+    },
+    {
+      "id": "ep-34",
+      "title": "Coco's Silly Weekend! ⛄ Where's the Snowman's Nose? | BloxABC #shorts",
+      "series": "Coco's Silly Weekend",
+      "target_age": "3-5",
+      "platforms": {
+        "youtube": "08:00",
+        "tiktok": "08:00",
+        "instagram": "08:00"
+      },
+      "status": "ready",
+      "date": "2026-12-20",
+      "hook": "Badge `Coco's Weekend #3` + a big snowman with no nose, Coco running off with an orange carrot. 「Oh no! Where's the nose?」",
+      "scenes": [
+        {
+          "t": 0.0,
+          "visual": "Roblox-style blocky characters: Bibo (boy, red baseball cap, yellow t-shirt), Bobi (girl, mint ribbon headband, pastel pink t-shirt), Coco (small cream-and-yellow blocky puppy). Snowy Blox Park with a small Christmas tree; a big round snowman with coal eyes and a red scarf but NO nose; Coco trots away with an orange carrot in its mouth; Bibo and Bobi gasp",
+          "caption": "No nose! ⛄❓",
+          "sfx": "whoosh + egg tap ding",
+          "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 4s. Open mid-action: the noseless snowman's face fills the frame, then a quick pull-back shows Coco trotting off in the snow with an orange carrot in its mouth; Bibo and Bobi turn and gasp. Camera: fast push-out, slight bounce."
+        },
+        {
+          "t": 4.0,
+          "visual": "Roblox-style blocky characters: Bibo (boy, red baseball cap, yellow t-shirt), Bobi (girl, mint ribbon headband, pastel pink t-shirt), Coco (small cream-and-yellow blocky puppy). Bibo pushes a yellow banana into the snowman's face as a nose; the snowman looks very silly; Bobi giggles",
+          "caption": "BANANA 🍌",
+          "sfx": "boing + giggle",
+          "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 5s. Bibo presses a bright yellow banana into the snowman's face as a long curved nose; the snowman looks very silly; Bibo lifts his cap and shrugs, Bobi giggles. Camera: medium shot, tiny bump when the banana goes on."
+        },
+        {
+          "t": 9.0,
+          "visual": "Roblox-style blocky characters: Bibo (boy, red baseball cap, yellow t-shirt), Bobi (girl, mint ribbon headband, pastel pink t-shirt), Coco (small cream-and-yellow blocky puppy). Bobi swaps the banana for a round red ball nose; the snowman now has a shiny red nose; Bibo and Bobi tilt their heads",
+          "caption": "BALL 🔴",
+          "sfx": "pop + slide whistle",
+          "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 5s. Bobi takes the banana off and puts a small shiny red ball on as the nose; Bibo and Bobi tilt their heads at the same time, not sure. Camera: slow push-in on the snowman's new nose."
+        },
+        {
+          "t": 14.0,
+          "visual": "Roblox-style blocky characters: Bibo (boy, red baseball cap, yellow t-shirt), Bobi (girl, mint ribbon headband, pastel pink t-shirt), Coco (small cream-and-yellow blocky puppy). Coco trots back and drops the orange carrot with one small bite missing; Bobi sets it as the nose; the snowman is complete; Bibo lifts his cap, Bobi claps, Coco wags its tail",
+          "caption": "CARROT 🥕",
+          "sfx": "pop + sparkle + giggle",
+          "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model (Bibo red cap + yellow tee, Bobi mint ribbon + pink tee, Coco cream-and-yellow blocky puppy), no on-screen text or logos, gentle not scary. 5s. Coco trots back and drops the orange carrot, one tiny bite missing; Bobi pops it on as the snowman's nose, Bibo lifts his cap, Bobi claps, Coco wags its tail; end on the snowman's face in the opening framing (loop). Camera: medium shot, then push back to the opening close-up."
+        }
+      ],
+      "narration": [
+        [
+          0.35,
+          "Oh no!"
+        ],
+        [
+          1.2,
+          "Where's the nose?"
+        ],
+        [
+          4.2,
+          "A banana nose?"
+        ],
+        [
+          5.8,
+          "Too silly!"
+        ],
+        [
+          9.2,
+          "A ball nose?"
+        ],
+        [
+          10.6,
+          "Hmm..."
+        ],
+        [
+          14.2,
+          "Coco! The carrot!"
+        ],
+        [
+          15.6,
+          "Silly Coco!"
+        ]
+      ],
+      "cta": "Like & Follow to get smarter! 🧠 · Banana, ball or carrot? Comment an emoji! 👇 · Next: Coco's Weekend #4",
+      "notes": "[카피] 설명문: Where's the snowman's nose? Silly Coco took the carrot! ⛄🥕 / 해시태그: #shorts #christmas #snowman #englishforkids #엄마표영어 #유아영어 #kidslearning / 틱톡 첫 댓글: Team 🍌, Team 🔴 or Team 🥕? 👇❤️ · 12/18 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 하피가 ep-26 산타 코코를 12/18 13:30에 먼저 써서 비게 된 12/20(일) 08:00 주말·크리스마스 편. 하피 12/18 메모대로 '한 사물 = 한 단어' 자막(BANANA·BALL·CARROT). ep-29(모자 숨기기)와 개그가 겹치지 않게 '코 바꿔 끼우기'로. 마지막 대사 16.4초쯤 끝남. 댓글 유도는 이모지로만.",
+      "playlist": "Coco's Silly Weekend"
     }
   ]
 }
