@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Make one scene still for a queue episode, locked to the character references.
 
-usage: python3 still.py ep-31 2 out.png      # episode id, scene number (1-4), output
+usage: python3 still.py ep-31 2 out.png [ref.png]   # episode id, scene number (1-4), output
+       ref.png: optional override (before the v1 sheets exist: the episode's first approved still)
 
 It builds the prompt from engine/characters.py (style + character locks + the
 scene text + guard) and always passes the approved reference sheet with --edit.
@@ -32,14 +33,14 @@ def scene_text(visual):
     return visual
 
 
-def main(ep_id, n, out):
+def main(ep_id, n, out, ref=None):
     q = json.load(open(os.path.join(ROOT, "episodes", "queue.json")))
     ep = next(e for e in q["episodes"] if e["id"] == ep_id)
     sc = ep["scenes"][int(n) - 1]
     scene = scene_text(sc["visual"])
     cast = detect_cast(scene)
     nocap = "nocap" in ep.get("char_lock", "")
-    ref = ref_for(cast)
+    ref = ref or ref_for(cast)
     if not os.path.exists(ref):
         sys.exit(f"missing reference {ref} — see docs/characters.md 4절")
     prompt = still_prompt(scene, cast, bibo_nocap=nocap)
@@ -53,6 +54,6 @@ def main(ep_id, n, out):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 4:
+    if len(sys.argv) not in (4, 5):
         sys.exit(__doc__)
     sys.exit(main(*sys.argv[1:]))
