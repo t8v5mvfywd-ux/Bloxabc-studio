@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T08:20:00+09:00",
+  "updated_at": "2026-12-20T08:20:00+09:00",
   "updated_by": "hapi",
   "brand": {
     "channel": "BloxABC",
@@ -2796,11 +2796,11 @@
       "series": "Count with Coco",
       "target_age": "3-5",
       "platforms": {
-        "youtube": "13:30",
-        "tiktok": "12:30",
-        "instagram": "13:30"
+        "youtube": "19:30",
+        "tiktok": "19:30",
+        "instagram": "19:30"
       },
-      "status": "ready",
+      "status": "scheduled",
       "date": "2026-12-20",
       "hook": "Badge `Count #3` + giant 6 and 7 Blox number blocks, Coco on top. 「Six! Seven! Count with us!」",
       "scenes": [
@@ -2876,9 +2876,15 @@
         ]
       ],
       "cta": "Like & Follow to get smarter! 🧠 · Can you count to seven? Comment 7! 👇 · Next: Count with Coco #4",
-      "notes": "[카피] 설명문: Six cookies and seven bells! Count to 7 with Bibo, Bobi and Coco 🔢🔔 / 해시태그: #shorts #counting #numbersforkids #englishforkids #엄마표영어 #유아영어 #kidslearning / 틱톡 첫 댓글: Team 🍪 or Team 🔔? 👇 · 12/16 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 12/16 10:20 예약 작업이 같은 칸에 쓴 대본은 푸시 거부로 저장소에 없어 새로 씀. Ep 18 CTA 'Next: Count with Coco #3'를 잇는 편, 구조·타이밍 Ep 18 그대로. 12/15 틱톡 1위(숫자세기 360회)라 낮 슬롯. 'Number Blocks' 표현은 쓰지 않음(BBC Numberblocks 혼동). 사이트 games/count-with-coco.html은 1~5까지라 CTA에 사이트 언급 안 함(6·7 라운드 추가는 별도 작업). 7까지 세기가 길어 마지막 장면은 다시 세지 않음 — 10.2초 세기가 13.8초를 넘으면 'Seven bells!'를 9.1초로 당김. 강아지에게 쿠키(초콜릿·생강) 주는 장면은 넣지 않고 강아지 간식으로 바꿈.",
+      "notes": "[카피] 설명문: Six cookies and seven bells! Count to 7 with Bibo, Bobi and Coco 🔢🔔 / 해시태그: #shorts #counting #numbersforkids #englishforkids #엄마표영어 #유아영어 #kidslearning / 틱톡 첫 댓글: Team 🍪 or Team 🔔? 👇 · 12/16 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 12/16 10:20 예약 작업이 같은 칸에 쓴 대본은 푸시 거부로 저장소에 없어 새로 씀. Ep 18 CTA 'Next: Count with Coco #3'를 잇는 편, 구조·타이밍 Ep 18 그대로. 12/15 틱톡 1위(숫자세기 360회)라 낮 슬롯. 'Number Blocks' 표현은 쓰지 않음(BBC Numberblocks 혼동). 사이트 games/count-with-coco.html은 1~5까지라 CTA에 사이트 언급 안 함(6·7 라운드 추가는 별도 작업). 7까지 세기가 길어 마지막 장면은 다시 세지 않음 — 10.2초 세기가 13.8초를 넘으면 'Seven bells!'를 9.1초로 당김. 강아지에게 쿠키(초콜릿·생강) 주는 장면은 넣지 않고 강아지 간식으로 바꿈. 12/20 제작: 하루 2편 개편으로 13:30 → 3채널 공통 19:30 슬롯 예약. 셀 수 있는 길이 때문에 1~6 세기 +15%, 1~7 세기 +20% 속도로 TTS해 컷 전에 끝냄(14.09초 종료, CTA 17.2초). kf1은 trio LOCK으로 재생성(기본 장면 visual에 Coco만 있어 Bibo·Bobi 옷이 틀렸음). 19.000s · -14.0 LUFS · 3채널 예약(19:30).",
       "playlist": "Count with Coco",
-      "char_lock": "v1"
+      "char_lock": "v1",
+      "links": {
+        "youtube": "https://youtube.com/shorts/0Uu23hItkjs",
+        "tiktok": "scheduled",
+        "instagram": "scheduled"
+      },
+      "video_file": "downloads/shorts-2026-12-20/roblox-english-ep32-count-with-coco3.mp4"
     },
     {
       "id": "ep-33",
@@ -2992,9 +2998,9 @@
         "tiktok": "08:00",
         "instagram": "08:00"
       },
-      "status": "ready",
+      "status": "scheduled",
       "date": "2026-12-20",
-      "hook": "Badge `Coco's Weekend #3` + a big snowman with no nose, Coco running off with an orange carrot. 「Oh no! Where's the nose?」",
+      "hook": "Badge `Coco's Weekend #4` + a big snowman with no nose, Coco running off with an orange carrot. 「Oh no! Where's the nose?」",
       "scenes": [
         {
           "t": 0.0,
@@ -3059,10 +3065,16 @@
           "Silly Coco!"
         ]
       ],
-      "cta": "Like & Follow to get smarter! 🧠 · Banana, ball or carrot? Comment an emoji! 👇 · Next: Coco's Weekend #4",
-      "notes": "[카피] 설명문: Where's the snowman's nose? Silly Coco took the carrot! ⛄🥕 / 해시태그: #shorts #christmas #snowman #englishforkids #엄마표영어 #유아영어 #kidslearning / 틱톡 첫 댓글: Team 🍌, Team 🔴 or Team 🥕? 👇❤️ · 12/18 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 하피가 ep-26 산타 코코를 12/18 13:30에 먼저 써서 비게 된 12/20(일) 08:00 주말·크리스마스 편. 하피 12/18 메모대로 '한 사물 = 한 단어' 자막(BANANA·BALL·CARROT). ep-29(모자 숨기기)와 개그가 겹치지 않게 '코 바꿔 끼우기'로. 마지막 대사 16.4초쯤 끝남. 댓글 유도는 이모지로만.",
+      "cta": "Like & Follow to get smarter! 🧠 · Banana, ball or carrot? Comment an emoji! 👇 · Next: Coco's Weekend #5",
+      "notes": "[카피] 설명문: Where's the snowman's nose? Silly Coco took the carrot! ⛄🥕 / 해시태그: #shorts #christmas #snowman #englishforkids #엄마표영어 #유아영어 #kidslearning / 틱톡 첫 댓글: Team 🍌, Team 🔴 or Team 🥕? 👇❤️ · 12/18 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 하피가 ep-26 산타 코코를 12/18 13:30에 먼저 써서 비게 된 12/20(일) 08:00 주말·크리스마스 편. 하피 12/18 메모대로 '한 사물 = 한 단어' 자막(BANANA·BALL·CARROT). ep-29(모자 숨기기)와 개그가 겹치지 않게 '코 바꿔 끼우기'로. 마지막 대사 16.4초쯤 끝남. 댓글 유도는 이모지로만. 12/20 제작: 공개 연번에 맞춰 배지 `Coco's Weekend #4`, CTA `Next: Coco's Weekend #5`로 조정(12/19 Ep 29 #3 다음). 마지막 \"Silly Coco!\"는 \"Coco! The carrot!\"(2.36s) 뒤 17.2초 CTA 전에 넣으면 겹쳐서 빼고 CTA 질문 'Banana, ball or carrot?'로 유지. 19.000s · -14.1 LUFS · 3채널 예약(08:00).",
       "playlist": "Coco's Silly Weekend",
-      "char_lock": "v1"
+      "char_lock": "v1",
+      "links": {
+        "youtube": "https://youtube.com/shorts/N80r7OcxHNY",
+        "tiktok": "scheduled",
+        "instagram": "scheduled"
+      },
+      "video_file": "downloads/shorts-2026-12-20/roblox-english-ep34-snowman-nose.mp4"
     }
   ]
 }

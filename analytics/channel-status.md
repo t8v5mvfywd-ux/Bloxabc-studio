@@ -249,3 +249,35 @@
 2. **Ep27 파닉스 115회로 전일(138)보다 하락** → 그래도 파닉스는 저녁 19:30/17:00 고정이 낫고, A~Z 마지막 편은 "A TO Z!" 완성 보상 장면으로 클라이맥스를 올렸습니다.
 3. **수수께끼(Ep25 120)와 언박싱(Ep26 423) 차이** → 오늘 낮 Mystery Box #3는 3단 힌트(소리→그림자→3·2·1)를 유지해 시청 지속을 노렸습니다.
 4. **21:00 Countdown은 132·140으로 안정** → Countdown #3을 3→2→1 한 사물 대응(3 gifts/2 candy canes/1 teddy bear)으로 이어 프랜차이즈 유지, `#cozychristmas` 유지.
+
+## 2026-12-20 (일) 예약 완료 — 하루 2편 개편 후 첫날 · 총 6건 (유튜브 2 · 틱톡 2 · 인스타 2)
+
+- **Ep 34** `Toddler English for Christmas ⛄ Where's the Snowman's Nose? | Coco's Weekend #4 | BloxABC #shorts` — 유튜브 08:00 https://youtube.com/shorts/N80r7OcxHNY (재생목록 `Coco's Silly Weekend` PLZNlkmRHbBv8, 시청자층 "아니요, 아동용이 아닙니다") · 틱톡 08:00 (`Team 🍌, Team 🔴 or Team 🥕? Which nose is best? 👇❤️`) · 인스타 08:00 (전체 공개·교차 게시 안 함). 배지 `Coco's Weekend #4`(어제 Ep 29 #3 다음 연번), CTA `Next: Coco's Weekend #5`. BANANA·BALL·CARROT 한 단어 1:1 컷.
+- **Ep 32** `Counting for Toddlers: 6 7 🔔 Count with Coco #3 | BloxABC #shorts` — 유튜브 19:30 https://youtube.com/shorts/0Uu23hItkjs (재생목록 `Count with Coco` PLRvanP4d-gNw, 시청자층 "아니요, 아동용이 아닙니다") · 틱톡 19:30 (`Team 🍪 or Team 🔔? Can you count to 7? 👇❤️`) · 인스타 19:30. 원래 13:30 슬롯 → 하루 2편 개편으로 3채널 공통 19:30로 옮김. SIX 🍪 · SEVEN 🔔 · 1 to 7 🎉. 1~6 세기 +15%·1~7 세기 +20% 속도로 TTS해 컷 전에 끝냄(14.09초 종료).
+- `ep-33`(WHITE BROWN BLACK)과 `ep-28`(OPEN vs CLOSED, 12/21)은 `ready` 유지.
+- 검증: 2편 모두 **19.000초 · 1080×1920 · 30fps · 570프레임**, 음량 Ep34 **-14.1 LUFS**(TP -1.0dBFS) / Ep32 **-14.0 LUFS**(TP -1.4dBFS), `faster-whisper` 대사 일치, 스틸 6장씩 육안 확인.
+- 파일: `downloads/shorts-2026-12-20/roblox-english-ep34-snowman-nose.mp4` · `…ep32-count-with-coco3.mp4`, 업로드 카피 `ep34-upload-copy.md` · `ep32-upload-copy.md`, 제작 `work/e20a`(ep34) · `work/e20b`(ep32) + 공용 `work/shorts-vlib/short_template.py`.
+- **제작 중 고친 것**: ① Ep32 장면 1은 queue `visual`에 Coco LOCK만 있어 첫 스틸의 Bibo·Bobi가 다른 옷(파란 긴팔·금발)으로 나옴 → `engine/characters.py`의 trio LOCK으로 프롬프트를 다시 만들어 kf1 재생성(통과 후 kf2~4는 kf1 참조). ② Ep32 kf2 쿠키 수: "a plate with exactly six gingerbread cookies in a single neat row"로 재생성해 정확히 6개 확인. ③ Ep32 kf3 벨: "exactly seven golden jingle bells hanging in a neat row"로 재생성해 7개 확인. ④ Ep34 마지막 "Silly Coco!"는 "Coco! The carrot!"(2.36s, 14.15→16.51)과 17.2초 CTA 사이에 들어가지 않아 빼고, CTA 질문을 `Banana, ball or carrot?`로 유지.
+- **유튜브 첫 댓글 3건 게시(12/20 06:2x)**: Ep29 `Team 🧢 or Team 🐶? Where did Coco hide Bibo's hat? 👇🧢` · Ep30 `Team 🐱 or Team 🎁? Did you guess the cat? 👇🐱` · Ep31 `Team 🪀 or Team 🦓? Which phonics egg is your favorite? 👇🥚`. **고정(pin)은 불가**: Studio의 `고정`을 누르면 YouTube 계정 인증 도움말(고급 기능)로 이동 — 고정 댓글은 '고급 기능'이라 전화 인증(12/19 완료) 뒤에도 채널 기록 또는 신분증/영상 인증이 필요합니다. 롱폼 #2의 첫 댓글은 어제 이미 1개 있음.
+- **틱톡 첫 댓글 4건 게시(12/20 06:0x)**: Ep29 `Team 🧢 or Team 🐶? Where's Bibo's hat? 👇❤️` · Ep30 `Team 🐱 or Team 🎁? Did you guess the cat? 👇❤️` · Ep31 `Team 🪀 or Team 🦓? Which is your favorite? 👇❤️` · Countdown #3 `Team 🎁, Team 🍬 or Team 🧸? Which one is your pick? 👇❤️` → 12/19 공개분 4편 모두 댓글 0 → 1.
+- **인스타 업로드 이슈**: Meta Business Suite 릴스 컴포저에서 업로드가 5%에 멈추거나 95%에서 5%로 재시작하는 일이 반복됨(Ep34 2회·Ep32 3회 시도). 업로드 중 다른 탭으로 옮기지 말고 그 탭에 머문 채 기다리면 완료(95%→5% 재시작 후에도 ~2~4분 뒤 100%). 5%에서 5분 이상 멈춰 있으면 `취소` → 새 컴포저로 재시도가 빠름. 예약 시 오전/오후 스핀버튼은 클릭 후 `ArrowDown`으로 오후 전환(저장된 값은 상세 정보 '일정 조정' 창에서 오후 07:30으로 확인).
+
+### 전날(12/19) 반응
+
+- **틱톡(12/20 06:00 기준)**: Ep29 **152** · Ep30 **152** · Ep31 **130** · Countdown #3 **129** — 4편 모두 좋아요 0, 댓글 0 → 오늘 첫 댓글 시드로 1. 계정 **팔로워 16 · 좋아요 70 · 공개 30편**, 지난 7일 조회수 **13.9K**(전주 662 대비 +13.3K). 누적 상위: Ep16 M N O 450, Ep4 ABC 447, Ep26 Santa Coco 426, Ep13 Count 362, Ep20 P Q R 331.
+- **유튜브**: Ep29 1 · Ep30 0 · Ep31 1 (구독자 0). 롱폼 #2 `Phonics A to Z for Toddlers`(t18C5fZT0_s) **2회·댓글 1** · 롱폼 #1 `Big English Compilation` 4회. 12/11~12/18 재고 쇼츠 0~6회, 댓글 0(아동용 해제 이후 댓글창은 열려 있으나 첫 댓글 없음).
+- **인스타(12/20 06:1x)**: Ep29 도달 **129**·조회 **174**·좋아요 1 · Ep30 52·69·0 · Ep31 106·143·1 — 3편 모두 게시 성공, 댓글 0. 오늘 Ep34(08:00)·Ep32(19:30) `예약됨` 확인(전체 공개·교차 게시 안 함).
+
+### 오늘 영상에 반영한 개선점 (12/19 반응 기반)
+
+1. **12/19 4편이 129~152로 고른 안정권, 인스타 Ep29가 174로 최근 최고** → '한 사물 = 한 단어' 컷(BANANA·BALL·CARROT / SIX·SEVEN)을 그대로 유지하고, 첫 프레임에서 오늘 주제(눈사람 코·6 7 블록)가 바로 보이게 함.
+2. **하루 2편 개편 첫 적용**: 검색어 우선 제목(`Toddler English for Christmas …`, `Counting for Toddlers: 6 7 …`)과 유튜브 시청자층 "아니요, 아동용이 아닙니다"를 적용해 유튜브에는 좋아요·구독·댓글·재생목록 링크를 넣고, 첫 댓글도 3편에 달았음.
+3. **Ep 29(#3) 다음 연번으로 Ep34 배지·CTA(#4/#5) 정리**, Count는 1~7을 14초 안에 끝내도록 TTS 속도를 구간별로 조절(+15%/+20%)해 컷·전환과 겹치지 않게 함.
+4. **character lock v1**: 각 편 첫 스틸을 trio LOCK으로 통과시킨 뒤 그 스틸을 참조로 나머지 3장 생성(기준 그림 시트 선택은 아직 대기).
+
+### 다음 추천 편성 (2026-12-21~)
+
+- 12/21(월) 08:00: **`OPEN vs CLOSED 🎁 Opposite Words #6`**(queue ep-28 ready, `date: 2026-12-21`) — 수수께끼·개그 없이 대응이 분명한 반대말로 주 시작.
+- 12/21 19:30: **`S T U` 다음 파닉스 또는 `Count with Coco #4 (8 9)`** — Count #3(6 7)이 19:30에 자리 잡으면 8·9로 이어 1~10 완성. 또는 `Christmas Countdown #4`(틱톡 21:00) 방향.
+- **유튜브 고급 기능(댓글 고정)** — 전화 인증은 완료(12/19)됐으니 채널 기록 축적 또는 신분증/영상 인증을 정건님께 안내할 시점. 고정 댓글이 열리면 Ep29~31 첫 댓글을 고정.
+- **재고 쇼츠 12/11~12/18(약 20편) 댓글 0** — 댓글창이 열려 있으므로 다음 날부터 하루 3~4편씩 첫 댓글 시드 백필 검토.
