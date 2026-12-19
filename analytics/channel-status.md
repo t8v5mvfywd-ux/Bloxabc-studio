@@ -98,6 +98,19 @@
 - **남은 것 ①**: 채널 전화번호 인증 전이라 맞춤 썸네일 등록이 막혀, YouTube 자동 생성 프레임(캐릭터 3인방)을 임시 썸네일로 썼습니다. 인증 후 `BloxABC_Big-English-Compilation_thumbnail_1280x720.jpg`로 교체.
 - **남은 것 ②**: 같은 인증 전이라 설명란의 `https://t8v5mvfywd-ux.github.io/` 링크가 클릭 불가로 표시됩니다.
 
+### 합본 #2 — Phonics Egg A to Z (파닉스 9편, 3:05.5)
+
+| 채널 | 공개 | 링크 | 비고 |
+| --- | --- | --- | --- |
+| 유튜브 | 12-19 17:44 공개 | https://www.youtube.com/watch?v=t18C5fZT0_s | 일반 동영상(16:9 풀화면) · 제목 `Phonics A to Z for Toddlers! 🥚 Learn Alphabet Sounds & Words (3-Minute Compilation)` · 재생목록 `Compilations`(2번째 영상) · 시청자층 "아니요, 아동용이 아닙니다"(댓글 사용) · 맞춤 썸네일 등록 |
+
+- 구성: ep-04 ABC → ep-06 DEF → ep-08 GHI → ep-11 JKL → ep-16 MNO → ep-20 PQR → ep-24 STU → ep-27 VWX → ep-31 YZ, 한 번에 A~Z(26글자). 챕터 9개(0:00·0:23·0:43·1:03·1:23·1:42·2:02·2:22·2:42), 인트로 3.9s + 19s×9 + 범퍼 0.8s×8 + 아웃트로 4.2s = 185.5s.
+- 파일: 업로드본 `downloads/longform2/BloxABC_Phonics-A-to-Z_16x9_1080p_upload.mp4` (1920×1080·30fps·24.1MiB, 2-pass 880k 비디오 + AAC 복사, PSNR 38.2dB), 원본 `downloads/longform2/BloxABC_Phonics-A-to-Z_16x9_1080p.mp4`, 썸네일 `downloads/longform2/BloxABC_Phonics-A-to-Z_thumbnail_1280x720.jpg`, 문안 `downloads/longform2/upload-copy.md`, 작업 `work/longform2/`(설정 `examples/longform-compilation/phonics_az_wide.json`).
+- 제작: ep-04·06·08 플레이트는 합본 #1 재사용, ep-11·16·20·24·27·31은 각 편 4숏 대표 프레임을 `images --edit` 16:9 아웃페인트(24장 신규) → 풀화면 플레이트 36장. 인트로 TTS `en-US-AnaNeural -8%` "Phonics egg time! A to Z!", 아웃트로는 #1 `tts_outro_a.mp3`.
+- 검수: ffprobe 1920×1080·30fps·5,565프레임·185.5s · -14.04 LUFS(TP -0.92dBTP) · 무음 0건 · faster-whisper 대사·챕터 정렬 확인 · 스틸 9장 육안(풀화면·캐릭터·자막) · 썸네일 가독성.
+- 첫 댓글: `Which letter is your favorite, A to Z? 🥚👇` (@bloxabc_kids, 게시 직후) 확인.
+- **남은 것**: 설명란의 `https://t8v5mvfywd-ux.github.io/` 링크는 전화번호 인증(중급 기능) 후에도 클릭 불가 — 유튜브가 **일회성 인증**(6초 셀피 영상 촬영 또는 신분증, 또는 채널 기록 2개월)을 요구. 본인 촬영이 필요해 정건님 몫. 썸네일·플레이리스트·챕터 링크는 정상 동작.
+
 ## 2026-12-16 (수) — Ep 18~21 제작·예약 (총 10건)
 
 | 편 | 제목 | 유튜브 | 틱톡 | 인스타 |

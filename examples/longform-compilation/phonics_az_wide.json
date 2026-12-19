@@ -1,0 +1,606 @@
+{
+  "schema_version": 1,
+  "kind": "longform-compilation-wide",
+  "channel": "BloxABC",
+  "title_working": "Phonics Egg A to Z! 🥚 Learn Alphabet Sounds & Words with Bibo, Bobi & Coco | 26 Letters",
+  "note": "Compilation #2 (2026-12-19): Phonics Egg #1~#9 (ep-04·06·08·11·16·20·24·27·31), A to Z in one pass. Same 16:9 full-frame method as wide.json (v2). 9 chapters, 3:05.",
+  "output_stem": "bloxabc_phonics_a_to_z_wide",
+  "picture": "picture_phonics_az_w.mp4",
+  "audio_mix": "mix_phonics_az.wav",
+  "spec": {
+    "fps": 30,
+    "width": 1920,
+    "height": 1080,
+    "video_codec": "h264 high, yuv420p, crf 18",
+    "audio_codec": "aac-lc 48kHz stereo 192kbps",
+    "lufs_target": -14.0,
+    "true_peak_target_dbtp": -1.0
+  },
+  "timing": {
+    "intro_s": 3.9,
+    "episode_s": 19.0,
+    "chapter_bumper_s": 0.8,
+    "outro_s": 4.2
+  },
+  "layout": {
+    "caption_y": 872,
+    "caption_max_w": 1600,
+    "safe_top": 60,
+    "safe_bottom": 1010
+  },
+  "palette": {
+    "coral": [
+      255,
+      92,
+      92
+    ],
+    "yellow": [
+      255,
+      205,
+      60
+    ],
+    "green": [
+      86,
+      200,
+      120
+    ],
+    "blue": [
+      72,
+      149,
+      255
+    ],
+    "purple": [
+      160,
+      120,
+      240
+    ],
+    "mint": [
+      94,
+      214,
+      190
+    ],
+    "pink": [
+      255,
+      148,
+      190
+    ],
+    "orange": [
+      255,
+      152,
+      62
+    ],
+    "red": [
+      255,
+      72,
+      72
+    ],
+    "ink": [
+      28,
+      42,
+      66
+    ]
+  },
+  "intro": {
+    "l1": [
+      "BIBO, BOBI & COCO'S",
+      "coral"
+    ],
+    "l2": [
+      "PHONICS EGG",
+      "yellow"
+    ],
+    "l3": [
+      "A TO Z!",
+      "coral"
+    ],
+    "chips": [
+      [
+        "26 LETTERS",
+        "blue"
+      ],
+      [
+        "9 EGGS",
+        "coral"
+      ],
+      [
+        "A TO Z",
+        "green"
+      ]
+    ]
+  },
+  "audio": {
+    "intro_tts": "tts_phonics_az_intro.mp3",
+    "outro_tts": "tts_outro_a.mp3"
+  },
+  "tts_lines": {
+    "tts_phonics_az_intro.mp3": "Phonics egg time! A to Z!",
+    "tts_outro_a.mp3": "Great job! See you tomorrow!"
+  },
+  "chapters": [
+    {
+      "n": 1,
+      "title": "A B C",
+      "series": "PHONICS EGG",
+      "series_no": 1,
+      "source_ep": "ep-04",
+      "file": "roblox-english-ep4-abc-phonics.mp4",
+      "shoot_cuts": [
+        4.0,
+        9.0,
+        14.0
+      ],
+      "plates": [
+        "ep04_s1.png",
+        "ep04_s2.png",
+        "ep04_s3.png",
+        "ep04_s4.png"
+      ],
+      "shots": [
+        {
+          "kind": "line",
+          "sub": "PHONICS EGG #1",
+          "parts": [
+            [
+              "What's",
+              78,
+              "purple"
+            ],
+            [
+              "in",
+              78,
+              "purple"
+            ],
+            [
+              "the",
+              78,
+              "purple"
+            ],
+            [
+              "egg?",
+              92,
+              "orange"
+            ]
+          ]
+        },
+        {
+          "kind": "letterword",
+          "letter": "A",
+          "word": "APPLE",
+          "color": "red"
+        },
+        {
+          "kind": "letterword",
+          "letter": "B",
+          "word": "BALL",
+          "color": "blue"
+        },
+        {
+          "kind": "letterword",
+          "letter": "C",
+          "word": "CAT",
+          "color": "orange"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "D E F",
+      "series": "PHONICS EGG",
+      "series_no": 2,
+      "source_ep": "ep-06",
+      "file": "roblox-english-ep6-def-phonics.mp4",
+      "shoot_cuts": [
+        4.0,
+        9.0,
+        14.0
+      ],
+      "plates": [
+        "ep06_s1.png",
+        "ep06_s2.png",
+        "ep06_s3.png",
+        "ep06_s4.png"
+      ],
+      "shots": [
+        {
+          "kind": "letters",
+          "letters": "DEF",
+          "sub": "Egg time!",
+          "colors": [
+            "orange",
+            "green",
+            "blue"
+          ]
+        },
+        {
+          "kind": "letterword",
+          "letter": "D",
+          "word": "DOG",
+          "color": "orange"
+        },
+        {
+          "kind": "letterword",
+          "letter": "E",
+          "word": "EGG",
+          "color": "pink"
+        },
+        {
+          "kind": "letterword",
+          "letter": "F",
+          "word": "FROG",
+          "color": "green"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "G H I",
+      "series": "PHONICS EGG",
+      "series_no": 3,
+      "source_ep": "ep-08",
+      "file": "roblox-english-ep8-ghi-phonics.mp4",
+      "shoot_cuts": [
+        4.0,
+        9.0,
+        14.0
+      ],
+      "plates": [
+        "ep08_s1.png",
+        "ep08_s2.png",
+        "ep08_s3.png",
+        "ep08_s4.png"
+      ],
+      "shots": [
+        {
+          "kind": "letters",
+          "letters": "GHI",
+          "sub": "Egg time!",
+          "colors": [
+            "green",
+            "red",
+            "blue"
+          ]
+        },
+        {
+          "kind": "letterword",
+          "letter": "G",
+          "word": "GIFT",
+          "color": "green"
+        },
+        {
+          "kind": "letterword",
+          "letter": "H",
+          "word": "HAT",
+          "color": "red"
+        },
+        {
+          "kind": "letterword",
+          "letter": "I",
+          "word": "IGLOO",
+          "color": "blue"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "J K L",
+      "series": "PHONICS EGG",
+      "series_no": 4,
+      "source_ep": "ep-11",
+      "file": "roblox-english-ep11-jkl-phonics.mp4",
+      "shoot_cuts": [
+        4.0,
+        9.0,
+        14.0
+      ],
+      "plates": [
+        "ep11_s1.png",
+        "ep11_s2.png",
+        "ep11_s3.png",
+        "ep11_s4.png"
+      ],
+      "shots": [
+        {
+          "kind": "letters",
+          "letters": "JKL",
+          "sub": "Egg time!",
+          "colors": [
+            "orange",
+            "red",
+            "yellow"
+          ]
+        },
+        {
+          "kind": "letterword",
+          "letter": "J",
+          "word": "JUICE",
+          "color": "orange"
+        },
+        {
+          "kind": "letterword",
+          "letter": "K",
+          "word": "KITE",
+          "color": "red"
+        },
+        {
+          "kind": "letterword",
+          "letter": "L",
+          "word": "LION",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "M N O",
+      "series": "PHONICS EGG",
+      "series_no": 5,
+      "source_ep": "ep-16",
+      "file": "roblox-english-ep16-mno-phonics.mp4",
+      "shoot_cuts": [
+        4.0,
+        9.0,
+        14.0
+      ],
+      "plates": [
+        "ep16_s1.png",
+        "ep16_s2.png",
+        "ep16_s3.png",
+        "ep16_s4.png"
+      ],
+      "shots": [
+        {
+          "kind": "letters",
+          "letters": "MNO",
+          "sub": "Egg time!",
+          "colors": [
+            "red",
+            "orange",
+            "purple"
+          ]
+        },
+        {
+          "kind": "letterword",
+          "letter": "M",
+          "word": "MITTENS",
+          "color": "red"
+        },
+        {
+          "kind": "letterword",
+          "letter": "N",
+          "word": "NOSE",
+          "color": "orange"
+        },
+        {
+          "kind": "letterword",
+          "letter": "O",
+          "word": "OCTOPUS",
+          "color": "purple"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "P Q R",
+      "series": "PHONICS EGG",
+      "series_no": 6,
+      "source_ep": "ep-20",
+      "file": "roblox-english-ep20-pqr-phonics.mp4",
+      "shoot_cuts": [
+        4.0,
+        9.0,
+        14.0
+      ],
+      "plates": [
+        "ep20_s1.png",
+        "ep20_s2.png",
+        "ep20_s3.png",
+        "ep20_s4.png"
+      ],
+      "shots": [
+        {
+          "kind": "letters",
+          "letters": "PQR",
+          "sub": "Egg time!",
+          "colors": [
+            "pink",
+            "blue",
+            "green"
+          ]
+        },
+        {
+          "kind": "letterword",
+          "letter": "P",
+          "word": "PENGUIN",
+          "color": "red"
+        },
+        {
+          "kind": "letterword",
+          "letter": "Q",
+          "word": "QUEEN",
+          "color": "yellow"
+        },
+        {
+          "kind": "letterword",
+          "letter": "R",
+          "word": "ROBOT",
+          "color": "purple"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "S T U",
+      "series": "PHONICS EGG",
+      "series_no": 7,
+      "source_ep": "ep-24",
+      "file": "roblox-english-ep24-stu-phonics.mp4",
+      "shoot_cuts": [
+        4.0,
+        9.0,
+        14.0
+      ],
+      "plates": [
+        "ep24_s1.png",
+        "ep24_s2.png",
+        "ep24_s3.png",
+        "ep24_s4.png"
+      ],
+      "shots": [
+        {
+          "kind": "letters",
+          "letters": "STU",
+          "sub": "Egg time!",
+          "colors": [
+            "blue",
+            "pink",
+            "green"
+          ]
+        },
+        {
+          "kind": "letterword",
+          "letter": "S",
+          "word": "SNOWMAN",
+          "color": "blue"
+        },
+        {
+          "kind": "letterword",
+          "letter": "T",
+          "word": "TRAIN",
+          "color": "red"
+        },
+        {
+          "kind": "letterword",
+          "letter": "U",
+          "word": "UMBRELLA",
+          "color": "orange"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "V W X",
+      "series": "PHONICS EGG",
+      "series_no": 8,
+      "source_ep": "ep-27",
+      "file": "roblox-english-ep27-vwx-phonics.mp4",
+      "shoot_cuts": [
+        4.0,
+        9.0,
+        14.0
+      ],
+      "plates": [
+        "ep27_s1.png",
+        "ep27_s2.png",
+        "ep27_s3.png",
+        "ep27_s4.png"
+      ],
+      "shots": [
+        {
+          "kind": "letters",
+          "letters": "VWX",
+          "sub": "Egg time!",
+          "colors": [
+            "red",
+            "blue",
+            "green"
+          ]
+        },
+        {
+          "kind": "letterword",
+          "letter": "V",
+          "word": "VIOLIN",
+          "color": "blue"
+        },
+        {
+          "kind": "letterword",
+          "letter": "W",
+          "word": "WAGON",
+          "color": "green"
+        },
+        {
+          "kind": "letterword",
+          "letter": "X",
+          "word": "FOX",
+          "color": "orange"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Y Z",
+      "series": "PHONICS EGG",
+      "series_no": 9,
+      "source_ep": "ep-31",
+      "file": "roblox-english-ep31-yz-phonics.mp4",
+      "shoot_cuts": [
+        4.0,
+        9.0,
+        14.0
+      ],
+      "plates": [
+        "ep31_s1.png",
+        "ep31_s2.png",
+        "ep31_s3.png",
+        "ep31_s4.png"
+      ],
+      "shots": [
+        {
+          "kind": "letters",
+          "letters": "YZ",
+          "sub": "Egg time!",
+          "colors": [
+            "orange",
+            "blue"
+          ]
+        },
+        {
+          "kind": "letterword",
+          "letter": "Y",
+          "word": "YO-YO",
+          "color": "orange"
+        },
+        {
+          "kind": "letterword",
+          "letter": "Z",
+          "word": "ZEBRA",
+          "color": "blue"
+        },
+        {
+          "kind": "word",
+          "text": "A TO Z!",
+          "size": 190,
+          "color": "green"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "headline": "GREAT JOB!",
+    "sub": "A to Z · 26 letter sounds!",
+    "chips": [
+      [
+        "A B C",
+        "red"
+      ],
+      [
+        "G H I",
+        "green"
+      ],
+      [
+        "M N O",
+        "purple"
+      ],
+      [
+        "S T U",
+        "orange"
+      ],
+      [
+        "Y Z",
+        "blue"
+      ]
+    ],
+    "line": "New shorts every day at 8 AM!",
+    "cta": "SEE YOU TOMORROW!",
+    "site": "Free worksheets & games: t8v5mvfywd-ux.github.io"
+  }
+}
