@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T08:20:00+09:00",
+  "updated_at": "2026-12-21T07:20:00+09:00",
   "updated_by": "hapi",
   "brand": {
     "channel": "BloxABC",
@@ -2382,11 +2382,11 @@
       "series": "Opposite Words",
       "target_age": "3-5",
       "platforms": {
-        "youtube": "13:30",
-        "tiktok": "12:30",
-        "instagram": "13:30"
+        "youtube": "08:00",
+        "tiktok": "08:00",
+        "instagram": "08:00"
       },
-      "status": "ready",
+      "status": "scheduled",
       "date": "2026-12-21",
       "hook": "Badge `Opposite #6` + split screen: a red present box shut tight / the same box open with sparkles, Coco peeking. 「Open! Closed! Opposites!」",
       "scenes": [
@@ -2476,7 +2476,13 @@
       "cta": "Like & Follow to get smarter! 🧠 · Team 🎁 or Team ✨? Comment! 👇 · Next: Opposite Words #7",
       "notes": "[카피] 설명문: Open or closed? Learn opposites with a Christmas present and Bibo, Bobi and Coco 🎁✨ / 해시태그: #shorts #opposites #englishforkids #kidsvideo #엄마표영어 #유아영어 #kidslearning / 틱톡 첫 댓글: Team 🎁 or Team ✨? 👇❤️ · 12/15 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). Ep 22 CTA 'Next: Opposite Words #6'를 잇는 편. 반대말은 OPEN/CLOSED(형용사) — 'close'로 읽히지 않게 caption·대사 모두 CLOSED. 상자에서 나오는 건 곰인형이 '살짝 고개를 내미는' 정도로(깜짝 상자처럼 튀어나오면 무서울 수 있음). 마지막 반복 4회는 16.9초쯤 끝남, 길면 마지막 'Closed!' 한 번만 남김.",
       "playlist": "Opposite Words",
-      "char_lock": "v1"
+      "char_lock": "v1",
+      "links": {
+        "youtube": "https://youtube.com/shorts/ghBL_KATDJY",
+        "tiktok": "scheduled",
+        "instagram": "scheduled"
+      },
+      "video_file": "downloads/shorts-2026-12-21/roblox-english-ep28-open-closed.mp4"
     },
     {
       "id": "ep-29",
@@ -2893,11 +2899,11 @@
       "target_age": "3-5",
       "platforms": {
         "youtube": "19:30",
-        "tiktok": "17:00",
+        "tiktok": "19:30",
         "instagram": "19:30"
       },
-      "status": "ready",
-      "date": "2026-12-20",
+      "status": "scheduled",
+      "date": "2026-12-21",
       "hook": "Badge `Colors #3` + three paint buckets: white, brown, black. 「White! Brown! Black!」",
       "scenes": [
         {
@@ -2986,7 +2992,13 @@
       "cta": "Which color is your favorite? Comment! 👇 · Like & Follow · Next: Colors #4",
       "notes": "[카피] 설명문: White, brown, black! Paint a snowy day with Bibo, Bobi and Coco 🎨⛄ / 해시태그: #shorts #colors #colorsforkids #englishforkids #엄마표영어 #유아영어 #kidslearning / 틱톡 첫 댓글: Team ⚪, Team 🟤 or Team ⚫? 👇 · 12/16 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 12/16 10:20 예약 작업이 같은 칸에 쓴 대본은 푸시 거부로 저장소에 없어 새로 씀. Ep 21 CTA 'Next: Colors #3'를 잇는 편, 구조·타이밍 Ep 21 그대로. 분홍은 하피가 12/14 틱톡 편에서 이미 써서 뺐음. 배경을 Blox Park 눈밭으로 바꿔 흰색·갈색 대비를 살림(크림색 코코 몸에 흰 물감은 안 보여 코에만 묻힘). 물감은 살짝 묻는 정도로, 지저분하거나 놀라는 느낌 없이. 3채널 저녁 슬롯이라 틱톡은 17:00.",
       "playlist": "Colors",
-      "char_lock": "v1"
+      "char_lock": "v1",
+      "links": {
+        "youtube": "https://youtube.com/shorts/whi29RW85rc",
+        "tiktok": "scheduled",
+        "instagram": "scheduled"
+      },
+      "video_file": "downloads/shorts-2026-12-21/roblox-english-ep33-white-brown-black.mp4"
     },
     {
       "id": "ep-34",

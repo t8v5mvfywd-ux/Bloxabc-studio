@@ -281,3 +281,34 @@
 - 12/21 19:30: **`S T U` 다음 파닉스 또는 `Count with Coco #4 (8 9)`** — Count #3(6 7)이 19:30에 자리 잡으면 8·9로 이어 1~10 완성. 또는 `Christmas Countdown #4`(틱톡 21:00) 방향.
 - **유튜브 고급 기능(댓글 고정)** — 전화 인증은 완료(12/19)됐으니 채널 기록 축적 또는 신분증/영상 인증을 정건님께 안내할 시점. 고정 댓글이 열리면 Ep29~31 첫 댓글을 고정.
 - **재고 쇼츠 12/11~12/18(약 20편) 댓글 0** — 댓글창이 열려 있으므로 다음 날부터 하루 3~4편씩 첫 댓글 시드 백필 검토.
+
+## 2026-12-21 (월) 예약 완료 — 하루 2편 · 총 6건 (유튜브 2 · 틱톡 2 · 인스타 2)
+
+- **Ep 28** `Toddler Opposite Words! 🎁 OPEN vs CLOSED | Opposite Words #6 | BloxABC #shorts` — 유튜브 08:00 https://youtube.com/shorts/ghBL_KATDJY (재생목록 `Opposite Words` PLJMBifZ3hsiY, 시청자층 "아니요, 아동용이 아닙니다") · 틱톡 08:00 (`Team 🎁 or Team ✨? Open or closed? 👇❤️`) · 인스타 08:00 (전체 공개·교차 게시 안 함). 배지 `Opposite #6`, CTA `Next: Opposite Words #7`, CLOSED 🎁 · OPEN ✨ · OPEN → CLOSED 🔁.
+- **Ep 33** `Learn Colors for Toddlers! 🎨 WHITE BROWN BLACK | Colors #3 | BloxABC #shorts` — 유튜브 19:30 https://youtube.com/shorts/whi29RW85rc (**재생목록 `Colors` 신규 생성** https://www.youtube.com/playlist?list=PLen19voldAoU, 시청자층 "아니요, 아동용이 아닙니다") · 틱톡 19:30 (`Team ⚪, Team 🟤 or Team ⚫? Which color is your favorite? 👇❤️`) · 인스타 19:30 (전체 공개·교차 게시 안 함). 배지 `Colors #3`, CTA `Next: Colors #4`, WHITE ⚪ · BROWN 🟤 · BLACK ⚫.
+- `ep-33`의 `date`를 2026-12-20 → 2026-12-21로, `platforms`도 3채널 공통 슬롯(08:00 / 19:30)으로 정리.
+- 검증: 2편 모두 **19.000초 · 1080×1920 · 30fps · 570프레임**, 음량 Ep28 **-14.2 LUFS**(TP -1.4dBFS) / Ep33 **-14.1 LUFS**(TP -1.0dBFS), `faster-whisper` 대사 일치, 스틸 6장씩 육안 확인.
+- 파일: `downloads/shorts-2026-12-21/roblox-english-ep28-open-closed.mp4` · `…ep33-white-brown-black.mp4`, 업로드 카피 `ep28-upload-copy.md` · `ep33-upload-copy.md`, 제작 `work/d21a`(ep28) · `work/d21b`(ep33) + 공용 `work/shorts-vlib/short_template.py`.
+- **제작 중 고친 것**: ① Ep28 "A teddy bear!"(12.20)가 ASR에서 "It's any bear."로 잡혀 → "Teddy bear!"(0.85s)로 교체 후 "Teddy bear."로 일치. ② Ep33 마지막 구간은 "Black! Black!"(2.13s)+"Black boots!"+"Coco has spots!"(1.60s)가 14.0~17.2초에 안 들어가 → "Black!"(0.60s)+"Black boots!"(1.09s)+"Coco's spotted!"(1.26s)로 줄여 17.14초 종료. ③ 두 편 kf1 모두 trio LOCK 프롬프트로 생성(통과 후 kf2~4는 kf1 참조).
+- **유튜브 첫 댓글 2건(12/21 06:2x)**: Ep34 `Team 🍌, Team 🔴 or Team 🥕? Which nose is best? 👇⛄` · Ep32 `Team 🍪 or Team 🔔? Can you count to 7? 👇🔔`. **틱톡 첫 댓글 2건(12/21 06:2x)**: Ep34 `Team 🍌, Team 🔴 or Team 🥕? Which nose is best? 👇❤️` · Ep32 `Team 🍪 or Team 🔔? Can you count to 7? 👇❤️`. (Ep34 틱톡은 시네마 모드에서 1차 게시 실패 → 영상 페이지 댓글 패널에서 다시 입력해 `댓글 1개` 확인. Studio 목록 댓글 수 열은 지연 표시.)
+- **인스타 업로드**: Ep28은 1차 95%→5% 재시작 후 약 4분 만에 100% 완료, Ep33은 재시도 없이 1회 완료.
+
+### 전날(12/20) 반응
+
+- **틱톡(12/21 06:4x 기준)**: Ep34 Snowman **310**(좋아요 2) · Ep32 Count #3 **234**(3) — 하루 2편 개편 후 최고치. 계정 **팔로워 18**(+2) · 좋아요 75(+5) · 공개 35편. 12/19분: Ep29 152 · Ep30 156 · Ep31 136 · Countdown #3 131. 누적 상위: Ep16 M N O 454 · Ep4 ABC 452 · Ep26 Santa Coco 428 · Ep13 Count 365.
+- **유튜브**: Ep34 4회 · Ep32 1회 (구독자 0). 12/20에 단 첫 댓글(Ep29·30·31) 반영으로 3편 모두 댓글 1개.
+- **인스타(12/21 06:2x 기준)**: **Ep34 도달 338 · 조회 511 · 좋아요 2 · 저장 1 · 평균 시청 14초** ← 개설 후 최고(종전 Ep29 조회 174). Ep32 도달 121 · 조회 159 · 좋아요 0 · 평균 9초. 12/20 두 편 모두 게시 성공(실패 0).
+
+### 오늘 영상에 반영한 개선점 (12/20 반응 기반)
+
+1. **인스타 Ep34(511회)·틱톡 Ep34(310회) 모두 Coco 스토리형이 당일 1위** → Ep28 hook 첫 4초를 닫힌 상자/열린 상자 분할 컷 + Coco·Bibo·Bobi 3인이 함께 나오는 장면으로 구성하고, 첫 프레임에 `OPEN vs CLOSED`·`Opposites!`를 크게 노출.
+2. **한 사물=한 단어 대응 유지**(CLOSED 🎁 → OPEN ✨ → OPEN → CLOSED 🔁) + Ep28 마지막 14~17초에 `Open! Closed! Open! Closed!` 4연타로 반대말 리듬 강화.
+3. **Ep33은 색깔 시리즈 첫 유튜브 업로드**(Colors #2까지 틱톡 전용) → 유튜브에 `Colors` 재생목록(PLen19voldAoU)을 새로 만들어 3채널 공통 편성.
+4. 검색어 우선 제목 2편 모두 적용(`Toddler Opposite Words! …`, `Learn Colors for Toddlers! …`), 유튜브 시청자층 "아니요, 아동용이 아닙니다" 유지.
+
+### 다음 추천 편성 (2026-12-22~)
+
+- 12/22 08:00: **`8 9 Count with Coco! 🔢 Count with Coco #4`** — Count #3(6 7)이 틱톡 234회로 안정 → 8·9로 이어 1~10 완성.
+- 12/22 19:30: **`Opposite Words #7`**(Ep28 CTA 연계, 예: `IN vs OUT`) 또는 **`Colors #4`**(Orange/Green 등) — 색깔·반대말 모두 반응이 좋은 축. 파닉스는 신규 `Phonics #10`으로 Q R S 재방문 검토.
+- **유튜브 댓글 고정(고급 기능)** — 채널 기록 2개월 또는 신분증/영상 인증 필요. 12/20·12/21 첫 댓글을 고정하려면 정건님 인증이 필요.
+- **재고 쇼츠 12/11~12/18 첫 댓글 백필** — 아직 댓글 0인 유튜브 쇼츠가 남아 있어 하루 3~4편씩 이어 달기.
