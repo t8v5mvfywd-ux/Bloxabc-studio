@@ -145,13 +145,14 @@ audio/tts_intro_a.mp3              # edge-tts en-US-AnaNeural -8%  "Big English 
 audio/tts_outro_a.mp3              # 같은 목소리 "Great job! See you tomorrow!"
 ```
 
-키아트 프롬프트(그대로 사용):
+키아트 프롬프트(그대로 사용). 캐릭터 외형은 [`docs/characters.md`](../../docs/characters.md) v1 기준이고, 기준 그림 `trio_v1.png`가 생기면 `--edit`로 함께 넣습니다:
 
 ```
 Bright cheerful kids YouTube thumbnail key art, wide 16:9 landscape composition. Three cute blocky
-toy-style 3D characters together: a smiling boy wearing a red baseball cap, yellow t-shirt and blue
-shorts; a smiling girl with a mint-lavender ribbon headband and pastel pink t-shirt; and a small
-cream-and-yellow blocky cartoon puppy. They stand in a colorful toy-block park with big pastel
+toy-style 3D characters together: a smiling boy with a red baseball cap worn backwards, plain yellow
+t-shirt, blue shorts and red sneakers; a smiling girl with a mint ribbon headband with a small mint bow,
+plain pastel pink t-shirt and lavender shorts; and a small cream-white blocky toy puppy with butter-yellow
+ears and tail and a thin red collar. They stand in a colorful toy-block park with big pastel
 building blocks, floating 3D alphabet blocks with the letters A, B and C, a sunny blue sky with
 fluffy clouds, and soft green grass. High contrast, glossy plastic toy look, vibrant primary colors,
 clean bright lighting, cheerful and playful. Leave the upper third fairly simple and uncluttered for
