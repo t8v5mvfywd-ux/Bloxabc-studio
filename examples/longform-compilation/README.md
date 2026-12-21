@@ -102,6 +102,8 @@ python3 render_wide.py mux                         # 오디오 붙여 loudnorm 2
 `render_wide.py` 와 새 `build_audio_wide.py` 는 `BLOX_WIDE_CFG` 로 설정 JSON을 고릅니다(기본 `wide.json` = 합본 #1, 결과 동일).
 
 - `phonics_wide.json` — 합본 #2 **Phonics Egg A to O** (5편 × 2라운드, 3:26). 기획·문안: `docs/campaigns/longform-02-phonics-a-to-o.md`
+- `christmas_wide.json` — 합본 #3 **Christmas Words for Toddlers** (5편, 1:46). 기획·문안: `docs/campaigns/longform-03-christmas.md`
+- `portrait_from_wide.py` — 와이드 최종본(`out/<output_stem>_raw.mp4`)에서 틱톡·릴스용 1080×1920 세로판을 만듭니다. 본편은 세로 원본 영상, 인트로·범퍼·아웃트로는 와이드 화면을 흐린 배경 위에 얹고, 오디오는 와이드 최종본을 그대로 복사(싱크 동일). `python3 portrait_from_wide.py plan`으로 구간 확인
 - 설정에서 바꿀 수 있는 것: `intro`(타이틀 3줄 + 칩), `outro`, 챕터별 `card_s`·`card_title`·`card_label`·`card_tts`(긴 범퍼 + 대사),
   `file`(에피소드 mp4), `output_stem`·`picture`·`audio_mix`(출력 파일 이름)
 - 진행 점·아웃트로 칩 개수는 챕터·칩 수에 맞춰 자동 배치
