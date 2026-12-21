@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T07:20:00+09:00",
-  "updated_by": "hapi",
+  "updated_at": "2026-12-21T14:10:00+09:00",
+  "updated_by": "duet",
   "brand": {
     "channel": "BloxABC",
     "handles": {
@@ -3087,6 +3087,260 @@
         "instagram": "scheduled"
       },
       "video_file": "downloads/shorts-2026-12-20/roblox-english-ep34-snowman-nose.mp4"
+    },
+    {
+      "id": "ep-35",
+      "title": "8 Count with Coco! ❄️ Count with Coco #4 | BloxABC #shorts",
+      "series": "Count with Coco",
+      "target_age": "3-5",
+      "platforms": {
+        "youtube": "19:30",
+        "tiktok": "19:30",
+        "instagram": "19:30"
+      },
+      "status": "ready",
+      "date": "2026-12-22",
+      "hook": "Badge `Count #4` + one giant glossy 8 block in snowy Blox Park, Coco on top with a snowflake on its nose. 「Eight! Count with us!」",
+      "scenes": [
+        {
+          "t": 0.0,
+          "visual": "BloxABC house style: glossy plastic 3D toy figures in a Roblox-like blocky look, smooth cubes with slightly rounded edges, bright primary colors, soft even daylight, kid-friendly, no outlines. Bibo: a blocky toy boy about 3 heads tall; big cube head, warm peach skin; short dark-brown hair showing at the front and sides; bright red baseball cap worn BACKWARDS with the brim at the back; two black oval eyes with one white sparkle each, short dark-brown eyebrows, small open smile; plain sunny-yellow short-sleeve t-shirt, royal-blue shorts, red sneakers with white soles; blocky arms with mitten-like block hands. Bobi: a blocky toy girl, same size and body shape as Bibo; big cube head, warm peach skin; chin-length chestnut-brown bob hair with straight bangs; mint-green ribbon headband with a small mint bow on top; black oval eyes with one white sparkle each, tiny eyelashes, soft pink cheeks, small smile; plain pastel-pink short-sleeve t-shirt, lavender shorts, white sneakers; blocky arms with mitten-like block hands. Coco: a small blocky toy puppy whose head top reaches the kids' waist; cube head and box body with rounded edges; cream-white body; butter-yellow floppy square ears and a short butter-yellow tail; black square nose; round black eyes with one white sparkle each; thin red collar with no tag; four short block legs; a toy, never a real furry dog. Scene: Snowy Blox Park with a small Christmas tree; one giant colorful number block shaped like 8 stands in front, Coco balancing on top with a snowflake on its nose; Bibo and Bobi peek in from the sides Match the reference image exactly for every character: same face, proportions, colors and clothes. Use the reference only for the character design; make a new pose, background and camera for this scene. No letters, numbers or logos on the characters' clothes, no outfit or color changes, no extra characters, no realistic humans, no anime style, no fur, no watermark.",
+          "caption": "8 ❄️",
+          "sfx": "whoosh + egg tap ding",
+          "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model and match the input still exactly (Bibo backwards red cap + yellow tee + blue shorts, Bobi mint ribbon headband + pink tee + lavender shorts, Coco cream puppy with yellow ears and red collar); no outfit, color or face changes during the clip, no on-screen text or logos, gentle not scary. 4s. Open on the giant glossy 8 block filling the frame, Coco wobbling on top, a snowflake lands on Coco's nose; Bibo and Bobi peek in from the sides. Camera: slow push-in, small bounce when Coco wobbles."
+        },
+        {
+          "t": 4.0,
+          "visual": "BloxABC house style: glossy plastic 3D toy figures in a Roblox-like blocky look, smooth cubes with slightly rounded edges, bright primary colors, soft even daylight, kid-friendly, no outlines. Bobi: a blocky toy girl, same size and body shape as Bibo; big cube head, warm peach skin; chin-length chestnut-brown bob hair with straight bangs; mint-green ribbon headband with a small mint bow on top; black oval eyes with one white sparkle each, tiny eyelashes, soft pink cheeks, small smile; plain pastel-pink short-sleeve t-shirt, lavender shorts, white sneakers; blocky arms with mitten-like block hands. Coco: a small blocky toy puppy whose head top reaches the kids' waist; cube head and box body with rounded edges; cream-white body; butter-yellow floppy square ears and a short butter-yellow tail; black square nose; round black eyes with one white sparkle each; thin red collar with no tag; four short block legs; a toy, never a real furry dog. Scene: Snowy Blox Park; Coco hops and catches eight big sparkly snowflakes on its nose one by one; each snowflake glows once when caught; Bobi points at each one Match the reference image exactly for every character: same face, proportions, colors and clothes. Use the reference only for the character design; make a new pose, background and camera for this scene. No letters, numbers or logos on the characters' clothes, no outfit or color changes, no extra characters, no realistic humans, no anime style, no fur, no watermark.",
+          "caption": "EIGHT ❄️❄️❄️❄️❄️❄️❄️❄️",
+          "sfx": "pop x8 + sparkle",
+          "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model and match the input still exactly (Bibo backwards red cap + yellow tee + blue shorts, Bobi mint ribbon headband + pink tee + lavender shorts, Coco cream puppy with yellow ears and red collar); no outfit, color or face changes during the clip, no on-screen text or logos, gentle not scary. 5s. Coco hops and catches eight big sparkly snowflakes on its nose one at a time, each glows once when caught; Bobi points at each one. Camera: medium shot on Coco, tiny bump on each catch."
+        },
+        {
+          "t": 9.0,
+          "visual": "BloxABC house style: glossy plastic 3D toy figures in a Roblox-like blocky look, smooth cubes with slightly rounded edges, bright primary colors, soft even daylight, kid-friendly, no outlines. Bibo: a blocky toy boy about 3 heads tall; big cube head, warm peach skin; short dark-brown hair showing at the front and sides; bright red baseball cap worn BACKWARDS with the brim at the back; two black oval eyes with one white sparkle each, short dark-brown eyebrows, small open smile; plain sunny-yellow short-sleeve t-shirt, royal-blue shorts, red sneakers with white soles; blocky arms with mitten-like block hands. Coco: a small blocky toy puppy whose head top reaches the kids' waist; cube head and box body with rounded edges; cream-white body; butter-yellow floppy square ears and a short butter-yellow tail; black square nose; round black eyes with one white sparkle each; thin red collar with no tag; four short block legs; a toy, never a real furry dog. Scene: Snowy Blox Park; eight round snowballs sit in two neat rows on a wooden board, five on top and three below; Bibo pats the last snowball into place; Coco sniffs it Match the reference image exactly for every character: same face, proportions, colors and clothes. Use the reference only for the character design; make a new pose, background and camera for this scene. No letters, numbers or logos on the characters' clothes, no outfit or color changes, no extra characters, no realistic humans, no anime style, no fur, no watermark.",
+          "caption": "5 + 3 = 8",
+          "sfx": "pop + boing",
+          "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model and match the input still exactly (Bibo backwards red cap + yellow tee + blue shorts, Bobi mint ribbon headband + pink tee + lavender shorts, Coco cream puppy with yellow ears and red collar); no outfit, color or face changes during the clip, no on-screen text or logos, gentle not scary. 5s. Five round snowballs roll into a top row, then three more into the row below; Bibo pats the last one into place, Coco sniffs it and sneezes a tiny puff of snow. Camera: top-down on the board, small bump as each row fills."
+        },
+        {
+          "t": 14.0,
+          "visual": "BloxABC house style: glossy plastic 3D toy figures in a Roblox-like blocky look, smooth cubes with slightly rounded edges, bright primary colors, soft even daylight, kid-friendly, no outlines. Bibo: a blocky toy boy about 3 heads tall; big cube head, warm peach skin; short dark-brown hair showing at the front and sides; bright red baseball cap worn BACKWARDS with the brim at the back; two black oval eyes with one white sparkle each, short dark-brown eyebrows, small open smile; plain sunny-yellow short-sleeve t-shirt, royal-blue shorts, red sneakers with white soles; blocky arms with mitten-like block hands. Bobi: a blocky toy girl, same size and body shape as Bibo; big cube head, warm peach skin; chin-length chestnut-brown bob hair with straight bangs; mint-green ribbon headband with a small mint bow on top; black oval eyes with one white sparkle each, tiny eyelashes, soft pink cheeks, small smile; plain pastel-pink short-sleeve t-shirt, lavender shorts, white sneakers; blocky arms with mitten-like block hands. Coco: a small blocky toy puppy whose head top reaches the kids' waist; cube head and box body with rounded edges; cream-white body; butter-yellow floppy square ears and a short butter-yellow tail; black square nose; round black eyes with one white sparkle each; thin red collar with no tag; four short block legs; a toy, never a real furry dog. Scene: Snowy Blox Park; colorful number blocks 1 to 8 pop up in a row; Coco hops across them one by one; Bibo lifts his cap, Bobi claps Match the reference image exactly for every character: same face, proportions, colors and clothes. Use the reference only for the character design; make a new pose, background and camera for this scene. No letters, numbers or logos on the characters' clothes, no outfit or color changes, no extra characters, no realistic humans, no anime style, no fur, no watermark.",
+          "caption": "1 to 8 🎉",
+          "sfx": "boing x8 + giggle",
+          "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model and match the input still exactly (Bibo backwards red cap + yellow tee + blue shorts, Bobi mint ribbon headband + pink tee + lavender shorts, Coco cream puppy with yellow ears and red collar); no outfit, color or face changes during the clip, no on-screen text or logos, gentle not scary. 5s. Number blocks 1 to 8 pop up in a row; Coco hops from block to block, landing on 8 with a happy spin; Bibo lifts his cap, Bobi claps; end on the 8 block in the opening framing (loop). Camera: side track with Coco, then settle to the opening shot."
+        }
+      ],
+      "narration": [
+        [
+          0.4,
+          "Eight!"
+        ],
+        [
+          1.3,
+          "Count with us!"
+        ],
+        [
+          4.2,
+          "Eight snowflakes!"
+        ],
+        [
+          5.3,
+          "One, two, three, four, five, six, seven, eight!"
+        ],
+        [
+          9.3,
+          "Five..."
+        ],
+        [
+          10.3,
+          "and three more!"
+        ],
+        [
+          11.9,
+          "Eight!"
+        ],
+        [
+          14.2,
+          "One to eight!"
+        ],
+        [
+          15.5,
+          "Great counting!"
+        ]
+      ],
+      "cta": "Like & Follow to get smarter! 🧠 · How many snowflakes? Comment 8! 👇 · Next: Count with Coco #5 (9!)",
+      "notes": "[카피] 설명문: Eight snowflakes on Coco's nose! Count to 8 with Bibo, Bobi and Coco ❄️🔢 Free 1–10 counting game and worksheet: https://t8v5mvfywd-ux.github.io/ / 해시태그: #shorts #counting #numbersforkids #englishforkids #엄마표영어 #유아영어 #kidslearning / 틱톡 첫 댓글: Team ❄️ or Team ⛄? 👇❤️ · 12/21 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 주간 리포트 제안 3 'Count 8·9·10 + 숫자 학습지'(정건 12/21 진행 결정). 구조·타이밍은 Ep 18·32와 같음(훅 4초 + 장면 3×5초 + CTA). 'Number Blocks' 표현은 쓰지 않음(BBC Numberblocks 혼동). 사이트 games/count-with-coco.html 8라운드와 같은 사물·캐릭터(눈송이 8개, Coco). 설명문에 사이트 링크(1~10 게임·학습지 PDF). 세기가 길면 TTS 속도를 올려(+20~25%) 장면 컷 전에 끝냄. 캐릭터는 docs/characters.md v1 고정 블록. 세기 1~8(5.3초 시작)은 9.0초 전에 끝나야 함. '5 + 3' 장면은 십 칸 틀(ten-frame) 개념 맛보기.",
+      "playlist": "Count with Coco",
+      "char_lock": "v1"
+    },
+    {
+      "id": "ep-36",
+      "title": "9 Count with Coco! 🧦 Count with Coco #5 | BloxABC #shorts",
+      "series": "Count with Coco",
+      "target_age": "3-5",
+      "platforms": {
+        "youtube": "19:30",
+        "tiktok": "19:30",
+        "instagram": "19:30"
+      },
+      "status": "ready",
+      "date": "2026-12-23",
+      "hook": "Badge `Count #5` + one giant glossy 9 block by the fireplace, Coco on top. 「Nine! Count with us!」",
+      "scenes": [
+        {
+          "t": 0.0,
+          "visual": "BloxABC house style: glossy plastic 3D toy figures in a Roblox-like blocky look, smooth cubes with slightly rounded edges, bright primary colors, soft even daylight, kid-friendly, no outlines. Bibo: a blocky toy boy about 3 heads tall; big cube head, warm peach skin; short dark-brown hair showing at the front and sides; bright red baseball cap worn BACKWARDS with the brim at the back; two black oval eyes with one white sparkle each, short dark-brown eyebrows, small open smile; plain sunny-yellow short-sleeve t-shirt, royal-blue shorts, red sneakers with white soles; blocky arms with mitten-like block hands. Bobi: a blocky toy girl, same size and body shape as Bibo; big cube head, warm peach skin; chin-length chestnut-brown bob hair with straight bangs; mint-green ribbon headband with a small mint bow on top; black oval eyes with one white sparkle each, tiny eyelashes, soft pink cheeks, small smile; plain pastel-pink short-sleeve t-shirt, lavender shorts, white sneakers; blocky arms with mitten-like block hands. Coco: a small blocky toy puppy whose head top reaches the kids' waist; cube head and box body with rounded edges; cream-white body; butter-yellow floppy square ears and a short butter-yellow tail; black square nose; round black eyes with one white sparkle each; thin red collar with no tag; four short block legs; a toy, never a real furry dog. Scene: Blox House living room with a fireplace and a Christmas tree; one giant colorful number block shaped like 9 stands in front, Coco balancing on top; Bibo and Bobi peek in from the sides Match the reference image exactly for every character: same face, proportions, colors and clothes. Use the reference only for the character design; make a new pose, background and camera for this scene. No letters, numbers or logos on the characters' clothes, no outfit or color changes, no extra characters, no realistic humans, no anime style, no fur, no watermark.",
+          "caption": "9 🧦",
+          "sfx": "whoosh + egg tap ding",
+          "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model and match the input still exactly (Bibo backwards red cap + yellow tee + blue shorts, Bobi mint ribbon headband + pink tee + lavender shorts, Coco cream puppy with yellow ears and red collar); no outfit, color or face changes during the clip, no on-screen text or logos, gentle not scary. 4s. Open on the giant glossy 9 block filling the frame, Coco wobbling on top; Bibo and Bobi peek in from the sides. Camera: slow push-in, small bounce when Coco wobbles."
+        },
+        {
+          "t": 4.0,
+          "visual": "BloxABC house style: glossy plastic 3D toy figures in a Roblox-like blocky look, smooth cubes with slightly rounded edges, bright primary colors, soft even daylight, kid-friendly, no outlines. Bibo: a blocky toy boy about 3 heads tall; big cube head, warm peach skin; short dark-brown hair showing at the front and sides; bright red baseball cap worn BACKWARDS with the brim at the back; two black oval eyes with one white sparkle each, short dark-brown eyebrows, small open smile; plain sunny-yellow short-sleeve t-shirt, royal-blue shorts, red sneakers with white soles; blocky arms with mitten-like block hands. Coco: a small blocky toy puppy whose head top reaches the kids' waist; cube head and box body with rounded edges; cream-white body; butter-yellow floppy square ears and a short butter-yellow tail; black square nose; round black eyes with one white sparkle each; thin red collar with no tag; four short block legs; a toy, never a real furry dog. Scene: Blox House living room; Bibo hangs nine colorful Christmas stockings on the fireplace one by one; each stocking swings once; Coco watches with its tail wagging Match the reference image exactly for every character: same face, proportions, colors and clothes. Use the reference only for the character design; make a new pose, background and camera for this scene. No letters, numbers or logos on the characters' clothes, no outfit or color changes, no extra characters, no realistic humans, no anime style, no fur, no watermark.",
+          "caption": "NINE 🧦🧦🧦🧦🧦🧦🧦🧦🧦",
+          "sfx": "pop x9",
+          "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model and match the input still exactly (Bibo backwards red cap + yellow tee + blue shorts, Bobi mint ribbon headband + pink tee + lavender shorts, Coco cream puppy with yellow ears and red collar); no outfit, color or face changes during the clip, no on-screen text or logos, gentle not scary. 5s. Bibo hangs nine colorful Christmas stockings along the fireplace one at a time, each swings once when hung; Coco watches, tail wagging. Camera: slow pan along the fireplace, tiny bump on each stocking."
+        },
+        {
+          "t": 9.0,
+          "visual": "BloxABC house style: glossy plastic 3D toy figures in a Roblox-like blocky look, smooth cubes with slightly rounded edges, bright primary colors, soft even daylight, kid-friendly, no outlines. Bobi: a blocky toy girl, same size and body shape as Bibo; big cube head, warm peach skin; chin-length chestnut-brown bob hair with straight bangs; mint-green ribbon headband with a small mint bow on top; black oval eyes with one white sparkle each, tiny eyelashes, soft pink cheeks, small smile; plain pastel-pink short-sleeve t-shirt, lavender shorts, white sneakers; blocky arms with mitten-like block hands. Coco: a small blocky toy puppy whose head top reaches the kids' waist; cube head and box body with rounded edges; cream-white body; butter-yellow floppy square ears and a short butter-yellow tail; black square nose; round black eyes with one white sparkle each; thin red collar with no tag; four short block legs; a toy, never a real furry dog. Scene: Blox House living room; nine shiny red and gold ornaments sit in two neat rows on a wooden tray, five on top and four below; Bobi places the last ornament; Coco tilts its head Match the reference image exactly for every character: same face, proportions, colors and clothes. Use the reference only for the character design; make a new pose, background and camera for this scene. No letters, numbers or logos on the characters' clothes, no outfit or color changes, no extra characters, no realistic humans, no anime style, no fur, no watermark.",
+          "caption": "5 + 4 = 9",
+          "sfx": "pop + sparkle",
+          "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model and match the input still exactly (Bibo backwards red cap + yellow tee + blue shorts, Bobi mint ribbon headband + pink tee + lavender shorts, Coco cream puppy with yellow ears and red collar); no outfit, color or face changes during the clip, no on-screen text or logos, gentle not scary. 5s. Five shiny ornaments roll into a top row, then four more into the row below; Bobi places the last one and it sparkles; Coco tilts its head. Camera: top-down on the tray, small bump as each row fills."
+        },
+        {
+          "t": 14.0,
+          "visual": "BloxABC house style: glossy plastic 3D toy figures in a Roblox-like blocky look, smooth cubes with slightly rounded edges, bright primary colors, soft even daylight, kid-friendly, no outlines. Bibo: a blocky toy boy about 3 heads tall; big cube head, warm peach skin; short dark-brown hair showing at the front and sides; bright red baseball cap worn BACKWARDS with the brim at the back; two black oval eyes with one white sparkle each, short dark-brown eyebrows, small open smile; plain sunny-yellow short-sleeve t-shirt, royal-blue shorts, red sneakers with white soles; blocky arms with mitten-like block hands. Bobi: a blocky toy girl, same size and body shape as Bibo; big cube head, warm peach skin; chin-length chestnut-brown bob hair with straight bangs; mint-green ribbon headband with a small mint bow on top; black oval eyes with one white sparkle each, tiny eyelashes, soft pink cheeks, small smile; plain pastel-pink short-sleeve t-shirt, lavender shorts, white sneakers; blocky arms with mitten-like block hands. Coco: a small blocky toy puppy whose head top reaches the kids' waist; cube head and box body with rounded edges; cream-white body; butter-yellow floppy square ears and a short butter-yellow tail; black square nose; round black eyes with one white sparkle each; thin red collar with no tag; four short block legs; a toy, never a real furry dog. Scene: Blox House living room; colorful number blocks 1 to 9 pop up in a row; Coco hops across them one by one; Bibo lifts his cap, Bobi claps Match the reference image exactly for every character: same face, proportions, colors and clothes. Use the reference only for the character design; make a new pose, background and camera for this scene. No letters, numbers or logos on the characters' clothes, no outfit or color changes, no extra characters, no realistic humans, no anime style, no fur, no watermark.",
+          "caption": "1 to 9 🎉",
+          "sfx": "boing x9 + giggle",
+          "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model and match the input still exactly (Bibo backwards red cap + yellow tee + blue shorts, Bobi mint ribbon headband + pink tee + lavender shorts, Coco cream puppy with yellow ears and red collar); no outfit, color or face changes during the clip, no on-screen text or logos, gentle not scary. 5s. Number blocks 1 to 9 pop up in a row; Coco hops from block to block, landing on 9 with a happy spin; Bibo lifts his cap, Bobi claps; end on the 9 block in the opening framing (loop). Camera: side track with Coco, then settle to the opening shot."
+        }
+      ],
+      "narration": [
+        [
+          0.4,
+          "Nine!"
+        ],
+        [
+          1.3,
+          "Count with us!"
+        ],
+        [
+          4.2,
+          "Nine stockings!"
+        ],
+        [
+          5.2,
+          "One, two, three, four, five, six, seven, eight, nine!"
+        ],
+        [
+          9.4,
+          "Five..."
+        ],
+        [
+          10.4,
+          "and four more!"
+        ],
+        [
+          12.0,
+          "Nine!"
+        ],
+        [
+          14.2,
+          "One to nine!"
+        ],
+        [
+          15.5,
+          "Super counting!"
+        ]
+      ],
+      "cta": "Like & Follow to get smarter! 🧠 · Can you count to nine? Comment 9! 👇 · Next: Count with Coco #6, all the way to TEN!",
+      "notes": "[카피] 설명문: Nine stockings by the fire! Count to 9 with Bibo, Bobi and Coco 🧦🔢 Free 1–10 counting game and worksheet: https://t8v5mvfywd-ux.github.io/ / 해시태그: #shorts #counting #numbersforkids #englishforkids #엄마표영어 #유아영어 #kidslearning / 틱톡 첫 댓글: Team 🧦 or Team 🎄? 👇❤️ · 12/21 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 주간 리포트 제안 3 'Count 8·9·10 + 숫자 학습지'(정건 12/21 진행 결정). 구조·타이밍은 Ep 18·32와 같음(훅 4초 + 장면 3×5초 + CTA). 'Number Blocks' 표현은 쓰지 않음(BBC Numberblocks 혼동). 사이트 games/count-with-coco.html 9라운드와 같은 사물·캐릭터(양말 9개, Bibo). 설명문에 사이트 링크(1~10 게임·학습지 PDF). 세기가 길면 TTS 속도를 올려(+20~25%) 장면 컷 전에 끝냄. 캐릭터는 docs/characters.md v1 고정 블록. 세기 1~9(5.2초 시작)는 TTS +25%로 9.2초 전에 끝냄. 넘치면 'Nine stockings!'를 4.1초로 당김.",
+      "playlist": "Count with Coco",
+      "char_lock": "v1"
+    },
+    {
+      "id": "ep-37",
+      "title": "10 Count with Coco! 🎁 Count with Coco #6 | BloxABC #shorts",
+      "series": "Count with Coco",
+      "target_age": "3-5",
+      "platforms": {
+        "youtube": "19:30",
+        "tiktok": "19:30",
+        "instagram": "19:30"
+      },
+      "status": "ready",
+      "date": "2026-12-24",
+      "hook": "Badge `Count #6` + one giant glossy 10 block under the Christmas tree, Coco on top. 「Ten! We made it to ten!」",
+      "scenes": [
+        {
+          "t": 0.0,
+          "visual": "BloxABC house style: glossy plastic 3D toy figures in a Roblox-like blocky look, smooth cubes with slightly rounded edges, bright primary colors, soft even daylight, kid-friendly, no outlines. Bibo: a blocky toy boy about 3 heads tall; big cube head, warm peach skin; short dark-brown hair showing at the front and sides; bright red baseball cap worn BACKWARDS with the brim at the back; two black oval eyes with one white sparkle each, short dark-brown eyebrows, small open smile; plain sunny-yellow short-sleeve t-shirt, royal-blue shorts, red sneakers with white soles; blocky arms with mitten-like block hands. Bobi: a blocky toy girl, same size and body shape as Bibo; big cube head, warm peach skin; chin-length chestnut-brown bob hair with straight bangs; mint-green ribbon headband with a small mint bow on top; black oval eyes with one white sparkle each, tiny eyelashes, soft pink cheeks, small smile; plain pastel-pink short-sleeve t-shirt, lavender shorts, white sneakers; blocky arms with mitten-like block hands. Coco: a small blocky toy puppy whose head top reaches the kids' waist; cube head and box body with rounded edges; cream-white body; butter-yellow floppy square ears and a short butter-yellow tail; black square nose; round black eyes with one white sparkle each; thin red collar with no tag; four short block legs; a toy, never a real furry dog. Scene: Blox House living room on Christmas Eve with a big Christmas tree; one giant colorful number block shaped like 10 stands in front, Coco balancing on top; Bibo and Bobi peek in from the sides Match the reference image exactly for every character: same face, proportions, colors and clothes. Use the reference only for the character design; make a new pose, background and camera for this scene. No letters, numbers or logos on the characters' clothes, no outfit or color changes, no extra characters, no realistic humans, no anime style, no fur, no watermark.",
+          "caption": "10 🎁",
+          "sfx": "whoosh + egg tap ding",
+          "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model and match the input still exactly (Bibo backwards red cap + yellow tee + blue shorts, Bobi mint ribbon headband + pink tee + lavender shorts, Coco cream puppy with yellow ears and red collar); no outfit, color or face changes during the clip, no on-screen text or logos, gentle not scary. 4s. Open on the giant glossy 10 block filling the frame, Coco wobbling on top; Bibo and Bobi peek in from the sides. Camera: slow push-in, small bounce when Coco wobbles."
+        },
+        {
+          "t": 4.0,
+          "visual": "BloxABC house style: glossy plastic 3D toy figures in a Roblox-like blocky look, smooth cubes with slightly rounded edges, bright primary colors, soft even daylight, kid-friendly, no outlines. Bobi: a blocky toy girl, same size and body shape as Bibo; big cube head, warm peach skin; chin-length chestnut-brown bob hair with straight bangs; mint-green ribbon headband with a small mint bow on top; black oval eyes with one white sparkle each, tiny eyelashes, soft pink cheeks, small smile; plain pastel-pink short-sleeve t-shirt, lavender shorts, white sneakers; blocky arms with mitten-like block hands. Coco: a small blocky toy puppy whose head top reaches the kids' waist; cube head and box body with rounded edges; cream-white body; butter-yellow floppy square ears and a short butter-yellow tail; black square nose; round black eyes with one white sparkle each; thin red collar with no tag; four short block legs; a toy, never a real furry dog. Scene: Blox House living room on Christmas Eve; Bobi sets five wrapped presents in a row under the tree one by one, each with a different color ribbon; Coco sniffs each box Match the reference image exactly for every character: same face, proportions, colors and clothes. Use the reference only for the character design; make a new pose, background and camera for this scene. No letters, numbers or logos on the characters' clothes, no outfit or color changes, no extra characters, no realistic humans, no anime style, no fur, no watermark.",
+          "caption": "1 2 3 4 5 🎁",
+          "sfx": "pop x5 + sparkle",
+          "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model and match the input still exactly (Bibo backwards red cap + yellow tee + blue shorts, Bobi mint ribbon headband + pink tee + lavender shorts, Coco cream puppy with yellow ears and red collar); no outfit, color or face changes during the clip, no on-screen text or logos, gentle not scary. 5s. Bobi sets five wrapped presents in a neat row under the tree one at a time, each sparkles once when placed; Coco sniffs each box. Camera: low shot along the row, tiny bump on each present."
+        },
+        {
+          "t": 9.0,
+          "visual": "BloxABC house style: glossy plastic 3D toy figures in a Roblox-like blocky look, smooth cubes with slightly rounded edges, bright primary colors, soft even daylight, kid-friendly, no outlines. Bibo: a blocky toy boy about 3 heads tall; big cube head, warm peach skin; short dark-brown hair showing at the front and sides; bright red baseball cap worn BACKWARDS with the brim at the back; two black oval eyes with one white sparkle each, short dark-brown eyebrows, small open smile; plain sunny-yellow short-sleeve t-shirt, royal-blue shorts, red sneakers with white soles; blocky arms with mitten-like block hands. Coco: a small blocky toy puppy whose head top reaches the kids' waist; cube head and box body with rounded edges; cream-white body; butter-yellow floppy square ears and a short butter-yellow tail; black square nose; round black eyes with one white sparkle each; thin red collar with no tag; four short block legs; a toy, never a real furry dog. Scene: Blox House living room on Christmas Eve; Bibo sets five more wrapped presents in a second row under the tree one by one; Coco carries the last small box in its mouth and drops it in place Match the reference image exactly for every character: same face, proportions, colors and clothes. Use the reference only for the character design; make a new pose, background and camera for this scene. No letters, numbers or logos on the characters' clothes, no outfit or color changes, no extra characters, no realistic humans, no anime style, no fur, no watermark.",
+          "caption": "6 7 8 9 10 🎁",
+          "sfx": "pop x5 + giggle",
+          "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model and match the input still exactly (Bibo backwards red cap + yellow tee + blue shorts, Bobi mint ribbon headband + pink tee + lavender shorts, Coco cream puppy with yellow ears and red collar); no outfit, color or face changes during the clip, no on-screen text or logos, gentle not scary. 5s. Bibo adds five more wrapped presents in a second row one at a time, each sparkles once; Coco trots in with the last small box in its mouth and drops it in place. Camera: low shot along the second row, tiny bump on each present."
+        },
+        {
+          "t": 14.0,
+          "visual": "BloxABC house style: glossy plastic 3D toy figures in a Roblox-like blocky look, smooth cubes with slightly rounded edges, bright primary colors, soft even daylight, kid-friendly, no outlines. Bibo: a blocky toy boy about 3 heads tall; big cube head, warm peach skin; short dark-brown hair showing at the front and sides; bright red baseball cap worn BACKWARDS with the brim at the back; two black oval eyes with one white sparkle each, short dark-brown eyebrows, small open smile; plain sunny-yellow short-sleeve t-shirt, royal-blue shorts, red sneakers with white soles; blocky arms with mitten-like block hands. Bobi: a blocky toy girl, same size and body shape as Bibo; big cube head, warm peach skin; chin-length chestnut-brown bob hair with straight bangs; mint-green ribbon headband with a small mint bow on top; black oval eyes with one white sparkle each, tiny eyelashes, soft pink cheeks, small smile; plain pastel-pink short-sleeve t-shirt, lavender shorts, white sneakers; blocky arms with mitten-like block hands. Coco: a small blocky toy puppy whose head top reaches the kids' waist; cube head and box body with rounded edges; cream-white body; butter-yellow floppy square ears and a short butter-yellow tail; black square nose; round black eyes with one white sparkle each; thin red collar with no tag; four short block legs; a toy, never a real furry dog. Scene: Blox House living room on Christmas Eve; ten presents in two neat rows of five under the tree; colorful number blocks 1 to 10 pop up behind them; Coco hops onto the 10 block; Bibo lifts his cap, Bobi claps Match the reference image exactly for every character: same face, proportions, colors and clothes. Use the reference only for the character design; make a new pose, background and camera for this scene. No letters, numbers or logos on the characters' clothes, no outfit or color changes, no extra characters, no realistic humans, no anime style, no fur, no watermark.",
+          "caption": "5 + 5 = 10 🎉",
+          "sfx": "boing + ding-dong + giggle",
+          "video": "9:16 vertical, smooth 30fps, glossy Roblox-style blocky 3D toy look, bright primary colors, soft even light, characters stay on-model and match the input still exactly (Bibo backwards red cap + yellow tee + blue shorts, Bobi mint ribbon headband + pink tee + lavender shorts, Coco cream puppy with yellow ears and red collar); no outfit, color or face changes during the clip, no on-screen text or logos, gentle not scary. 5s. Camera rises over the two rows of five presents; number blocks 1 to 10 pop up behind them and Coco hops onto the 10 with a happy spin; Bibo lifts his cap, Bobi claps; end on the 10 block in the opening framing (loop). Camera: crane up, then settle to the opening shot."
+        }
+      ],
+      "narration": [
+        [
+          0.4,
+          "Ten!"
+        ],
+        [
+          1.2,
+          "We made it to ten!"
+        ],
+        [
+          4.2,
+          "One, two, three, four, five!"
+        ],
+        [
+          7.4,
+          "Five presents!"
+        ],
+        [
+          9.2,
+          "Six, seven, eight, nine, ten!"
+        ],
+        [
+          12.4,
+          "Ten presents!"
+        ],
+        [
+          14.2,
+          "Five and five make ten!"
+        ],
+        [
+          15.9,
+          "Hooray!"
+        ]
+      ],
+      "cta": "Like & Follow to get smarter! 🧠 · Can you count to ten? Comment 10! 👇 · Count 1 to 10 again! 🔁",
+      "notes": "[카피] 설명문: Ten presents under the tree! Count all the way to 10 with Bibo, Bobi and Coco 🎁🔢 Free 1–10 counting game and worksheet: https://t8v5mvfywd-ux.github.io/ / 해시태그: #shorts #counting #numbersforkids #englishforkids #엄마표영어 #유아영어 #kidslearning / 틱톡 첫 댓글: Team 🎁 or Team 🎄? 👇❤️ · 12/21 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 주간 리포트 제안 3 'Count 8·9·10 + 숫자 학습지'(정건 12/21 진행 결정). 구조·타이밍은 Ep 18·32와 같음(훅 4초 + 장면 3×5초 + CTA). 'Number Blocks' 표현은 쓰지 않음(BBC Numberblocks 혼동). 사이트 games/count-with-coco.html 10라운드와 같은 사물·캐릭터(선물 10개, Bobi). 설명문에 사이트 링크(1~10 게임·학습지 PDF). 세기가 길면 TTS 속도를 올려(+20~25%) 장면 컷 전에 끝냄. 캐릭터는 docs/characters.md v1 고정 블록. 1~10 완결 편. 세기를 5+5로 나눠 천천히(장면마다 다섯씩). 마지막 대사 16.6초쯤 끝남. 크리스마스이브 편.",
+      "playlist": "Count with Coco",
+      "char_lock": "v1"
     }
   ]
 }
