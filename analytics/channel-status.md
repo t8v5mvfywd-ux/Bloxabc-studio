@@ -312,3 +312,21 @@
 - 12/22 19:30: **`Opposite Words #7`**(Ep28 CTA 연계, 예: `IN vs OUT`) 또는 **`Colors #4`**(Orange/Green 등) — 색깔·반대말 모두 반응이 좋은 축. 파닉스는 신규 `Phonics #10`으로 Q R S 재방문 검토.
 - **유튜브 댓글 고정(고급 기능)** — 채널 기록 2개월 또는 신분증/영상 인증 필요. 12/20·12/21 첫 댓글을 고정하려면 정건님 인증이 필요.
 - **재고 쇼츠 12/11~12/18 첫 댓글 백필** — 아직 댓글 0인 유튜브 쇼츠가 남아 있어 하루 3~4편씩 이어 달기.
+
+## 2026-12-22 (화) 예약 완료 — 하루 2편 · 총 6건 (유튜브 2 · 틱톡 2 · 인스타 2)
+
+- **Ep 38** `Toddler Opposite Words! 🧦 IN vs OUT | Opposite Words #7 | BloxABC #shorts` — 유튜브 08:00 https://youtube.com/shorts/NinBEUxBS-U (재생목록 `Opposite Words` PLJMBifZ3hsiY, 시청자층 "아니요, 아동용이 아닙니다") · 틱톡 12월 22일 오전 8:00 (GMT+9) Seoul · 인스타 2026-12-22 8:00 (전체 공개·교차 게시 안 함). 배지 `Opposite #7`, CTA `In or out? Tell us!` / `Next: Opposite Words #8`. IN 🧦 · OUT 🐶 · IN → OUT 🔁.
+- **Ep 35** `8 Count with Coco! ❄️ Count with Coco #4 | BloxABC #shorts` — 유튜브 19:30 https://youtube.com/shorts/IeA6vY-q7Ds (재생목록 `Count with Coco` PLRvanP4d-gNw, 시청자층 "아니요, 아동용이 아닙니다") · 틱톡 12월 22일 오후 7:30 (GMT+9) Seoul · 인스타 2026-12-22 7:30 (전체 공개·교차 게시 안 함). 배지 `Count #4`, CTA `How many snowflakes?` / `Next: Count with Coco #5`. EIGHT ❄️ · 5 + 3 = 8 ⛄ · 1 to 8 🎉. 설명문에 사이트 링크 https://t8v5mvfywd-ux.github.io/ 포함, 'Number Blocks' 표현 안 씀.
+- 검증: 2편 모두 **19.000초 · 1080×1920 · 30fps · 570프레임**, 음량 Ep38 **-14.0 LUFS**(TP -1.2dBFS) / Ep35 **-14.0 LUFS**(TP -1.4dBFS), `faster-whisper` 대사 일치, 스틸 6장씩 육안 확인.
+- 파일: `downloads/shorts-2026-12-22/roblox-english-ep38-in-out.mp4` · `…ep35-count-with-coco4.mp4`, 카피 `ep38-upload-copy.md` · `ep35-upload-copy.md`, 검증 시트 `ep38-verify-sheet.jpg` · `ep35-verify-sheet.jpg`, 제작 `work/d22a`(ep38) · `work/d22b`(ep35) + 공용 `work/shorts-vlib/short_template.py`.
+- **레퍼런스**: ep-38 kf1 = `--edit work/d21a/kf1.png`(12/21 Ep28 통과 스틸) → kf2~4 = `--edit work/d22a/kf1.png`; ep-35 kf1 = `--edit work/d21b/kf1.png`(12/21 Ep33 통과 스틸) → kf2~4 = `--edit work/d22b/kf1.png`; 클립 8개는 모두 통과 스틸 `--image`. 후보 시트 `assets/characters/contact_{bibo,bobi,coco}.png` 검토. ep-35 kf3은 5+3 배치가 흐릿해 `prompt3b.txt`(Bibo·Coco LOCK, 5개+3개 두 줄)로 재생성.
+- **제작 중 수정(ASR)**: Ep35 ① 카운트 1~8은 +22%에서 4.28초(5.3→9.58초)로 9.0초 컷을 넘겨 **+55%**(3.38초, 5.45→8.83초 — 8.83<9.0)로 올림. ② "Eight!"가 ASR에 "Eek!"로 잡혀 **"Number eight!"**(0.77초)로 교체. ③ "Eight snowflakes!"가 "It's your flakes."로 잡혀 **"Eight white snowflakes!"**(+20%, 1.36초, ASR "8 white snowflakes")로. ④ "One to eight!"가 "One, two, three."로 잡혀 **"Count from one to eight!"**(1.47초, ASR "Count from 1 to 8")로. ⑤ "Great counting!"은 15.72초 시작(16.84초 종료). Ep38 "Coco"는 ASR에 "cocoa"로 표기(발음 동일, 기존과 같은 허용).
+- **첫 댓글 시드 4건(12/22 06:5x~07:0x)**: YouTube Ep28 `Team 🎁 or Team ✨? Open or closed? 👇✨` · Ep33 `Team ⚪, Team 🟤 or Team ⚫? Which color is your favorite? 👇🎨` / TikTok Ep28 `Team 🎁 or Team ✨? Open or closed? 👇❤️` · Ep33 `Team ⚪, Team 🟤 or Team ⚫? Which color is your favorite? 👇❤️` → 4건 모두 댓글 0→1 확인.
+- **인스타 업로드**: Ep38은 95%→5% 재시작 후 5%에서 약 4분30초 정체 끝에 100% 완료(취소 클릭 시점에 이미 완료되어 나가기 확인창만 떴고 '취소'로 유지) · Ep35는 1회에 완료.
+
+### 전날(12/21) 반응 (12/22 06:15~06:45 KST)
+
+- **틱톡**: Ep28 OPEN/CLOSED **135회**(♥1) · Ep33 WHITE/BROWN/BLACK **119회**(♥1) — 12/21 두 편 모두 댓글 0이었다가 오늘 시드로 1. 계정 **팔로워 21(+3) · 좋아요 77(+2) · 공개 38편(예약 2 포함)**. 하루 앞선 Ep32 Count #3 **994회**(♥4·댓글 2)로 역대 최고, Ep34 314회(♥2). Countdown #3 131 · Ep31 141 · Ep30 157.
+- **유튜브**: **Ep33 740회 · 좋아요 6** ← 유튜브 단일 쇼츠 최고치(종전 Ep31 7회). Ep28 8회(♥0). 구독자 0명. Ep34 4회 · Ep32 2회 · Ep31 7회 · Ep29 3회 · 롱폼 #2 2회 · #1 7회. 12/21 두 편 모두 댓글 0 → 오늘 시드로 1.
+- **인스타**: Ep33 조회 **129** · 도달 100 · 반응 2(♥2) · 댓글 0 · 저장 0 · 평균 시청 6초 · 시청 시간 10분 29초 / Ep28 조회 **125** · 도달 101 · 반응 2(♥1·저장 1) · 댓글 0 · 평균 시청 10초 · 시청 시간 16분 30초. 12/21 두 편 게시 성공. 팔로워 1.
+- → **Count 시리즈가 틱톡 최강(Ep32 994회), Colors #3가 유튜브 처음으로 유의미하게 노출(740회)** → 12/22 19:30을 Count #4로, 제목은 검색어 우선(`Toddler Opposite Words! …`) 유지, Ep38은 Ep28의 IN/OUT 반대말 리듬을 계승. Ep35는 "Eight" 단독 발음이 ASR에서 흔들려 "Number eight!"·"Eight white snowflakes!"로 명확히.

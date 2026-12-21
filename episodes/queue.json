@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T13:58:00+09:00",
+  "updated_at": "2026-12-22T06:50:00+09:00",
   "updated_by": "duet",
   "brand": {
     "channel": "BloxABC",
@@ -3100,7 +3100,7 @@
         "tiktok": "19:30",
         "instagram": "19:30"
       },
-      "status": "ready",
+      "status": "scheduled",
       "date": "2026-12-22",
       "hook": "Badge `Count #4` + one giant glossy 8 block in snowy Blox Park, Coco on top with a snowflake on its nose. 「Eight! Count with us!」",
       "scenes": [
@@ -3174,7 +3174,13 @@
       "cta": "Like & Follow to get smarter! 🧠 · How many snowflakes? Comment 8! 👇 · Next: Count with Coco #5 (9!)",
       "notes": "[카피] 설명문: Eight snowflakes on Coco's nose! Count to 8 with Bibo, Bobi and Coco ❄️🔢 Free 1–10 counting game and worksheet: https://t8v5mvfywd-ux.github.io/ / 해시태그: #shorts #counting #numbersforkids #englishforkids #엄마표영어 #유아영어 #kidslearning / 틱톡 첫 댓글: Team ❄️ or Team ⛄? 👇❤️ · 12/21 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 주간 리포트 제안 3 'Count 8·9·10 + 숫자 학습지'(정건 12/21 진행 결정). 구조·타이밍은 Ep 18·32와 같음(훅 4초 + 장면 3×5초 + CTA). 'Number Blocks' 표현은 쓰지 않음(BBC Numberblocks 혼동). 사이트 games/count-with-coco.html 8라운드와 같은 사물·캐릭터(눈송이 8개, Coco). 설명문에 사이트 링크(1~10 게임·학습지 PDF). 세기가 길면 TTS 속도를 올려(+20~25%) 장면 컷 전에 끝냄. 캐릭터는 docs/characters.md v1 고정 블록. 세기 1~8(5.3초 시작)은 9.0초 전에 끝나야 함. '5 + 3' 장면은 십 칸 틀(ten-frame) 개념 맛보기.",
       "playlist": "Count with Coco",
-      "char_lock": "v1"
+      "char_lock": "v1",
+      "links": {
+        "youtube": "https://youtube.com/shorts/IeA6vY-q7Ds",
+        "tiktok": "scheduled",
+        "instagram": "scheduled"
+      },
+      "video_file": "downloads/shorts-2026-12-22/roblox-english-ep35-count-with-coco4.mp4"
     },
     {
       "id": "ep-36",
@@ -3354,7 +3360,7 @@
         "tiktok": "08:00",
         "instagram": "08:00"
       },
-      "status": "ready",
+      "status": "scheduled",
       "date": "2026-12-22",
       "hook": "Badge `Opposite #7` + a big red Christmas stocking by the fireplace, Coco's yellow tail wiggling out of the top. 「In! Out! Opposites!」",
       "scenes": [
@@ -3444,7 +3450,13 @@
       "cta": "Like & Follow to get smarter! 🧠 · Team 🧦 or Team 🐶? Comment an emoji! 👇 · Next: Opposite Words #8",
       "notes": "[카피] 설명문: In or out? Coco hides in a Christmas stocking! Learn opposites with Bibo, Bobi and Coco 🧦🐶 / 해시태그: #shorts #opposites #christmas #englishforkids #엄마표영어 #유아영어 #kidslearning / 틱톡 첫 댓글: Team 🧦 or Team 🐶? In or out? 👇❤️ · 12/21 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 주간 리포트(12/21) 반영: 코코 이야기형 + 한 사물 한 단어 컷 + 크리스마스 소재 늘림, 수수께끼·카운트다운 뺌. 하루 2편(08:00·19:30 3채널 공통) 편성. 캐릭터는 docs/characters.md v1 LOCK(장면마다 등장 캐릭터 명시). #lego 태그 안 씀. Ep 28 CTA 'Next: Opposite Words #7'을 잇는 편. 구조·타이밍 Ep 28 그대로(훅 3단어 → IN → OUT → 4연타). 마지막 4연타는 16.8초쯤 끝남, 길면 마지막 'Out!' 한 번만 남김.",
       "playlist": "Opposite Words",
-      "char_lock": "v1"
+      "char_lock": "v1",
+      "links": {
+        "youtube": "https://youtube.com/shorts/NinBEUxBS-U",
+        "tiktok": "scheduled",
+        "instagram": "scheduled"
+      },
+      "video_file": "downloads/shorts-2026-12-22/roblox-english-ep38-in-out.mp4"
     },
     {
       "id": "ep-39",
