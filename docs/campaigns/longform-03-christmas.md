@@ -1,6 +1,6 @@
 # 롱폼 합본 #3 — Christmas Words for Toddlers (5편, 1:46)
 
-작성: 듀엣 · 2026-12-21 KST · 상태: **정건 승인 대기 → 하피 12/24 제작·공개**
+작성: 듀엣 · 2026-12-21 KST · 상태: **12/22 정건 OK로 main 반영 → 하피 12/24 05:30 제작 · 공개는 정건님 최종 OK 후**
 
 설정 `examples/longform-compilation/christmas_wide.json` · 세로판 도구 `examples/longform-compilation/portrait_from_wide.py`
 
