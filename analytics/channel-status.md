@@ -330,3 +330,35 @@
 - **유튜브**: **Ep33 740회 · 좋아요 6** ← 유튜브 단일 쇼츠 최고치(종전 Ep31 7회). Ep28 8회(♥0). 구독자 0명. Ep34 4회 · Ep32 2회 · Ep31 7회 · Ep29 3회 · 롱폼 #2 2회 · #1 7회. 12/21 두 편 모두 댓글 0 → 오늘 시드로 1.
 - **인스타**: Ep33 조회 **129** · 도달 100 · 반응 2(♥2) · 댓글 0 · 저장 0 · 평균 시청 6초 · 시청 시간 10분 29초 / Ep28 조회 **125** · 도달 101 · 반응 2(♥1·저장 1) · 댓글 0 · 평균 시청 10초 · 시청 시간 16분 30초. 12/21 두 편 게시 성공. 팔로워 1.
 - → **Count 시리즈가 틱톡 최강(Ep32 994회), Colors #3가 유튜브 처음으로 유의미하게 노출(740회)** → 12/22 19:30을 Count #4로, 제목은 검색어 우선(`Toddler Opposite Words! …`) 유지, Ep38은 Ep28의 IN/OUT 반대말 리듬을 계승. Ep35는 "Eight" 단독 발음이 ASR에서 흔들려 "Number eight!"·"Eight white snowflakes!"로 명확히.
+
+## 2026-12-23 (수) 예약 완료 — 하루 2편 + 수요일 틱톡 21:00 미니 합본 · 총 7건 (유튜브 2 · 틱톡 3 · 인스타 2)
+
+- **Ep 39** `Learn Colors for Toddlers! 🎨 GOLD SILVER GRAY | Colors #4 | BloxABC #shorts` — 유튜브 08:00 https://youtube.com/shorts/4-MSnGYd8K4 (재생목록 `Colors` PLen19voldAoU, 시청자층 "아니요, 아동용이 아닙니다") · 틱톡 12월 23일 오전 8:00 (GMT+9) Seoul https://www.tiktok.com/@bloxabc_kids/video/7722233863698763060 · 인스타 2026-12-23 8:00 (전체 공개·교차 게시 안 함). 배지 `Colors #4`, CTA `Which color is your favorite?` / `Next: Colors #5`. GOLD ⭐ · SILVER 🔔 · GRAY 🐘. `#lego` 태그 안 씀.
+- **Ep 36** `9 Count with Coco! 🧦 Count with Coco #5 | BloxABC #shorts` — 유튜브 19:30 https://youtube.com/shorts/Z8mru__LvzM (재생목록 `Count with Coco` PLRvanP4d-gNw, 시청자층 "아니요, 아동용이 아닙니다") · 틱톡 12월 23일 오후 7:30 (GMT+9) Seoul https://www.tiktok.com/@bloxabc_kids/video/7722240481622543623 · 인스타 2026-12-23 7:30 (전체 공개·교차 게시 안 함). 배지 `Count #5`, CTA `Can you count to nine?` / `Next: Count with Coco #6`. NINE 🧦 · 5 + 4 = 9 ⭐ · 1 to 9 🎉. 설명문에 사이트 링크 https://t8v5mvfywd-ux.github.io/ 포함, 'Number Blocks' 표현 안 씀.
+- **틱톡 미니 합본 (수요일 21:00 전용)** `roblox-english-mini-compilation-1223.mp4` — **79.04초 · 1080×1920 · 30fps · 2370프레임 · -14.0 LUFS (TP -1.2 dBFS)**. 구성 4편(76초) + 전환 카드 3장(각 1초): Count with Coco #3(6 7) → Colors #3(WHITE BROWN BLACK) → Opposite #7(IN vs OUT) → Count with Coco #4(8). 틱톡 예약 **2026-12-23 21:00 (GMT+9) Seoul** https://www.tiktok.com/@bloxabc_kids/video/7722242620738620680 (업로드 경량본 24.67MB·PSNR 44.7dB, 원본 73.5MB). 제작 `work/comp1223/`.
+- 검증: ep-39/ep-36 모두 **19.000초 · 1080×1920 · 30fps · 570프레임**, 음량 둘 다 **-14.0 LUFS**(TP Ep39 -1.2dBFS / Ep36 -1.5dBFS), `faster-whisper` 대사 일치, 스틸 6장씩 육안 확인.
+- 파일: `downloads/shorts-2026-12-23/roblox-english-ep39-gold-silver-gray.mp4` · `…ep36-count-with-coco5.mp4` · `roblox-english-mini-compilation-1223.mp4` · `mini-compilation-upload-24mb.mp4`, 카피 `ep39-upload-copy.md` · `ep36-upload-copy.md` · `mini-compilation-upload-copy.md`, 검증 시트 `ep39-verify-sheet.jpg` · `ep36-verify-sheet.jpg` · `mini-compilation-verify-sheet.jpg`, 제작 `work/d23a`(ep39) · `work/d23b`(ep36) · `work/comp1223`(합본).
+- **레퍼런스**: ep-39 kf1 = `--edit work/d22b/kf1.png`(12/22 Ep35 통과 스틸, 3인 전신) → kf2~4 = `--edit work/d23a/kf1.png`, 클립 4개 `--image work/d23a/kf1~4.png`; ep-36 kf1 = `--edit work/d22b/kf1.png` → kf2~4 = `--edit work/d23b/kf1.png`, 클립 4개 `--image work/d23b/kf1~4.png`. ep-36 kf3은 장식 9개(트레이 8+손에 1) 확인용으로 `work/d23b/prompt3b.txt` 1회 재생성.
+- **제작 중 수정(ASR)**: Ep39 ① "Gold! Gold!"·"Silver! Silver!"·"Gray! Gray!"가 2.1~2.4초로 길어 → **"Gold, gold!"**(1.33s) 등 쉼표 버전으로 교체, 씬 타임라인 4.20→5.60→6.90 / 9.20→10.90→12.15 / 14.10→15.34→16.80. ② "A gray elephant!"(1.40s)는 그대로 사용. Ep36 ① "Nine stockings!" +20%(1.11s, 4.05→5.16) ② 카운트 1~9 **+58%**(3.74s, 5.18→8.92 — 9.0초 컷 전 종료) ③ "One to nine!"가 ASR "One, two, nine!"로 잡혀 **"Count from one to nine!"**(+12%, 1.44s, 14.10→15.54)로 교체, "Super counting!" 15.60.
+- **첫 댓글 시드 4건(12/23 06:5x)**: YouTube Ep38 `Team 🧦 or Team 🐶? In or out? 👇🧦` · Ep35 `Team ❄️ or Team ⛄? How many snowflakes? Comment 8! 👇❄️` / TikTok Ep35 `Team ❄️ or Team ⛄? 👇❤️` (video 7721867428170583314) · Ep38 `Team 🧦 or Team 🐶? In or out? 👇❤️` (video 7721867036284128530) → 4건 모두 댓글 0→1 확인.
+- **인스타 이슈**: Ep39 1차 업로드에서 설명·예약 옵션을 건너뛰고 05:56 즉시 게시 → 게시물 삭제 후 재업로드해 08:00 예약으로 정상 등록. IG 컴포저는 상세정보 → 다음 → 수정 화면 다음 → 마지막 화면의 **'예약' 옵션 버튼**을 눌러야 시간 입력칸이 나옴(기본값 '지금 공유하기'). Ep36은 1회 업로드 완료·19:30 예약 확인.
+- **틱톡 99% 정체**: ep-36 약 5분, 미니 합본(23.5MB) 약 5분. 완료까지 탭 유지.
+
+### 전날(12/22) 반응 (12/23 06:3x~07:0x KST)
+
+- **틱톡**: Ep38 IN/OUT **159회**(♥7) · Ep35 Count #4 **126회**(♥0) — 두 편 모두 댓글 0이었다가 오늘 시드로 1. 계정 **팔로워 23(+2) · 좋아요 86(+9) · 게시물 40개(예약 3 포함)**. 하루 앞선 **Ep32 Count #3 1,812회**(♥6·댓글 2) — 종전 994회에서 급등, 역대 최고. Ep34 315 · Ep33 139 · Ep28 136.
+- **유튜브**: Ep38 4회 · Ep35 1회 · **Ep33 851회(♥6) — 최고치 경신(740→851)** · Ep28 13회 · Ep34 4회 · Ep31 8회 · 롱폼 #1 7회 · 롱폼 #2 2회. 채널 총 조회수 903회 · 동영상 34개.
+- **인스타**: Ep38 조회 **135** · 도달 101 · 좋아요 2 · 댓글 1 · 시청 11분 53초 · 평균 7초 / Ep35 조회 **86** · 도달 60 · 좋아요 0 · 댓글 0 · 시청 7분 6초 · 평균 7초. Ep34 520회(최고) · Ep33 129 · Ep28 125 · Ep32 168.
+
+### 오늘 영상에 반영한 개선점 (12/22 반응 기반)
+
+1. **Count가 틱톡 최강 축(Ep32 1,812회)** → 19:30을 Count #5(9)로 편성. 카운트 1~9는 +58%로 9.0초 컷 전 종료, "One to nine!"는 "Count from one to nine!"로 발음 명확화.
+2. **Colors #3가 유튜브 851회로 최고치** → 08:00 Ep39를 Colors #4(GOLD SILVER GRAY)로 편성, 검색어 우선 제목 유지. Christmas 소재(금별·은방울·회색 코끼리) 연계.
+3. **틱톡 수요일 21:00 미니 합본**으로 반응 상위 4편(Count #3 1,812 · Colors #3 851 · Opposite #7 · Count #4)을 79초로 엮어 1분 이상 리워드 요건 대응.
+4. **짧은 반복 단어는 쉼표 TTS로 길이 제어**("Gold, gold!") — 큐 대본 타이밍과 컷 안에 안정적으로 들어감.
+
+### 다음 추천 편성 (2026-12-24~)
+
+- 12/24 08:00: `Christmas Phonics for Toddlers! 🔔 B is for Bell | Phonics #10` (ep-40 ready) / 19:30: `10 Count with Coco! 🎁 Count with Coco #6` (ep-37 ready, 1~10 완성). 크리스마스이브.
+- **롱폼 #3 크리스마스 합본**: `docs/campaigns/longform-03-christmas.md`(155152a, 정건 OK 12/22) — 12/24 05:30 제작 → **12/24 17:00 KST 공개(유튜브·틱톡, 인스타 선택)**. 5편(Santa Coco·Countdown #1·Snowman·Countdown #2·Countdown #3), 1:46, 1920×1080 16:9 + 세로판 1080×1920. 공개는 정건 최종 OK 후. Countdown 자막은 추정값(`shots_estimated: true`)이라 `work/c25`·`d18d`·`e19d` 원본과 대조 필요, 플레이트 번호는 ep101·102·103. 썸네일·새 그림은 trio LOCK 규칙.
+- 대기: 유튜브 외부 링크 클릭·댓글 고정은 정건님 인증(고급 기능) · 캐릭터 기준 그림(`bibo_v1` 등) 선택 · 재고 쇼츠 12/11~12/18 첫 댓글 백필.

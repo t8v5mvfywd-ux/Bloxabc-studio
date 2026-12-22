@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T06:50:00+09:00",
-  "updated_by": "duet",
+  "updated_at": "2026-12-23T07:10:00+09:00",
+  "updated_by": "hapi",
   "brand": {
     "channel": "BloxABC",
     "handles": {
@@ -3192,7 +3192,7 @@
         "tiktok": "19:30",
         "instagram": "19:30"
       },
-      "status": "ready",
+      "status": "scheduled",
       "date": "2026-12-23",
       "hook": "Badge `Count #5` + one giant glossy 9 block by the fireplace, Coco on top. 「Nine! Count with us!」",
       "scenes": [
@@ -3266,7 +3266,13 @@
       "cta": "Like & Follow to get smarter! 🧠 · Can you count to nine? Comment 9! 👇 · Next: Count with Coco #6, all the way to TEN!",
       "notes": "[카피] 설명문: Nine stockings by the fire! Count to 9 with Bibo, Bobi and Coco 🧦🔢 Free 1–10 counting game and worksheet: https://t8v5mvfywd-ux.github.io/ / 해시태그: #shorts #counting #numbersforkids #englishforkids #엄마표영어 #유아영어 #kidslearning / 틱톡 첫 댓글: Team 🧦 or Team 🎄? 👇❤️ · 12/21 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 주간 리포트 제안 3 'Count 8·9·10 + 숫자 학습지'(정건 12/21 진행 결정). 구조·타이밍은 Ep 18·32와 같음(훅 4초 + 장면 3×5초 + CTA). 'Number Blocks' 표현은 쓰지 않음(BBC Numberblocks 혼동). 사이트 games/count-with-coco.html 9라운드와 같은 사물·캐릭터(양말 9개, Bibo). 설명문에 사이트 링크(1~10 게임·학습지 PDF). 세기가 길면 TTS 속도를 올려(+20~25%) 장면 컷 전에 끝냄. 캐릭터는 docs/characters.md v1 고정 블록. 세기 1~9(5.2초 시작)는 TTS +25%로 9.2초 전에 끝냄. 넘치면 'Nine stockings!'를 4.1초로 당김.",
       "playlist": "Count with Coco",
-      "char_lock": "v1"
+      "char_lock": "v1",
+      "links": {
+        "youtube": "https://youtube.com/shorts/Z8mru__LvzM",
+        "tiktok": "https://www.tiktok.com/@bloxabc_kids/video/7722240481622543623",
+        "instagram": "scheduled"
+      },
+      "video_file": "downloads/shorts-2026-12-23/roblox-english-ep36-count-with-coco5.mp4"
     },
     {
       "id": "ep-37",
@@ -3468,7 +3474,7 @@
         "tiktok": "08:00",
         "instagram": "08:00"
       },
-      "status": "ready",
+      "status": "scheduled",
       "date": "2026-12-23",
       "hook": "Badge `Colors #4` + three shiny paint pots, gold, silver and gray, beside the Christmas tree, Coco holding a paintbrush. 「Gold! Silver! Gray!」",
       "scenes": [
@@ -3558,7 +3564,13 @@
       "cta": "Which color is your favorite? Comment! 👇 · Like & Follow · Next: Colors #5",
       "notes": "[카피] 설명문: Gold, silver, gray! Paint the Christmas tree with Bibo, Bobi and Coco 🎨⭐🔔 / 해시태그: #shorts #colors #colorsforkids #christmas #englishforkids #엄마표영어 #유아영어 / 틱톡 첫 댓글: Team ⭐, Team 🔔 or Team 🐘? Which color is your favorite? 👇❤️ · 12/21 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 주간 리포트(12/21) 반영: 코코 이야기형 + 한 사물 한 단어 컷 + 크리스마스 소재 늘림, 수수께끼·카운트다운 뺌. 하루 2편(08:00·19:30 3채널 공통) 편성. 캐릭터는 docs/characters.md v1 LOCK(장면마다 등장 캐릭터 명시). #lego 태그 안 씀. Ep 33 CTA 'Next: Colors #4'를 잇는 편, 구조·타이밍 Ep 33 그대로. 1~3편에 안 쓴 크리스마스 색(금·은)과 회색. 물감은 살짝 묻는 정도로. 'A gray elephant!'(약 1.2초)가 길면 'Gray elephant!'로 줄임.",
       "playlist": "Colors",
-      "char_lock": "v1"
+      "char_lock": "v1",
+      "links": {
+        "youtube": "https://youtube.com/shorts/4-MSnGYd8K4",
+        "tiktok": "https://www.tiktok.com/@bloxabc_kids/video/7722233863698763060",
+        "instagram": "scheduled"
+      },
+      "video_file": "downloads/shorts-2026-12-23/roblox-english-ep39-gold-silver-gray.mp4"
     },
     {
       "id": "ep-40",
