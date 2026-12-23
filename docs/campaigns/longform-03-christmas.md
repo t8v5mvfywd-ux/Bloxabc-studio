@@ -1,6 +1,6 @@
 # 롱폼 합본 #3 — Christmas Words for Toddlers (5편, 1:46)
 
-작성: 듀엣 · 2026-12-21 KST · 상태: **12/22 정건 OK로 main 반영 → 하피 12/24 05:30 제작 · 공개는 정건님 최종 OK 후**
+작성: 듀엣 · 2026-12-21 KST · 상태: **12/22 정건 OK로 main 반영 → 하피 12/24 05:30 제작(무료 플레이트·검증 완료) · 공개는 정건님 최종 OK 후**
 
 설정 `examples/longform-compilation/christmas_wide.json` · 세로판 도구 `examples/longform-compilation/portrait_from_wide.py`
 
@@ -47,11 +47,14 @@
 
 | 챕터 | 숏1 | 숏2 | 숏3 | 숏4 |
 | --- | --- | --- | --- | --- |
-| Santa Coco | Santa Coco? | SOCK | SLIPPER | BONE |
-| Countdown #1 (추정) | 3 2 1 Christmas! | 3 CANDY CANES | 2 SOCKS | 1 STAR |
+| Santa Coco | Santa Coco? | A SOCK | A SLIPPER | A BONE |
+| Countdown #1 (원본 확인) | 3 2 1 Christmas! | 3 CANDY CANES | 2 STOCKINGS | 1 STAR |
 | Snowman | No nose! | BANANA | BALL | CARROT |
-| Countdown #2 (추정) | 2 1 Christmas! | 2 CANDY CANES | 1 BELL | JINGLE! |
-| Countdown #3 (추정) | 3 2 1 Santa's Gift! | 3 GIFTS | 2 CANDY CANES | 1 TEDDY BEAR |
+| Countdown #2 (원본 확인) | 2 1 Christmas! | 2 CANDY CANES | 1 SHINY BELL | MERRY CHRISTMAS |
+| Countdown #3 (원본 확인) | 3 2 1 Santa's Gift! | 3 GIFTS | 2 CANDY CANES | 1 TEDDY BEAR |
+
+> 2026-12-24 하피: 위 Countdown 3개 챕터와 Santa Coco 자막을 원본(c25·d18d·e19d cfg, ep26 d18b cfg, 업로드 카피)과 대조해 수정함.
+> Countdown #2 4번째 숏은 JINGLE!이 아니라 MERRY CHRISTMAS(원본 자막)이며 크기는 170(폭 1600 안).
 
 ## 2. 업로드 문안 (초안 — 정건 확인 전)
 

@@ -3,7 +3,7 @@
   "kind": "longform-compilation-wide",
   "channel": "BloxABC",
   "title_working": "Christmas Words for Toddlers! 🎄 Santa Coco, Snowman & 3 2 1 Countdown (2-Minute Compilation)",
-  "note": "Compilation #3 (2026-12-21 duet): Christmas — Santa Coco (ep-26) · Countdown #1 · Snowman (ep-34) · Countdown #2 · Countdown #3. Countdown #1~#3 are hapi's own TikTok-only shorts (not in queue.json); their shots below are estimates from analytics/channel-status.md — check against the originals. Same 16:9 full-frame method as phonics_az_wide.json. 5 chapters, 1:46. Portrait (TikTok/Reels) file: portrait_from_wide.py.",
+  "note": "Compilation #3 (2026-12-21 duet): Christmas — Santa Coco (ep-26) · Countdown #1 · Snowman (ep-34) · Countdown #2 · Countdown #3. Countdown #1~#3 are hapi's own TikTok-only shorts (not in queue.json); their shots were verified against the originals (c25/d18d/e19d cfg + upload copy) on 2026-12-24. Same 16:9 full-frame method as phonics_az_wide.json. 5 chapters, 1:46. Portrait (TikTok/Reels) file: portrait_from_wide.py.",
   "output_stem": "bloxabc_christmas_wide",
   "picture": "picture_christmas_w.mp4",
   "audio_mix": "mix_christmas.wav",
@@ -154,19 +154,19 @@
         },
         {
           "kind": "word",
-          "text": "SOCK",
+          "text": "A SOCK",
           "size": 190,
           "color": "blue"
         },
         {
           "kind": "word",
-          "text": "SLIPPER",
+          "text": "A SLIPPER",
           "size": 190,
           "color": "pink"
         },
         {
           "kind": "word",
-          "text": "BONE",
+          "text": "A BONE",
           "size": 190,
           "color": "orange"
         }
@@ -226,7 +226,7 @@
         {
           "kind": "letterword",
           "letter": "2",
-          "word": "SOCKS",
+          "word": "STOCKINGS",
           "color": "green"
         },
         {
@@ -236,7 +236,8 @@
           "color": "yellow"
         }
       ],
-      "shots_estimated": true
+      "shots_estimated": false,
+      "shots_checked": "2026-12-24 원본(cfg·tts·업로드 카피) 대조 확인"
     },
     {
       "n": 3,
@@ -342,17 +343,18 @@
         {
           "kind": "letterword",
           "letter": "1",
-          "word": "BELL",
+          "word": "SHINY BELL",
           "color": "yellow"
         },
         {
           "kind": "word",
-          "text": "JINGLE!",
-          "size": 190,
+          "text": "MERRY CHRISTMAS",
+          "size": 170,
           "color": "green"
         }
       ],
-      "shots_estimated": true
+      "shots_estimated": false,
+      "shots_checked": "2026-12-24 원본(cfg·tts·업로드 카피) 대조 확인"
     },
     {
       "n": 5,
@@ -423,7 +425,8 @@
           "color": "orange"
         }
       ],
-      "shots_estimated": true
+      "shots_estimated": false,
+      "shots_checked": "2026-12-24 원본(cfg·tts·업로드 카피) 대조 확인"
     }
   ],
   "outro": {

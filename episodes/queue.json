@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T07:10:00+09:00",
+  "updated_at": "2026-12-24T06:35:00+09:00",
   "updated_by": "hapi",
   "brand": {
     "channel": "BloxABC",
@@ -3284,7 +3284,7 @@
         "tiktok": "19:30",
         "instagram": "19:30"
       },
-      "status": "ready",
+      "status": "scheduled",
       "date": "2026-12-24",
       "hook": "Badge `Count #6` + one giant glossy 10 block under the Christmas tree, Coco on top. 「Ten! We made it to ten!」",
       "scenes": [
@@ -3354,7 +3354,13 @@
       "cta": "Like & Follow to get smarter! 🧠 · Can you count to ten? Comment 10! 👇 · Count 1 to 10 again! 🔁",
       "notes": "[카피] 설명문: Ten presents under the tree! Count all the way to 10 with Bibo, Bobi and Coco 🎁🔢 Free 1–10 counting game and worksheet: https://t8v5mvfywd-ux.github.io/ / 해시태그: #shorts #counting #numbersforkids #englishforkids #엄마표영어 #유아영어 #kidslearning / 틱톡 첫 댓글: Team 🎁 or Team 🎄? 👇❤️ · 12/21 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 주간 리포트 제안 3 'Count 8·9·10 + 숫자 학습지'(정건 12/21 진행 결정). 구조·타이밍은 Ep 18·32와 같음(훅 4초 + 장면 3×5초 + CTA). 'Number Blocks' 표현은 쓰지 않음(BBC Numberblocks 혼동). 사이트 games/count-with-coco.html 10라운드와 같은 사물·캐릭터(선물 10개, Bobi). 설명문에 사이트 링크(1~10 게임·학습지 PDF). 세기가 길면 TTS 속도를 올려(+20~25%) 장면 컷 전에 끝냄. 캐릭터는 docs/characters.md v1 고정 블록. 1~10 완결 편. 세기를 5+5로 나눠 천천히(장면마다 다섯씩). 마지막 대사 16.6초쯤 끝남. 크리스마스이브 편.",
       "playlist": "Count with Coco",
-      "char_lock": "v1"
+      "char_lock": "v1",
+      "links": {
+        "youtube": "https://youtube.com/shorts/V3LglQUFQx4",
+        "tiktok": "https://www.tiktok.com/@bloxabc_kids/video/7722607052043865351",
+        "instagram": "scheduled"
+      },
+      "video_file": "downloads/shorts-2026-12-24/roblox-english-ep37-count-with-coco6.mp4"
     },
     {
       "id": "ep-38",
@@ -3582,7 +3588,7 @@
         "tiktok": "08:00",
         "instagram": "08:00"
       },
-      "status": "ready",
+      "status": "scheduled",
       "date": "2026-12-24",
       "hook": "Badge `Phonics #10` + three red-and-green striped Christmas eggs, each lettered B, under the tree. 「B! B! B! Christmas eggs!」",
       "scenes": [
@@ -3680,7 +3686,13 @@
       "cta": "Like & Follow to get smarter! 🧠 · Team 🔔, Team 🧸 or Team 🎁? Comment an emoji! 👇 · Next: Phonics #11 🥚",
       "notes": "[카피] 설명문: B, B, B! Bell, bear and box from the Christmas phonics eggs 🥚🔔🧸🎁 / 해시태그: #shorts #phonics #alphabet #christmas #englishforkids #엄마표영어 #유아영어 / 틱톡 첫 댓글: Team 🔔, Team 🧸 or Team 🎁? 👇❤️ · 12/21 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 주간 리포트(12/21) 반영: 코코 이야기형 + 한 사물 한 단어 컷 + 크리스마스 소재 늘림, 수수께끼·카운트다운 뺌. 하루 2편(08:00·19:30 3채널 공통) 편성. 캐릭터는 docs/characters.md v1 LOCK(장면마다 등장 캐릭터 명시). #lego 태그 안 씀. A~Z 완주(Ep 31) 뒤 새 파닉스: 한 글자 세 단어(크리스마스 사물). 'bow'는 TTS가 '바우'로 읽을 수 있어 bear로 바꿈. 타이밍은 Ep 31 기준, 'Hug, hug!'가 14.2초와 겹치면 뺌. 'B is for box!'는 16.8초쯤 끝남. 12/22~24 저녁은 Count #4~#6이 써서 이브 아침 슬롯.",
       "playlist": "Phonics Egg",
-      "char_lock": "v1"
+      "char_lock": "v1",
+      "links": {
+        "youtube": "https://youtube.com/shorts/dz1NdhJFqUM",
+        "tiktok": "https://www.tiktok.com/@bloxabc_kids/video/7722604663794683154",
+        "instagram": "scheduled"
+      },
+      "video_file": "downloads/shorts-2026-12-24/roblox-english-ep40-christmas-phonics-b.mp4"
     },
     {
       "id": "ep-41",

@@ -362,3 +362,35 @@
 - 12/24 08:00: `Christmas Phonics for Toddlers! 🔔 B is for Bell | Phonics #10` (ep-40 ready) / 19:30: `10 Count with Coco! 🎁 Count with Coco #6` (ep-37 ready, 1~10 완성). 크리스마스이브.
 - **롱폼 #3 크리스마스 합본**: `docs/campaigns/longform-03-christmas.md`(155152a, 정건 OK 12/22) — 12/24 05:30 제작 → **12/24 17:00 KST 공개(유튜브·틱톡, 인스타 선택)**. 5편(Santa Coco·Countdown #1·Snowman·Countdown #2·Countdown #3), 1:46, 1920×1080 16:9 + 세로판 1080×1920. 공개는 정건 최종 OK 후. Countdown 자막은 추정값(`shots_estimated: true`)이라 `work/c25`·`d18d`·`e19d` 원본과 대조 필요, 플레이트 번호는 ep101·102·103. 썸네일·새 그림은 trio LOCK 규칙.
 - 대기: 유튜브 외부 링크 클릭·댓글 고정은 정건님 인증(고급 기능) · 캐릭터 기준 그림(`bibo_v1` 등) 선택 · 재고 쇼츠 12/11~12/18 첫 댓글 백필.
+
+## 2026-12-24 (목) 예약 완료 — 하루 2편 · 총 6건 (유튜브 2 · 틱톡 2 · 인스타 2)
+
+- **Ep 40** `Christmas Phonics for Toddlers! 🔔 B is for Bell | Phonics #10 | BloxABC #shorts` — 유튜브 08:00 https://youtube.com/shorts/dz1NdhJFqUM (재생목록 `Phonics Egg`, 시청자층 "아니요, 아동용이 아닙니다") · 틱톡 12월 24일 오전 8:00 (GMT+9) Seoul https://www.tiktok.com/@bloxabc_kids/video/7722604663794683154 · 인스타 2026-12-24 8:00 (전체 공개·교차 게시 안 함). 배지 `Phonics #10`, CTA `Bell, bear or box?` / `Next: Phonics #11`. B B B 🥚🎄 · BELL 🔔 · BEAR 🧸 · BOX 🎁. `#lego` 태그 안 씀.
+- **Ep 37** `10 Count with Coco! 🎁 Count with Coco #6 | BloxABC #shorts` — 유튜브 19:30 https://youtube.com/shorts/V3LglQUFQx4 (재생목록 `Count with Coco` PLRvanP4d-gNw, 시청자층 "아니요, 아동용이 아닙니다") · 틱톡 12월 24일 오후 7:30 (GMT+9) Seoul https://www.tiktok.com/@bloxabc_kids/video/7722607052043865351 · 인스타 2026-12-24 7:30 (전체 공개·교차 게시 안 함). 배지 `Count #6`, CTA `Can you count to ten?` / `Count 1 to 10 again!`. 1 2 3 4 5 🎁 · 6 7 8 9 10 🎁 · 5 + 5 = 10 🎉. 1~10 완결 편, 설명문에 사이트 링크 https://t8v5mvfywd-ux.github.io/ 포함, 'Number Blocks' 표현 안 씀.
+- 검증: 두 편 모두 **19.000초 · 1080×1920 · 30fps · 570프레임**, 음량 둘 다 **-14.0 LUFS**(TP Ep40 -1.5dBFS / Ep37 -1.4dBFS), `faster-whisper` 대사 일치, 스틸 6장씩 육안 확인(시트 `ep40-verify-sheet.jpg` · `ep37-verify-sheet.jpg`).
+- 파일: `downloads/shorts-2026-12-24/roblox-english-ep40-christmas-phonics-b.mp4` · `…ep37-count-with-coco6.mp4`, 카피 `ep40-upload-copy.md` · `ep37-upload-copy.md`, 제작 `work/d24a`(ep40) · `work/d24b`(ep37) + 공용 `work/shorts-vlib/short_template.py`.
+- **레퍼런스**: ep-40 kf1 = `--edit work/d23a/kf1.png`(12/23 Ep39 통과 스틸) → kf2~4 = `--edit work/d24a/kf1.png`, 클립 4개 `--image work/d24a/kf1~4.png`; ep-37 kf1 = `--edit work/d23b/kf1.png`(12/23 Ep36 통과 스틸) → kf2 = `--edit work/d24b/kf1.png`, kf3~4는 개수 고정 재생성(`prompt3b.txt`·`prompt4b.txt`), 클립 4개 `--image work/d24b/kf1~4.png`.
+- **제작 중 수정**: Ep40 ① `B! B!`가 1.72초로 길어 `B!`×2(4.20·4.65초)로 나눠 "Bell!" 5.10초와 겹치지 않게 함. ② "B is for box!"(1.46s)가 17.2초 CTA와 겹쳐 **+0%**(1.35s, 15.70→17.05초)로 재생성. Ep37 ① 카운트 1~5·6~10은 **+20%**(2.53s·2.74s) — 7.4·12.4초 다음 대사와 9.0·14.0초 컷 전 종료 ② "Five and five make ten!"은 **+10%**(1.65s, 14.20→15.85초) ③ kf3·kf4 선물 개수를 원본대로 **5개(3+1+1)·10개(5+5)** 로 고정 재생성(초안은 13개·5개로 어긋남). ASR 최종: Ep40 "Bee, bee, bee, Christmas eggs / Bee, bee, bell, bee is for bell / Ding, ding, bee, bee, bear, bee is for bear / Hug, hug, bee, bee, box, bee is for box"(B→Bee 표기 허용) · Ep37 "Ten. We made it to ten. / One, two, three, four, five. / Five presents. / Six, seven, eight, nine, ten. / Ten presents. / Five and five make ten. / Hooray!"
+- **첫 댓글 시드 5건(12/24 06:1x~06:2x)**: YouTube Ep39 `Team ⭐, Team 🔔 or Team 🐘? Which color is your favorite? 👇🎨` · Ep36 `Team 🧦 or Team 🎄? Can you count to 9? Comment 9! 👇🧦` / TikTok Ep39 `Team ⭐, Team 🔔 or Team 🐘? Which color is your favorite? 👇❤️` (video 7722233863698763060) · Ep36 `Team 🧦 or Team 🎄? Can you count to 9? Comment 9! 👇❤️` (7722240481622543623) · 미니 합본 `Team 🧦, Team 🎨 or Team 🎁? Which mini episode is your favorite? 👇❤️` (7722242620738620680) → 5건 모두 댓글 0→1 확인. 유튜브 댓글 고정은 여전히 불가(고급 기능 미인증).
+- **인스타 업로드**: Ep40·Ep37 모두 1회 업로드 완료(70%→100%, 재시작 없음). 컴포저 마지막 화면에서 '예약' 옵션 → 08:00 / 오후 7:30 예약, '예약됨' 목록 두 행 확인.
+- **롱폼 #3 크리스마스 합본 — 무료 플레이트로 제작·검증만 완료(업로드·예약 안 함, 정건님 최종 OK 대기)**: `work/longform3/out/bloxabc_christmas_wide_raw.mp4`(1920×1080 · 106.30초 · 3189프레임 · 30fps · 48.1MB · -14.0 LUFS · TP -0.8dBFS) · `bloxabc_christmas_wide_portrait.mp4`(1080×1920 · 106.28초 · 3188프레임 · 96.4MB · -14.0 LUFS · TP -0.8dBFS) — 둘 다 0.35초 이상 무음 없음. 썸네일 후보 `work/longform3/out/christmas_thumbnail_1280x720.jpg`. 검증 시트 `work/longform3/out/verify_w.jpg` · `verify_p.jpg`, 플레이트 시트 `work/longform3/wide/plates/contact_ep{26,101,34,102,103}.png`. 키아트는 AI 대신 오늘 ep-40 통과 스틸(`work/d24a/kf1.png`)을 16:9로 크롭해 무료 제작. `christmas_wide.json` 자막을 원본과 대조해 수정: Countdown #1 `2 STOCKINGS`(추정 SOCKS), Countdown #2 `1 SHINY BELL`·`MERRY CHRISTMAS`(추정 BELL·JINGLE!), Santa Coco `A SOCK`/`A SLIPPER`/`A BONE`. 무료 blur 플레이트라 원본에 구워진 자막이 가운데에 남아 와이드 자막과 같은 단어가 두 번 보임(AI 아웃페인트 금지 조건 때문). 25MiB 업로드 한도용 경량본·공개 예약은 OK 후 진행.
+
+### 전날(12/23) 반응 (12/24 06:14~06:25 KST)
+
+- **틱톡**: Ep39 GOLD/SILVER/GRAY **153회**(♥2) · Ep36 Count #5 **143회**(♥2) · 미니 합본(21:00) **120회**(♥0) — 셋 다 댓글 0이었다가 오늘 시드로 1. 계정 **팔로워 24(+1) · 좋아요 92(+6) · 게시물 42개(예약 2 포함)**. 누적 1위 **Ep32 Count #3 2,123회**(♥7·댓글 2·저장 2·공유 1), Ep34 315(♥2) · Ep31 171 · Ep30 158 · Ep29 152 · Countdown #2 151 · Ep35 144 · Ep38 164(♥7).
+- **유튜브**: Ep39 3회 · Ep36 1회(둘 다 댓글 0 → 시드 1) · **Ep33 1,008회 — 쇼츠 최고치 경신(851→1,008)** · Ep28 15회 · Ep31 8회 · Ep34 4회 · Ep29 3회 · Ep32 2회 · Ep38 2회 · Ep35 2회. **구독자 1명(+1)** · 28일 조회수 1.0천 · 시청 시간 2.2시간.
+- **인스타**: Ep36 조회 **145** · 도달 103 · 좋아요 0 · 댓글 0 · 평균 6초 / Ep39 조회 **37** · 도달 27 · 좋아요 0 · 평균 7초(Ep39는 도달이 급락). Ep35 136(도달 100) · Ep38 138(103·♥2·댓글 1·저장 1) · Ep34 520(최고) · Ep32 168. 팔로워 1 · 게시물 34. 12/23 두 편 모두 정시 게시(8:01, 7:30).
+
+### 오늘 영상에 반영한 개선점 (12/23 반응 기반)
+
+1. **틱톡 주간 1위 Count(Ep32 2,123회)의 다음 단계로 1~10 완결편(Ep37)** → 세기를 5+5로 나눠 +20%로 또박또박, `5 + 5 = 10` 자막과 실제 선물 5개+5개를 정확히 일치시켜 수 세기 신뢰도를 지킴. 마지막 "Count 1 to 10 again! 🔁"로 루프 재시청 유도.
+2. **유튜브 Colors #3·#4가 연속 노출(Ep33 1,008회)** → 크리스마스이브 08:00은 크리스마스 소재 파닉스(B: Bell·Bear·Box)로 시즌 검색어(`Christmas Phonics for Toddlers!`)를 앞에 배치. `B! B!`를 분리해 TTS를 또렷하게.
+3. **Coco 이야기형·한 사물 한 단어 대응 유지** → Ep40은 부활절 아니고 크리스마스 알(red-green stripes) 3개가 열리며 사물이 튀어나오는 구조, Ep37은 선물 10개를 두 줄로 쌓는 구조.
+4. **미니 합본 120회로 주간 포맷 안착** → 12/23 21:00 합본 첫 댓글 시드로 댓글창을 열어 둠.
+
+### 다음 추천 편성 (2026-12-25~)
+
+- 12/25 08:00: `Christmas Morning Opposites! 🎁 FULL vs EMPTY | Opposite Words #8`(ep-41 ready) / 19:30: `Guess the Animal for Toddlers! 🎁 What's in the Box? | Mystery Box #4`(ep-42 ready) — 크리스마스 당일. 12/26은 ep-43(Coco Wraps a Present)·ep-44(ON vs OFF).
+- **롱폼 #3 크리스마스 합본**: 제작·검증 완료 → 정건님 OK 시 12/24 17:00 KST 공개(유튜브 16:9 + 틱톡 세로판). OK 전까지 업로드·예약하지 않음.
+- 크리스마스 지나면 12/26부터 시즌 소재를 정리하고 1월 신년 축(숫자·새해 인사)으로 전환 제안.
+- 대기: 유튜브 외부 링크 클릭·댓글 고정(정건 인증) · 캐릭터 기준 그림 선택 · 재고 쇼츠 12/11~12/18 첫 댓글 백필.
