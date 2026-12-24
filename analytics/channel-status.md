@@ -394,3 +394,36 @@
 - **롱폼 #3 크리스마스 합본**: 제작·검증 완료 → 정건님 OK 시 12/24 17:00 KST 공개(유튜브 16:9 + 틱톡 세로판). OK 전까지 업로드·예약하지 않음.
 - 크리스마스 지나면 12/26부터 시즌 소재를 정리하고 1월 신년 축(숫자·새해 인사)으로 전환 제안.
 - 대기: 유튜브 외부 링크 클릭·댓글 고정(정건 인증) · 캐릭터 기준 그림 선택 · 재고 쇼츠 12/11~12/18 첫 댓글 백필.
+
+## 2026-12-25 (금) 예약 완료 — 하루 2편 · 총 6건 (유튜브 2 · 틱톡 2 · 인스타 2) · 크리스마스 당일
+
+- **Ep 41** `Christmas Morning Opposites! 🎁 FULL vs EMPTY | Opposite Words #8 | BloxABC #shorts` — 유튜브 08:00 https://youtube.com/shorts/ROOlYwOf8lw (재생목록 `Opposite Words` PLJMBifZ3hsiY, 시청자층 "아니요, 아동용이 아닙니다") · 틱톡 2026-12-25 오전 8:00 (GMT+9) Seoul https://www.tiktok.com/@bloxabc_kids/video/7722978621475835144 · 인스타 2026-12-25 8:00 (전체 공개·교차 게시 안 함). 배지 `Opposite #8`, CTA `Team Stocking or Team Gift?` / `Next: Opposite Words #9`. FULL vs EMPTY 🧦🎁 · EMPTY 🧦 · FULL 🎁 · Merry Christmas! 🎄. `#lego` 태그 안 씀.
+- **Ep 42** `Guess the Animal for Toddlers! 🎁 What's in the Box? | Mystery Box #4 | BloxABC #shorts` — 유튜브 19:30 https://youtube.com/shorts/NT2IFTfCduA (재생목록 `Mystery Box`, 시청자층 "아니요, 아동용이 아닙니다") · 틱톡 2026-12-25 오후 7:30 (GMT+9) Seoul https://www.tiktok.com/@bloxabc_kids/video/7722979371270556936 · 인스타 2026-12-25 7:30 (전체 공개·교차 게시 안 함). 배지 `Mystery Box #4`, CTA `Did you guess the sheep?` / `Next: Mystery Box #5`. What's in the box? 🎁 · Listen! 👂 · 3... 2... 1! ⏱ · SHEEP! 🐑. 양은 0.0s·4.0s·9.0s에 안 보이고(그림자만) 14.0s에 공개. 설명문에 사이트 링크 https://t8v5mvfywd-ux.github.io/ 포함.
+- 검증: 두 편 모두 **19.000초 · 1080×1920 · 30fps · 570프레임**, 음량 Ep41 -14.0 LUFS(TP -1.3dBFS) / Ep42 -14.0 LUFS(TP -1.4dBFS), `faster-whisper` 대사 일치(Ep41 "Full. Empty. Opposites. / Empty. Bibo's(Bibble) stocking is empty. Oh no. / Full. Coco's(Cocoa) stocking is full. Silly Coco. Coco shares. Merry Christmas." · Ep42 "What's in the box? Can you guess? / Listen! Ba, ba, who says ba? / Look! A shadow! Three, two, one! / Sh-Sh-Sheep! It's a sheep! Ba!"), 스틸 6~12장 육안 확인(시트 `ep41-verify-sheet.jpg` · `ep42-verify-sheet.jpg` · `ep42-verify-sheetB.jpg`).
+- 파일: `downloads/shorts-2026-12-25/roblox-english-ep41-full-vs-empty.mp4` · `…ep42-mystery-box4.mp4`, 카피 `ep41-upload-copy.md` · `ep42-upload-copy.md`, 제작 `work/d25a`(ep41) · `work/d25b`(ep42) + 공용 `work/shorts-vlib/short_template.py`.
+- **레퍼런스**: ep-41 kf1 = `--edit work/d24b/kf1.png` (`prompt1b.txt`로 1회 재생성 → 양말 빈 것/꽉 찬 것 대비 강화) → kf2~4 = `--edit work/d25a/kf1.png`, 클립 4개 `--image work/d25a/kf1~4.png`; ep-42 kf1 = `--edit work/d24b/kf1.png`, kf2~4 = `--edit work/d25b/kf1.png` (kf3은 숫자 순서 3-1-2 오류 → `prompt3b.txt`로 재생성해 `3 2 1` 순서·그림자만 확인), 클립 4개 `--image work/d25b/kf1~4.png`.
+- **제작 중 수정**: Ep41 "Bibo's stocking is empty."는 기본 속도(-8%)에서 ASR이 "Bibble's"로 잡혀 **+15%**(1.55s, 5.00→6.55초)에서 "Bibo's"로 정확히 인식됨(믹스 후에는 다시 "Bibble" 표기). Ep42 "Look! A shadow!" `+25%`(1.64s), "Sh-Sh-Sheep!" `+10%`(1.02s) — 3-2-1 대사·"It's a sheep!"와 겹치지 않게.
+- **첫 댓글 시드 4건**: YouTube Ep40 `Team 🔔, Team 🧸 or Team 🎁? B is for which one? 👇` · Ep37 `Team 🎁 or Team 🎄? Can you count to 10? Comment 10! 👇` / TikTok Ep40(video 7722604663794683154) `Team 🔔, Team 🧸 or Team 🎁? B is for which one? 👇❤️` · Ep37(7722607052043865351) `Team 🎁 or Team 🎄? Can you count to 10? Comment 10! 👇❤️` → 4건 모두 댓글 0→1 확인(유튜브 댓글 고정은 여전히 불가).
+- **인스타 업로드**: Ep41 1회 업로드 중 95%→5% 재시작 1회 후 완료 → 08:00 예약. Ep42 95%→5% 재시작 후 재개 완료 → 오후 7:30 예약. '예약됨' 목록 두 행(7:30 · 8:00), 전체 공개·교차 게시 안 함 확인. 컴포저 공유 대상은 Instagram `bloxabc_kids`만 선택(체크박스 재선택 필요).
+- **틱톡 업로드**: Ep41은 99%에서 약 5분 정체 후 완료, Ep42는 즉시 완료. 두 편 모두 `(GMT+9) Seoul` 예약 확인.
+- **유튜브 업로드가 몹시 느림**: Ep41 업로드 약 20분(05:52~06:16), Ep42 약 17분(06:16~06:37). 업로드 중에는 두 탭을 동시에 켜 두면 서로 느려집니다.
+
+### 전날(12/24) 반응 (12/25 06:05~06:38 KST)
+
+- **틱톡**: Ep37 Count #6 **70회**(♥1) · Ep40 Phonics #10 **77회**(♥0) — 두 편 모두 댓글 0 → 시드 1. 미니 합본 127(♥0·댓글 1) · Ep36 153(♥2) · Ep39 158(♥2) · Ep35 150 · Ep38 166(♥7). 계정 **팔로워 26(+2) · 좋아요 93(+1) · 게시물 42개(예약 2 포함)**.
+- **유튜브**: Ep37 **4회** · Ep40 **4회**(평균 조회율 135%) · Ep36 2 · Ep39 5 · Ep35 2 · Ep38 2 · **Ep33 1,014회(댓글 1)** 최고치 · Ep28 17 · Ep31 8 · Ep34 4. **구독자 1명 · 28일 조회수 1.1천 · 시청 시간 2.2시간 · 48시간 조회수 168**. 유입: 직접/알 수 없음 55% · 채널 페이지 44%.
+- **인스타**: Ep40 조회 **134** · 도달 102 / Ep37 조회 **42** · 도달 34. Ep36 146(도달 106) · Ep39 51(도달 35) · Ep35 136(100) · Ep38 138(103) · Ep33 129(100) · Ep28 125(101). 최고는 Ep34 520(12/20). 팔로워 1.
+
+### 오늘 영상에 반영한 개선점 (12/24 반응 기반)
+
+1. **크리스마스 당일 아침은 Opposite #8(FULL vs EMPTY)** — 빈 양말/꽉 찬 양말의 크기 대비가 첫 프레임에서 읽히도록 kf1을 재생성(빈 양말은 납작하게, 찬 양말은 선물·캔디케인이 넘치게).
+2. **크리스마스 저녁은 Mystery Box #4(SHEEP)** — 언박싱 알림(그림자·3-2-1) 포맷 유지, 양은 그림자(9초)까지만 힌트로 보여 주고 14초에 공개.
+3. **Bibo 이름 발음** — "Bibo's"가 기본 속도에서 "Bibble's"로 들려 +15%로 조정.
+4. **크리스마스 시즌 종료** — 12/26부터 시즌 소재를 줄이고 겨울·새해 축(카운트·파닉스·반대말)으로 전환 제안.
+
+### 다음 추천 편성 (2026-12-26~)
+
+- 12/26(토) 08:00: `Toddler English for Christmas 🎁 Coco Wraps a Present | Coco's Weekend #5`(ep-43 ready) / 19:30: `ON vs OFF`(ep-44 ready).
+- **토요일 21:00 틱톡 미니 합본** (주말 편집: 토요일 21:00) — 이번 주 상위 4편(Count #6 1~10 완성·Opposite #8 FULL/EMPTY·Mystery Box #4·Colors #4) 후보.
+- 12/27~30 ep-47~52 ready(겨울·새해 축). **롱폼 #3 크리스마스 합본**은 정건님 OK 대기 중(목표 12/25 17:00 → 미공개).
+- 대기: 유튜브 외부 링크 클릭·댓글 고정(정건 인증) · 캐릭터 기준 그림 선택 · 재고 쇼츠 12/11~12/18 첫 댓글 백필.

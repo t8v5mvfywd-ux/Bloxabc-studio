@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T06:35:00+09:00",
+  "updated_at": "2026-12-25T06:45:00+09:00",
   "updated_by": "hapi",
   "brand": {
     "channel": "BloxABC",
@@ -3704,7 +3704,7 @@
         "tiktok": "08:00",
         "instagram": "08:00"
       },
-      "status": "ready",
+      "status": "scheduled",
       "date": "2026-12-25",
       "hook": "Badge `Opposite #8` + two stockings by the fireplace: one flat and empty, one fat and full of presents, Coco sniffing between them. 「Full! Empty! Opposites!」",
       "scenes": [
@@ -3786,7 +3786,13 @@
       "cta": "Like & Follow to get smarter! 🧠 · Team 🧦 or Team 🎁? Comment an emoji! 👇 · Next: Opposite Words #9",
       "notes": "[카피] 설명문: Merry Christmas! Bibo's stocking is empty, but Coco's is full. Silly Coco shares! 🧦🎁 / 해시태그: #shorts #opposites #christmas #christmasmorning #englishforkids #엄마표영어 #유아영어 / 틱톡 첫 댓글: Team 🧦 or Team 🎁? Full or empty? 👇❤️ · 12/21 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 주간 리포트(12/21) 반영: 코코 이야기형 + 한 사물 한 단어 컷 + 크리스마스 소재 늘림, 수수께끼·카운트다운 뺌. 하루 2편(08:00·19:30 3채널 공통) 편성. 캐릭터는 docs/characters.md v1 LOCK(장면마다 등장 캐릭터 명시). #lego 태그 안 씀. 크리스마스 당일 아침 편. Opposite #7(IN vs OUT) CTA를 잇는 편. 코코가 선물을 다 가져간 개그 → 나눠 주는 마무리. 자막은 EMPTY·FULL 한 단어, 마지막만 Merry Christmas!. 'Merry Christmas!'는 16.6초쯤 끝남.",
       "playlist": "Opposite Words",
-      "char_lock": "v1"
+      "char_lock": "v1",
+      "links": {
+        "youtube": "https://youtube.com/shorts/ROOlYwOf8lw",
+        "tiktok": "https://www.tiktok.com/@bloxabc_kids/video/7722978621475835144",
+        "instagram": "scheduled"
+      },
+      "video_file": "downloads/shorts-2026-12-25/roblox-english-ep41-full-vs-empty.mp4"
     },
     {
       "id": "ep-42",
@@ -3798,7 +3804,7 @@
         "tiktok": "19:30",
         "instagram": "19:30"
       },
-      "status": "ready",
+      "status": "scheduled",
       "date": "2026-12-25",
       "hook": "Badge `Mystery Box #4` + Coco nudging a red gift box with green stripes and a gold bow under the Christmas tree. 「What's in the box?」",
       "scenes": [
@@ -3876,7 +3882,13 @@
       "cta": "Like & Follow to get smarter! 🧠 · Open Box #4 on our site! (link in profile) · Next: Mystery Box #5 🎁",
       "notes": "[카피] 설명문: What's in the Christmas box? Listen, look at the shadow, and guess in 3 seconds! 🎁🐑 / 해시태그: #shorts #guessinggame #christmas #englishforkids #kidslearning #엄마표영어 #유아영어 / 틱톡 첫 댓글: Did you guess before 1? Comment 🐑 if you got it! 👇 · 12/21 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 주간 리포트(12/21) 반영: 코코 이야기형 + 한 사물 한 단어 컷 + 크리스마스 소재 늘림, 수수께끼·카운트다운 뺌. 하루 2편(08:00·19:30 3채널 공통) 편성. 캐릭터는 docs/characters.md v1 LOCK(장면마다 등장 캐릭터 명시). #lego 태그 안 씀. Ep 30 CTA 'Next: Mystery Box #4'를 잇는 편, 구조·타이밍 Ep 30 그대로(소리 → 그림자 → 3초 → 단어 하나). 사이트 games/mystery-box.html Box #4 = 양(sheep, 'Baa, baa!')과 맞춤. 첫 프레임과 4초 장면에 양이 보이면 안 됨. 수수께끼는 줄이고 언박싱(Santa Coco 423회)은 유지 — 크리스마스 저녁 편.",
       "playlist": "Mystery Box",
-      "char_lock": "v1"
+      "char_lock": "v1",
+      "links": {
+        "youtube": "https://youtube.com/shorts/NT2IFTfCduA",
+        "tiktok": "https://www.tiktok.com/@bloxabc_kids/video/7722979371270556936",
+        "instagram": "scheduled"
+      },
+      "video_file": "downloads/shorts-2026-12-25/roblox-english-ep42-mystery-box4.mp4"
     },
     {
       "id": "ep-43",
