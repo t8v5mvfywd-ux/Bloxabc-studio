@@ -1,6 +1,6 @@
 # BloxABC 채널 현황
 
-최종 갱신: **2026-12-18 08:20 KST** (하피) — 숫자는 확인 시점의 스냅숏입니다.
+최종 갱신: **2026-12-26 07:00 KST** (하피) — 숫자는 확인 시점의 스냅숏입니다.
 계정 이메일·비밀번호·쿠키는 이 문서에 적지 않습니다. 로그인은 각자 볼트/브라우저 세션으로 합니다.
 
 ## 채널
@@ -426,4 +426,35 @@
 - 12/26(토) 08:00: `Toddler English for Christmas 🎁 Coco Wraps a Present | Coco's Weekend #5`(ep-43 ready) / 19:30: `ON vs OFF`(ep-44 ready).
 - **토요일 21:00 틱톡 미니 합본** (주말 편집: 토요일 21:00) — 이번 주 상위 4편(Count #6 1~10 완성·Opposite #8 FULL/EMPTY·Mystery Box #4·Colors #4) 후보.
 - 12/27~30 ep-47~52 ready(겨울·새해 축). **롱폼 #3 크리스마스 합본**은 정건님 OK 대기 중(목표 12/25 17:00 → 미공개).
+- 대기: 유튜브 외부 링크 클릭·댓글 고정(정건 인증) · 캐릭터 기준 그림 선택 · 재고 쇼츠 12/11~12/18 첫 댓글 백필.
+
+## 2026-12-26 (토) 예약 완료 — 하루 2편 · 총 6건 (유튜브 2 · 틱톡 2 · 인스타 2) · 첫 74초 스토리 쇼츠
+
+- **Ep 43** `Toddler English for Christmas 🎁 Coco Wraps a Present | Coco's Weekend #5 | BloxABC #shorts` — 유튜브 08:00 https://youtube.com/shorts/WzKhxQFwYG0 (재생목록 `Coco's Silly Weekend` PLZNlkmRHbBv8, 시청자층 "아니요, 아동용이 아닙니다") · 틱톡 2026-12-26 오전 8:00 (GMT+9) Seoul 예약 · 인스타 2026-12-26 8:00 (전체 공개·교차 게시 안 함). 배지 `Coco's Weekend #5`, CTA `Paper, tape or ribbon?` / `Next: Coco's Weekend #6`. PAPER 📜 · TAPE 👃 · RIBBON 🎀. `#lego` 태그 안 씀. 19.000s · 1080×1920 · 30fps · 570프레임 · -14.0 LUFS (TP -1.4dBFS).
+- **Ep 44** `ON vs OFF Christmas Lights Story! 💡 1-Minute Kids English | Opposite Words #9 | BloxABC #shorts` — 유튜브 19:30 https://youtube.com/shorts/ZQcroKVxW5s (재생목록 `Opposite Words` PLJMBifZ3hsiY, 시청자층 "아니요, 아동용이 아닙니다") · 틱톡 2026-12-26 오후 7:30 (GMT+9) Seoul 예약 · 인스타 2026-12-26 오후 7:30 (전체 공개·교차 게시 안 함). 배지 `Opposite #9`, CTA `Team ✨ or Team 🌙? Comment below!` / `Next: Opposite Words #10`. 설명문에 사이트 링크 https://t8v5mvfywd-ux.github.io/ 포함. **74.000s · 1080×1920 · 30fps · 2220프레임 · -14.0 LUFS (TP -1.3dBFS)** — 2026-12-26 02:34 정건님 확정("적어도 1분이상")에 따른 미로테일식 5단계 스토리 쇼츠(레퍼런스 https://youtube.com/shorts/PlDnNwippyU · `docs/campaigns/story-longform-mirotale-template.md`).
+  - 5단계: ① 0:00~0:10 규칙 1줄 "Every time Coco taps the red button, ALL the lights turn ON or OFF!" ② 0:10~0:25 꺼진 별(Star is OFF) → RED BUTTON 발견 → ON! ③ 0:25~0:48 Bibo OFF → Bobi ON → Coco 실수로 OFF(벽난로 불빛만) → 3초 퀴즈 "Is it ON or OFF?" → It's OFF! ④ 0:48~0:55 "Ready? Five, four, three, two, one... ON!" ⑤ 0:55~1:14 환희 → Coco가 빨간 버튼을 껴안고 잠드는 반전 + Like & Follow · Team ✨ or Team 🌙? Comment below! 👇 · Next: Opposite Words #10.
+  - 제작: 13클립(5·5·5·5·5·5·5·5·8·7·7·4·8초, 1080×1920 30fps로 정규화)·나레이션 35줄(edge-tts en-US-AnaNeural -8%, 일부 -4%/+0%)·커스텀 렌더 `work/d26b/story_template.py`. 검수: faster-whisper 대사 일치("Every time Coco taps the red button / All the lights in Blocks House turn on or off / Oh no, the star is off / Coco, look, a red button, press it, Coco, on / The lights are on, the star is shining / Ribble, your turn, on / The lights are off, Bobby's turn, press it, Bobby, on / So bright, Coco, watch out, on / Silly Coco, quick quiz, is it on or OSF? / Three, two, one, it's OSF, good job / Ready? / Five, four, three, two, one, on / The star is shining, all the lights are on / Hooray, Coco, you did it / What a bright night, yay, you did it / Coco hugs the red button, good night, Coco" — 이름·OFF 표기 변형 허용), 0.35초↑ 무음 없음, 스틸 18장 육안 확인(`ep44-verify-sheet1.jpg`·`ep44-verify-sheet2.jpg`).
+  - 파일: `downloads/shorts-2026-12-26/roblox-english-ep44-on-vs-off-story.mp4`(63.1MB) · 업로드용 경량본 `ep44-on-vs-off-story-upload-23mb.mp4`(23.3MB, crf26, 평균 PSNR 43.7dB·최소 41.3dB — 유튜브·틱톡·인스타 모두 이 경량본으로 업로드) · 카피 `ep44-upload-copy.md` · 제작 `work/d26b`.
+  - 레퍼런스: kf1 `--edit work/d26a/kf1.png`, kf2~7·11~13 `--edit work/d26b/kf1.png`, kf8~10 `--edit work/d26b/kf6.png`, kf3 재생성(`p3b.txt`, 어두운 별 클로즈업) `--edit work/d26b/kf4.png`; 클립 13개 `--image work/d26b/kf1~13.png`.
+- Ep 43 제작: `work/d26a` + `work/shorts-vlib/short_template.py`, kf1 `--edit work/d24b/kf1.png`, kf2~4 `--edit work/d26a/kf1.png`, 클립 4개 `--image work/d26a/kf1~4.png`. 검수: faster-whisper 일치("Coco, what are you doing? / Paper. Lots of paper. / Where's Coco? / Some tape. Oops. / On your nose. / A ribbon. / Coco is a present." — "Tape!" 단독이 "Tick/TIT"로 잡혀 "Some tape!"로 교체), 스틸 8장 확인(`ep43-verify-sheet.jpg`). 파일 `downloads/shorts-2026-12-26/roblox-english-ep43-coco-wraps-present.mp4` · 카피 `ep43-upload-copy.md`.
+- **첫 댓글 시드 4건**: YouTube Ep42 `Did you guess before 1? Comment 🐑 if you got it! 👇` · Ep41 `Team 🧦 or Team 🎁? Comment an emoji! 👇` / TikTok Ep41(7722978621475835144) `Team 🧦 or Team 🎁? 👇❤️` · Ep42(7722979371270556936) `Did you guess before 1? Comment 🐑 if you got it! 👇❤️` → 4건 모두 댓글 0→1 확인. (Ep43·Ep44 예약분은 공개 후 적용)
+- **업로드 메모**: 유튜브는 63.1MB 원본이 브라우저 업로드 한도에 걸려 23.3MB 경량본을 사용. 틱톡 Ep44도 99%에서 약 2분30초 정체 후 완료. 인스타 Ep43 1회 완료 · Ep44 1회 완료, 둘 다 '예약' 선택 후 전체 공개·교차 게시 안 함 확인.
+
+### 전날(12/25) 반응 (12/26 06:20~06:40 KST 확인)
+
+- **틱톡**: Ep42 Mystery Box #4 **115회**(♥2·댓글 0→시드 1) · Ep41 FULL vs EMPTY **161회**(♥1·댓글 0→시드 1). Ep37 Count #6 **769회**(♥3·댓글 1) · Ep39 Colors #4 162(♥3) · Ep36 Count #5 157(♥2) · 미니 합본 128 · Ep40 Phonics #10 95. 계정 **팔로워 27(+1) · 좋아요 100(+7) · 게시물 42개**. 최근 7일: 동영상 조회 10.7K(-13.9%) · 프로필 조회 73 · 좋아요 50 · 댓글 2 · 공유 3 · 예상 리워드 $0.00.
+- **유튜브**: Ep42 1회 · Ep41 1회(둘 다 댓글 0→시드 1) · Ep37 3회 · Ep40 4회 · Ep36 2 · Ep39 5 · Ep38 2 · Ep35 2 · **Ep33 1,016회(댓글 1)** 최고 · Ep28 17 · Ep34 4 · Ep29 3 · Ep30 8 · Ep32 2. 28일 조회수 1.1천 · 유효 조회수 305 · 좋아요 14 · 구독자 +1 · 시청자 참여도 28.8% · Shorts feed 90.5%.
+- **인스타**: Ep42 조회 **25**·도달 21·평균 시청 3초·시청 시간 1분 14초 / Ep41 조회 **39**·도달 35·평균 6초·3분 18초. 반응 0. 팔로워 1. (12/24 Ep40 134·Ep37 42 대비 낮음)
+
+### 오늘 영상에 반영한 개선점
+
+1. **ep-43(08:00)** — 토요일 주말 편 `Coco's Weekend #5`로 코코 이야기형 + 한 사물 한 단어(PAPER·TAPE·RIBBON) 3연타. 틱톡에서 Coco/Count/Colors가 상위(Count #6 769회, FULL vs EMPTY 161회)라 주말 첫 슬롯에 배치.
+2. **ep-44(19:30) 74초 스토리 전환** — 미로테일 5단계 공식(규칙 1줄 → 단서 → 모험·실수 1회 + 3초 퀴즈 → 5→1 카운트다운 → 따뜻한 해결·1줄 여운)을 이식. 1분 이상으로 틱톡 크리에이터 리워드 요건과 유튜브 시청 지속시간을 동시에 노림. ON/OFF 반대말을 반복 노출(ON!·OFF! 8회)하면서 실수(OFF) 장면은 벽난로 불빛으로 아늑하게.
+3. **검색어 우선 제목** — Ep44 제목 앞에 `ON vs OFF Christmas Lights Story! 💡 1-Minute Kids English`로 검색어 배치. 유튜브 Ep41·Ep42가 각 1회에 그친 점을 감안해 재생목록·사이트 링크·댓글 유도 문구를 설명문에 모두 포함.
+
+### 다음 추천 편성 (2026-12-27~)
+
+- 12/27(일) 08:00 `Toddler English for Winter 🧣 Coco's Snow Clothes | Coco's Weekend #6`(ep-45 ready) / 19:30 ep-46 ready(또는 ep-47~52 겨울·새해 축) — 일요일도 Coco 주말 편 1편 유지.
+- **토요일 21:00 틱톡 미니 합본**은 오늘 브리프(하루 2편·총 6건)에 포함되지 않아 진행하지 않음 — 필요하면 12/27~28 21:00 슬롯에 상위 4편(Count #6 769 · Opposite #8 161 · Mystery Box #4 115 · Colors #4 162) 65~80초 합본 제안.
+- **롱폼 #3 크리스마스 합본**은 정건님 최종 OK 전까지 미공개·미예약 유지.
 - 대기: 유튜브 외부 링크 클릭·댓글 고정(정건 인증) · 캐릭터 기준 그림 선택 · 재고 쇼츠 12/11~12/18 첫 댓글 백필.
