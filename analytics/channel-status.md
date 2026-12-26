@@ -471,6 +471,7 @@
   - 레퍼런스: kf1 `--edit work/d27a/kf1.png`, kf2~15 `--edit work/d27b/kf1.png`(kf12·kf13은 `p12b.txt`·`p13b.txt`로 1회 재생성: 남은 S 알 제거·목도리 없이), 클립 15개 `--image work/d27b/kf1~15.png`.
   - 유튜브 제목은 100자 제한으로 `| BloxABC` 없이 100자 제목(`… | Phonics #11 #shorts`)으로 등록(브리프 제목은 110자).
 - **AI 영상 클립 오디오 정리(오늘 발견)**: AI 영상 생성 클립에 원치 않는 음성("Thank you for watching!", "We caught the star!", 숫자 세기 1~10 등)이 섞여 있어(ep-45 클립 2·4, ep-46 클립 1·4·5·8·11·15) 믹스에서 클립 오디오(base_path)를 빼고 BGM·SFX·나레이션만 사용. 그 결과 오전에 먼저 예약했던 ep-45(구 YouTube d8iav0MaLNk)를 3채널 모두 삭제·재예약(새 YouTube FNY-ce_dL48)해 잔여 발화 0을 확인했습니다. ASR 잔여 발화·무음 없음 재검증 완료.
+- **재고 백필(YouTube, 0→1)**: Ep27 `Team 🎻, Team 🎁 or Team 🦊? Which is your favorite? 👇` · Ep26 `Team 🧦, Team 🥿 or Team 🦴? Which is your favorite? 👇🎅` · Ep24 `Team ⛄, Team 🚂 or Team ☂️? Which is your favorite? 👇` · Ep23 `Team 🚗 or Team ⚽? Which one is NOT like the others? 👇` · Ep22 `Team 😊 or Team 😢? Happy or sad today? 👇` → 5건 모두 댓글이 추가됨 확인.
 - **첫 댓글 시드 3건**: YouTube Ep43 `Team 📜, Team 👃 or Team 🎀? Comment an emoji! 👇` (0→1) · Ep44 `Team ✨ or Team 🌙? On or off? Comment an emoji! 👇💡` (0→1) / TikTok Ep44(7723357357043977479) `Team ✨ or Team 🌙? 👇❤️` (0→1). TikTok Ep43은 이미 댓글 1개(외부 계정 kidstoonworld75 "Never give up! One day our cartoons will reach millions! 🌟")라 그대로 둠.
 - **업로드 메모**: 틱톡은 두 편 모두 99%에서 약 4~5분 정체 후 완료(기다리면 예약 버튼 활성화). 인스타는 두 편 모두 1회 업로드·예약 성공. 유튜브 Ep46은 설명 입력 후 Escape가 업로드 대화상자를 닫아 '초안'으로 저장 → 초안 수정으로 이어서 예약(설명은 보존됨). **유튜브 설명 입력 뒤에는 Escape 대신 재생목록 선택을 바로 클릭**하는 편이 안전(제목 입력 뒤 제안 목록은 Escape로 닫아도 됨).
 
