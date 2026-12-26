@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T07:00:00+09:00",
+  "updated_at": "2026-12-27T07:00:00+09:00",
   "updated_by": "hapi",
   "brand": {
     "channel": "BloxABC",
@@ -4098,7 +4098,7 @@
         "tiktok": "08:00",
         "instagram": "08:00"
       },
-      "status": "ready",
+      "status": "scheduled",
       "date": "2026-12-27",
       "hook": "Badge `Coco's Weekend #6` + Coco shivering in the Blox Park snow beside a pile of winter clothes. 「Brr! Coco is cold!」",
       "scenes": [
@@ -4170,13 +4170,18 @@
         ]
       ],
       "cta": "Like & Follow to get smarter! 🧠 · Hat, scarf or mittens? Comment an emoji! 👇 · Next: Coco's Weekend #7",
-      "notes": "[카피] 설명문: Brr! Coco is cold. Bibo and Bobi help with a hat, a scarf and mittens... silly Coco! 🧣🧤🐶 / 해시태그: #shorts #winter #winterclothes #englishforkids #엄마표영어 #유아영어 #kidslearning / 틱톡 첫 댓글: Team 🧶, Team 🧣 or Team 🧤? 👇❤️ · 12/21 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 주간 리포트(12/21) 반영: 코코 이야기형 + 한 사물 한 단어 컷 + 크리스마스 소재 늘림, 수수께끼·카운트다운 뺌. 하루 2편(08:00·19:30 3채널 공통) 편성. 캐릭터는 docs/characters.md v1 LOCK(장면마다 등장 캐릭터 명시). #lego 태그 안 씀. 일요일 코코 이야기형: 자막 HAT·SCARF·MITTENS 한 단어(겨울 옷 어휘). Bibo는 빨간 캡을 그대로 쓰고 있음(털모자는 코코만). 'On your ears? Silly!'는 16.5초쯤 끝남.",
+      "notes": "[카피] 설명문: Brr! Coco is cold. Bibo and Bobi help with a hat, a scarf and mittens... silly Coco! 🧣🧤🐶 / 해시태그: #shorts #winter #winterclothes #englishforkids #엄마표영어 #유아영어 #kidslearning / 틱톡 첫 댓글: Team 🧶, Team 🧣 or Team 🧤? 👇❤️ · 12/21 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 주간 리포트(12/21) 반영: 코코 이야기형 + 한 사물 한 단어 컷 + 크리스마스 소재 늘림, 수수께끼·카운트다운 뺌. 하루 2편(08:00·19:30 3채널 공통) 편성. 캐릭터는 docs/characters.md v1 LOCK(장면마다 등장 캐릭터 명시). #lego 태그 안 씀. 일요일 코코 이야기형: 자막 HAT·SCARF·MITTENS 한 단어(겨울 옷 어휘). Bibo는 빨간 캡을 그대로 쓰고 있음(털모자는 코코만). 'On your ears? Silly!'는 16.5초쯤 끝남. · 12/27 08:00 예약 완료: 19.000s·1080×1920·30fps·570프레임·-14.0 LUFS(TP -1.4)·ASR 일치·스틸 8장 검수. kf4는 털모자·스카프·눈귀마개(장갑)를 쓴 코코가 보이게 p4b.txt로 1회 재생성. AI 영상 클립에 원치 않는 음성(\"Thank you for watching!\")이 생성돼 믹스에서 클립 오디오 제외. 파일 downloads/shorts-2026-12-27/roblox-english-ep45-coco-snow-clothes.mp4. 레퍼런스: kf1 --edit work/d26a/kf1.png, kf2~4 --edit work/d27a/kf1.png, 클립 --image work/d27a/kf1~4.png.",
       "playlist": "Coco's Silly Weekend",
-      "char_lock": "v1"
+      "char_lock": "v1",
+      "links": {
+        "youtube": "https://youtube.com/shorts/FNY-ce_dL48",
+        "tiktok": "scheduled 2026-12-27 08:00 KST",
+        "instagram": "scheduled 2026-12-27 08:00 KST"
+      }
     },
     {
       "id": "ep-46",
-      "title": "Winter Phonics for Toddlers! ⛄ S is for Snowman | Phonics #11 | BloxABC #shorts",
+      "title": "Winter Phonics for Toddlers! ⛄ S is for Snowman Story! | 1-Minute Kids English | Phonics #11 | BloxABC #shorts",
       "series": "Phonics Egg",
       "target_age": "3-5",
       "platforms": {
@@ -4184,7 +4189,7 @@
         "tiktok": "19:30",
         "instagram": "19:30"
       },
-      "status": "ready",
+      "status": "scheduled",
       "date": "2026-12-27",
       "hook": "Badge `Phonics #11` + three snowy eggs with blue snowflakes, each lettered S, in Blox Park snow. 「S! S! S! Snowy eggs!」",
       "scenes": [
@@ -4280,9 +4285,14 @@
         ]
       ],
       "cta": "Like & Follow to get smarter! 🧠 · Team ⭐, Team 🧦 or Team ⛄? Comment an emoji! 👇 · Next: Phonics #12 🥚",
-      "notes": "[카피] 설명문: S, S, S! Star, sock and snowman from the snowy phonics eggs 🥚⭐🧦⛄ / 해시태그: #shorts #phonics #alphabet #winter #englishforkids #엄마표영어 #유아영어 / 틱톡 첫 댓글: Team ⭐, Team 🧦 or Team ⛄? 👇❤️ · 12/21 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 주간 리포트(12/21) 반영: 코코 이야기형 + 한 사물 한 단어 컷 + 크리스마스 소재 늘림, 수수께끼·카운트다운 뺌. 하루 2편(08:00·19:30 3채널 공통) 편성. 캐릭터는 docs/characters.md v1 LOCK(장면마다 등장 캐릭터 명시). #lego 태그 안 씀. Phonics #10(B)에 이은 한 글자 세 단어 파닉스, 크리스마스 다음 날이라 겨울 소재. 'S'는 en-US TTS로 'ess'. 'Silly Coco!'가 14.2초와 겹치면 뺌. 'Hooray!'는 17.2초 CTA 전에 끝나야 함.",
+      "notes": "[카피] 설명문: S, S, S! Star, sock and snowman from the snowy phonics eggs 🥚⭐🧦⛄ / 해시태그: #shorts #phonics #alphabet #winter #englishforkids #엄마표영어 #유아영어 / 틱톡 첫 댓글: Team ⭐, Team 🧦 or Team ⛄? 👇❤️ · 12/21 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 주간 리포트(12/21) 반영: 코코 이야기형 + 한 사물 한 단어 컷 + 크리스마스 소재 늘림, 수수께끼·카운트다운 뺌. 하루 2편(08:00·19:30 3채널 공통) 편성. 캐릭터는 docs/characters.md v1 LOCK(장면마다 등장 캐릭터 명시). #lego 태그 안 씀. Phonics #10(B)에 이은 한 글자 세 단어 파닉스, 크리스마스 다음 날이라 겨울 소재. 'S'는 en-US TTS로 'ess'. 'Silly Coco!'가 14.2초와 겹치면 뺌. 'Hooray!'는 17.2초 CTA 전에 끝나야 함. · 12/27 19:30 슬롯을 74초 미로테일식 5단계 스토리 쇼츠로 확장 제작(정건 확정 체제: 저녁 65~90초 스토리): 74.000s·1080×1920·30fps·2220프레임·-14.1 LUFS(TP -1.3)·0.35초↑ 무음 없음·ASR 일치·스틸 24장 검수. 15클립(5×9·4·4·5·5·4·7초), 나레이션 35줄. 5단계: 규칙 1줄(세 개의 S 알) → 첫 알 STAR ⭐ → 둘째 알 SOCK 🧦 코코 머리 착지(개그) + 3초 퀴즈(Apple or Sock? → It's a sock!) → 5→1 카운트다운 → SNOWMAN ⛄ → 별·양말로 눈사람 꾸미기 + CTA. 유튜브 제목은 100자 제한으로 '| BloxABC' 없이 100자 제목 사용. 업로드는 경량본(crf26, 24.3MB, PSNR avg 44.5dB·min 42.6) 3채널 공통. 파일 downloads/shorts-2026-12-27/roblox-english-ep46-s-is-for-snowman-story.mp4. 레퍼런스 https://youtube.com/shorts/PlDnNwippyU · work/bloxabc-studio/docs/campaigns/story-longform-mirotale-template.md · kf1 --edit work/d27a/kf1.png, kf2~15 --edit work/d27b/kf1.png, 클립 --image work/d27b/kf1~15.png.",
       "playlist": "Phonics Egg",
-      "char_lock": "v1"
+      "char_lock": "v1",
+      "links": {
+        "youtube": "https://youtube.com/shorts/3qvLb-dCfaU",
+        "tiktok": "scheduled 2026-12-27 19:30 KST",
+        "instagram": "scheduled 2026-12-27 19:30 KST"
+      }
     },
     {
       "id": "ep-47",

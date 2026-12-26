@@ -1,6 +1,6 @@
 # BloxABC 채널 현황
 
-최종 갱신: **2026-12-26 07:00 KST** (하피) — 숫자는 확인 시점의 스냅숏입니다.
+최종 갱신: **2026-12-27 07:00 KST** (하피) — 숫자는 확인 시점의 스냅숏입니다.
 계정 이메일·비밀번호·쿠키는 이 문서에 적지 않습니다. 로그인은 각자 볼트/브라우저 세션으로 합니다.
 
 ## 채널
@@ -458,3 +458,40 @@
 - **토요일 21:00 틱톡 미니 합본**은 오늘 브리프(하루 2편·총 6건)에 포함되지 않아 진행하지 않음 — 필요하면 12/27~28 21:00 슬롯에 상위 4편(Count #6 769 · Opposite #8 161 · Mystery Box #4 115 · Colors #4 162) 65~80초 합본 제안.
 - **롱폼 #3 크리스마스 합본**은 정건님 최종 OK 전까지 미공개·미예약 유지.
 - 대기: 유튜브 외부 링크 클릭·댓글 고정(정건 인증) · 캐릭터 기준 그림 선택 · 재고 쇼츠 12/11~12/18 첫 댓글 백필.
+
+## 2026-12-27 (일) 예약 완료 — 하루 2편 · 총 6건 (유튜브 2 · 틱톡 2 · 인스타 2) · 저녁 파닉스 74초 스토리 쇼츠
+
+- **Ep 45** `Toddler English for Winter 🧣 Coco's Snow Clothes | Coco's Weekend #6 | BloxABC #shorts` — 유튜브 08:00 https://youtube.com/shorts/FNY-ce_dL48 (재생목록 `Coco's Silly Weekend` PLZNlkmRHbBv8, 시청자층 "아니요, 아동용이 아닙니다") · 틱톡 2026-12-27 오전 8:00 (GMT+9) Seoul 예약 · 인스타 2026-12-27 8:00 (전체 공개·교차 게시 안 함). 배지 `Coco's Weekend #6`, CTA `Hat, scarf or mittens?` / `Next: Coco's Weekend #7`. HAT 🧶 · SCARF 🧣 · MITTENS 🧤. `#lego` 태그 안 씀. **19.000s · 1080×1920 · 30fps · 570프레임 · -14.0 LUFS (TP -1.4dBFS)**.
+  - 제작: `work/d27a` + `work/shorts-vlib/short_template.py`, kf1 `--edit work/d26a/kf1.png`, kf2~4 `--edit work/d27a/kf1.png`, 클립 4개 `--image work/d27a/kf1~4.png` (4·5·5·5초). kf4는 털모자·스카프·눈귀마개(장갑)를 쓴 코코가 보이게 `p4b.txt`로 1회 재생성.
+  - 검수: faster-whisper 일치("Yeah(Brr), Coco is cold / A hat too big / Where are you going? / A scarf, long, long, long / Mittens on your ears / Silly" — "Brr!" 감탄사 표기 변형 허용), 스틸 8장 확인(`ep45-verify-sheet.jpg`). 파일 `downloads/shorts-2026-12-27/roblox-english-ep45-coco-snow-clothes.mp4` · 카피 `ep45-upload-copy.md`.
+- **Ep 46** `Winter Phonics for Toddlers! ⛄ S is for Snowman Story! | 1-Minute Kids English | Phonics #11 | BloxABC #shorts` — 유튜브 19:30 https://youtube.com/shorts/3qvLb-dCfaU (재생목록 `Phonics Egg` PLQ7lXkDqzxrg, 시청자층 "아니요, 아동용이 아닙니다") · 틱톡 2026-12-27 오후 7:30 (GMT+9) Seoul 예약 · 인스타 2026-12-27 오후 7:30 (전체 공개·교차 게시 안 함). 배지 `Phonics #11`, CTA `Team ⭐ or Team 🧦 or Team ⛄? Comment below!` / `Next: Phonics #12`. 설명문에 사이트 링크 https://t8v5mvfywd-ux.github.io/ 포함. **74.000s · 1080×1920 · 30fps · 2220프레임 · -14.1 LUFS (TP -1.3dBFS)** — 미로테일식 5단계 스토리 쇼츠(레퍼런스 https://youtube.com/shorts/PlDnNwippyU · `docs/campaigns/story-longform-mirotale-template.md`).
+  - 5단계: ① 0:00~0:10 규칙 1줄 "Every snowy S-egg hides a surprise! Find all three before Coco gets cold!" ② 0:10~0:25 첫 S 알 → STAR ⭐ "S is for star!" ③ 0:25~0:48 두 번째 알 → 양말이 코코 머리에 착지(개그) → 3초 퀴즈 "Which word starts with S — Apple or Sock?" → "Three, two, one... It's a sock! Good job!" ④ 0:48~0:58 세 번째 큰 S 알이 들썩 → "Ready? Five, four, three, two, one... S is for SNOWMAN! ⛄" ⑤ 0:58~1:14 코코가 황금 별을 눈사람 머리에, 양말을 목에 둘러 줌 → "S is for star, sock, and snowman!" + `Like & Follow to get smarter! 🧠` · `Team ⭐ or Team 🧦 or Team ⛄? Comment below! 👇` · `Next: Phonics #12`.
+  - 제작: 15클립(5×9·4·4·5·5·4·7초, 1080×1920 30fps 정규화)·나레이션 35줄(edge-tts en-US-AnaNeural -8%, 일부 교체 문구)·커스텀 렌더 `work/d27b/story_template.py`. 검수: faster-whisper 일치(전 구간 전사 — "S-egg"→"egg seg" 동음 변형만), 0.35초↑ 무음 없음, 스틸 24장 확인(`ep46-verify-sheet1.jpg`·`ep46-verify-sheet2.jpg`).
+  - 업로드: 브라우저 한도·틱톡 25MiB 대응으로 경량본 `ep46-s-is-for-snowman-story-upload-23mb.mp4`(24.3MB, crf26, 평균 PSNR 44.5dB·최소 42.6dB) 3채널 공통 사용. 원본 `roblox-english-ep46-s-is-for-snowman-story.mp4`(61.8MB) · 카피 `ep46-upload-copy.md`.
+  - 레퍼런스: kf1 `--edit work/d27a/kf1.png`, kf2~15 `--edit work/d27b/kf1.png`(kf12·kf13은 `p12b.txt`·`p13b.txt`로 1회 재생성: 남은 S 알 제거·목도리 없이), 클립 15개 `--image work/d27b/kf1~15.png`.
+  - 유튜브 제목은 100자 제한으로 `| BloxABC` 없이 100자 제목(`… | Phonics #11 #shorts`)으로 등록(브리프 제목은 110자).
+- **AI 영상 클립 오디오 정리(오늘 발견)**: AI 영상 생성 클립에 원치 않는 음성("Thank you for watching!", "We caught the star!", 숫자 세기 1~10 등)이 섞여 있어(ep-45 클립 2·4, ep-46 클립 1·4·5·8·11·15) 믹스에서 클립 오디오(base_path)를 빼고 BGM·SFX·나레이션만 사용. 그 결과 오전에 먼저 예약했던 ep-45(구 YouTube d8iav0MaLNk)를 3채널 모두 삭제·재예약(새 YouTube FNY-ce_dL48)해 잔여 발화 0을 확인했습니다. ASR 잔여 발화·무음 없음 재검증 완료.
+- **첫 댓글 시드 3건**: YouTube Ep43 `Team 📜, Team 👃 or Team 🎀? Comment an emoji! 👇` (0→1) · Ep44 `Team ✨ or Team 🌙? On or off? Comment an emoji! 👇💡` (0→1) / TikTok Ep44(7723357357043977479) `Team ✨ or Team 🌙? 👇❤️` (0→1). TikTok Ep43은 이미 댓글 1개(외부 계정 kidstoonworld75 "Never give up! One day our cartoons will reach millions! 🌟")라 그대로 둠.
+- **업로드 메모**: 틱톡은 두 편 모두 99%에서 약 4~5분 정체 후 완료(기다리면 예약 버튼 활성화). 인스타는 두 편 모두 1회 업로드·예약 성공. 유튜브 Ep46은 설명 입력 후 Escape가 업로드 대화상자를 닫아 '초안'으로 저장 → 초안 수정으로 이어서 예약(설명은 보존됨). **유튜브 설명 입력 뒤에는 Escape 대신 재생목록 선택을 바로 클릭**하는 편이 안전(제목 입력 뒤 제안 목록은 Escape로 닫아도 됨).
+
+### 전날(12/26) 반응 (12/27 06:20~07:05 KST 확인)
+
+- **틱톡**: Ep44 ON vs OFF 스토리(74초, 12/26 19:30 공개 ≈11시간) **49회 · ♥2 · 댓글 0→시드 1** · Ep43 Coco Wraps a Present **48회 · ♥1 · 댓글 1**(외부). Ep42 137(♥4) · Ep41 FULL vs EMPTY 165(♥2) · **Ep37 Count #6 1,177(♥6)** · Ep40 98 · 미니 합본 129 · Ep36 161(♥2). 계정 **팔로워 30(+3) · 좋아요 109(+9)**. 최근 7일: 동영상 조회 10.5K(-3.5K, -24.8%) · 프로필 조회 71(-41.8%) · 좋아요 49(-53.3%) · 댓글 2 · 공유 4 · 예상 리워드 $0.00.
+- **유튜브**: Ep44 0회 · Ep43 0회(둘 다 댓글 0→시드 1) · **Ep33 1,016회** 최고 · Ep28 17 · Ep39 6 · Ep40 4 · Ep34 4 · Ep22 4 · Ep37 3 · Ep29 3 · 12/11~18 재고 편 대부분 0~2회. 롱폼 #2(Phonics A to Z 3:06) 2회·댓글 1 · 롱폼 #1 7회.
+- **인스타**: Ep43 조회 **51**·도달 43·평균 시청 6초·시청 시간 4분 5초 / Ep44 스토리 조회 **9**·도달 7·평균 3초·시청 시간 22초. 반응 0. 팔로워 1.
+- → 74초 스토리(ep-44)는 공개 11시간 시점 틱톡·인스타 모두 아직 회수가 적음(틱톡 49·인스타 9). 짧은 코코 개그(ep-43 인스타 51·틱톡 48)보다 인스타에서 낮음 — 스토리는 주간 스택(다음 날부터)으로 판단 필요.
+- **오래된 실패 예약 1건**: 인스타 예약됨 탭에 12/14 `J is for Juice · K is for Kite · L is for Lion` 게시 실패 건이 그대로 남아 있음(정리 여부 정건님 확인 필요; 건드리지 않음).
+
+### 오늘 영상에 반영한 개선점
+
+1. **ep-45(08:00)** — 일요일 `Coco's Weekend #6`로 코코 이야기형 + 한 사물 한 단어(HAT·SCARF·MITTENS) 3연타. 추운 코코(Brr!) → 털모자(Too big!) → 긴 스카프 → 장갑을 귀에(Silly!) 순서로 3연속 웃음 포인트.
+2. **ep-46(19:30) 74초 파닉스 스토리** — 저녁 65~90초 스토리 확정 체제에 맞춰 `S` 파닉스(Phonics #11)를 미로테일 5단계로 확장: 규칙 1줄(세 개의 S 알) → STAR ⭐ → SOCK 🧦 코코 머리 착지 개그 + 3초 퀴즈(Apple or Sock? → It's a sock!) → 5→1 카운트다운 → SNOWMAN ⛄ → 별·양말로 눈사람 꾸미기. 파닉스 축(틱톡 최강 Ep4·Ep16)과 겨울 시즌 소재를 결합.
+3. **제목 검색어 우선** — `Winter Phonics for Toddlers! ⛄ S is for Snowman Story! | 1-Minute Kids English …` (100자 제한 1글자까지 맞춤), 설명문에 재생목록·사이트 링크·댓글 유도 포함.
+4. **제작 품질** — AI 클립 오디오의 원치 않는 음성 제거(오늘부터 믹스에서 클립 오디오 뺌), TTS 교체 2건("Star, sock, and snowman!"→"S is for star, sock, and snowman!", "Sock!"→"It's a sock!"), CTA 배지 이모지 제거(글꼴 미지원).
+
+### 다음 추천 편성 (2026-12-28~)
+
+- 12/28(월) 08:00 ep-47 / 19:30 ep-48 — ep-47~52 ready(겨울·새해 축). 월요일 08:00은 Count/Colors 축, 19:30은 새해 스토리(카운트다운 10→1 변주) 제안.
+- **12/27(일) 21:00 틱톡 미니 합본** 제안: 상위 4편(Ep37 Count #6 1,177 · Ep41 165 · Ep36 161 · Ep42 137) 65~80초 합본(오늘 브리프에는 미포함이라 진행 안 함).
+- **롱폼 #3 크리스마스 합본**은 정건님 최종 OK 전까지 미공개·미예약 유지.
+- 대기: 유튜브 외부 링크 클릭·댓글 고정(정건 인증) · 캐릭터 기준 그림 선택 · 재고 쇼츠 12/11~12/18 첫 댓글 백필 · 인스타 12/14 실패 예약 1건 정리.
