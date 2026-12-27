@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T07:00:00+09:00",
+  "updated_at": "2026-12-28T07:30:00+09:00",
   "updated_by": "hapi",
   "brand": {
     "channel": "BloxABC",
@@ -4304,7 +4304,7 @@
         "tiktok": "08:00",
         "instagram": "08:00"
       },
-      "status": "ready",
+      "status": "scheduled",
       "date": "2026-12-28",
       "hook": "Badge `Opposite #10` + split screen: Coco covered in melting snow and dripping / the same Coco fluffy-dry on a warm rug. 「Wet! Dry! Opposites!」",
       "scenes": [
@@ -4394,7 +4394,12 @@
       "cta": "Like & Follow to get smarter! 🧠 · Team 💦 or Team ☀️? Comment an emoji! 👇 · Next: Opposite Words #11",
       "notes": "[카피] 설명문: Wet or dry? Silly Coco jumps in the snow! Learn opposites with Bibo, Bobi and Coco 💦☀️ / 해시태그: #shorts #opposites #winter #englishforkids #kidsvideo #엄마표영어 #유아영어 / 틱톡 첫 댓글: Team 💦 or Team ☀️? Wet or dry? 👇❤️ · ep-44(Opposite Words #9) CTA 'Next: Opposite Words #10'을 잇는 편. 구조·타이밍 Ep 28·38·44 그대로(분할 훅 → A → B → 4연타). 12/20·12/22 Coco 이야기형 반응이 좋아 Coco 주인공. 젖은 모습은 장난스럽게만(춥거나 불쌍해 보이지 않게). 짧은 반복 단어는 하피 12/23 메모대로 쉼표 TTS('Drip, drip!')로 길이 조절. · 12/24 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 하루 2편(08:00·19:30 3채널 공통) 편성 유지 — 12/20 개편 후 하피가 13:30을 쓰지 않음. 12/24 하피 추천대로 12/26 이후 크리스마스 소재 정리, 겨울·새해 축. 12/21 주간 리포트대로 수수께끼·카운트다운 형식은 뺌. 캐릭터 v1: visual은 engine/characters.py still_prompt(scene, cast=등장 캐릭터)로 생성. #lego 태그 안 씀.",
       "playlist": "Opposite Words",
-      "char_lock": "v1"
+      "char_lock": "v1",
+      "links": {
+        "youtube": "https://youtube.com/shorts/g0yMkplpEy8",
+        "tiktok": "scheduled 2026-12-28 08:00 KST",
+        "instagram": "scheduled 2026-12-28 08:00 KST"
+      }
     },
     {
       "id": "ep-48",
@@ -4406,7 +4411,7 @@
         "tiktok": "19:30",
         "instagram": "19:30"
       },
-      "status": "ready",
+      "status": "scheduled",
       "date": "2026-12-28",
       "hook": "Badge `Phonics #12` + three big speckled eggs, each lettered N, on the rug by the frosty window. 「N! N! N! Phonics eggs!」",
       "scenes": [
@@ -4502,9 +4507,14 @@
         ]
       ],
       "cta": "Like & Follow to get smarter! 🧠 · Team 🪺, Team 🥅 or Team 👃? Comment an emoji! 👇 · Next: Phonics #13 🥚",
-      "notes": "[카피] 설명문: N, N, N! Nest, net and nose from the phonics eggs 🥚🪺👃 / 해시태그: #shorts #phonics #alphabet #abc #englishforkids #엄마표영어 #유아영어 #kidslearning / 틱톡 첫 댓글: Team 🪺, Team 🥅 or Team 👃? 👇❤️ · ep-46(Phonics #11, S) CTA 'Next: Phonics #12'를 잇는 편. Phonics #10(B)·#11(S)과 같은 '한 글자 세 단어' 구조·타이밍. 크리스마스 소재 대신 겨울 창가. 'N'은 en-US TTS로 'en' — ASR에서 흔들리면 'N! N!'을 'Letter N!'으로. 둥지 안 알은 장난감 파란 알(진짜 새 없음). 마지막 'Boop!'은 17.2초 CTA 전에 끝나야 함. · 12/24 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 하루 2편(08:00·19:30 3채널 공통) 편성 유지 — 12/20 개편 후 하피가 13:30을 쓰지 않음. 12/24 하피 추천대로 12/26 이후 크리스마스 소재 정리, 겨울·새해 축. 12/21 주간 리포트대로 수수께끼·카운트다운 형식은 뺌. 캐릭터 v1: visual은 engine/characters.py still_prompt(scene, cast=등장 캐릭터)로 생성. #lego 태그 안 씀.",
+      "notes": "[카피] 설명문: N, N, N! Nest, net and nose from the phonics eggs 🥚🪺👃 / 해시태그: #shorts #phonics #alphabet #abc #englishforkids #엄마표영어 #유아영어 #kidslearning / 틱톡 첫 댓글: Team 🪺, Team 🥅 or Team 👃? 👇❤️ · ep-46(Phonics #11, S) CTA 'Next: Phonics #12'를 잇는 편. Phonics #10(B)·#11(S)과 같은 '한 글자 세 단어' 구조·타이밍. 크리스마스 소재 대신 겨울 창가. 'N'은 en-US TTS로 'en' — ASR에서 흔들리면 'N! N!'을 'Letter N!'으로. 둥지 안 알은 장난감 파란 알(진짜 새 없음). 마지막 'Boop!'은 17.2초 CTA 전에 끝나야 함. · 12/24 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 하루 2편(08:00·19:30 3채널 공통) 편성 유지 — 12/20 개편 후 하피가 13:30을 쓰지 않음. 12/24 하피 추천대로 12/26 이후 크리스마스 소재 정리, 겨울·새해 축. 12/21 주간 리포트대로 수수께끼·카운트다운 형식은 뺌. 캐릭터 v1: visual은 engine/characters.py still_prompt(scene, cast=등장 캐릭터)로 생성. #lego 태그 안 씀. · 12/28 하피: 74초 미로테일식 5단계 스토리 쇼츠로 제작(15클립, 나레이션 42줄). N! N! → Letter N! Letter N!, 마무리 'N is for nest, net, and Coco's nose!'로 교체. 유튜브 제목은 97자 원안 그대로(Phonics #12 #shorts).",
       "playlist": "Phonics Egg",
-      "char_lock": "v1"
+      "char_lock": "v1",
+      "links": {
+        "youtube": "https://youtube.com/shorts/gBHpjAGlYTI",
+        "tiktok": "scheduled 2026-12-28 19:30 KST",
+        "instagram": "scheduled 2026-12-28 19:30 KST"
+      }
     },
     {
       "id": "ep-49",

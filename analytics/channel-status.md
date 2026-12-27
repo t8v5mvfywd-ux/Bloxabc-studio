@@ -509,3 +509,38 @@
 - **12/27(일) 21:00 틱톡 미니 합본** 제안: 상위 4편(Ep37 Count #6 1,177 · Ep41 165 · Ep36 161 · Ep42 137) 65~80초 합본(오늘 브리프에는 미포함이라 진행 안 함).
 - **롱폼 #3 크리스마스 합본**은 12/27 11:01 KST 정건님 최종 OK로 2026-12-27 17:00 KST 예약 완료(유튜브 https://www.youtube.com/watch?v=p4gHNKw36aE · 틱톡 https://www.tiktok.com/@bloxabc_kids/video/7723798824409533703).
 - 대기: 유튜브 외부 링크 클릭·댓글 고정(정건 인증) · 캐릭터 기준 그림 선택 · 재고 쇼츠 12/11~12/18 첫 댓글 백필 · 인스타 12/14 실패 예약 1건 정리.
+
+## 2026-12-28 (월) 예약 완료 — 하루 2편 · 총 6건 (유튜브 2 · 틱톡 2 · 인스타 2) · 저녁 파닉스 N 74초 스토리
+
+- **Ep 47** `Winter Opposites for Toddlers! 💦 WET vs DRY | Opposite Words #10 | BloxABC #shorts` — 유튜브 08:00 https://youtube.com/shorts/g0yMkplpEy8 (재생목록 `Opposite Words` PLJMBifZ3hsiY, 시청자층 "아니요, 아동용이 아닙니다") · 틱톡 2026-12-28 오전 8:00 (GMT+9) Seoul 예약 · 인스타 2026-12-28 8:00 예약(전체 공개·교차 게시 안 함). 배지 `Opposite #10`, CTA `Team Wet or Team Dry?` / `Next: Opposite Words #11`. WET 💦 · DRY ☀️ · WET → DRY 🔁. `#lego` 태그 안 씀. **19.000s · 1080×1920 · 30fps · 570프레임 · -14.1 LUFS (TP -1.3dBFS)**.
+  - 제작: `work/d28a` + `work/shorts-vlib/short_template.py`, kf1 `--edit work/d27a/kf1.png`(1회 재생성 `p1b.txt` — 젖은 쪽 코코·비보가 웃는 표정), kf2~4 `--edit work/d28a/kf1.png`, 클립 4개 `--image work/d28a/kf1~4.png` (4·5·5·5초).
+  - 검수: faster-whisper 일치("Wet, dry, opposites / Wet, cocoa is wet / Drip, drip / Dry, now cocoa is dry / Cozy / Wet, dry, wet, dry" — Coco→cocoa 표기 변형만), 0.35초↑ 무음 없음, 스틸 9장 확인(`ep47-verify-sheet.jpg`). CTA 질문은 배지 글꼴 이모지 미지원으로 텍스트만(`Team Wet or Team Dry?`) → 1회 재렌더.
+  - 파일 `downloads/shorts-2026-12-28/roblox-english-ep47-wet-vs-dry.mp4` · 카피 `ep47-upload-copy.md`.
+- **Ep 48** `Winter Phonics for Toddlers! 👃 N is for Nose Story! | 1-Minute Kids English | Phonics #12 #shorts` (97자) — 유튜브 19:30 https://youtube.com/shorts/gBHpjAGlYTI (재생목록 `Phonics Egg` PLQ7lXkDqzxrg, 시청자층 "아니요, 아동용이 아닙니다") · 틱톡 2026-12-28 오후 7:30 (GMT+9) Seoul 예약 · 인스타 2026-12-28 오후 7:30 예약(전체 공개·교차 게시 안 함). 배지 `Phonics #12`, CTA `Team 🪺, Team 🥅 or Team 👃? Comment below!` / `Next: Phonics #13`. 설명문에 사이트 링크 https://t8v5mvfywd-ux.github.io/ 포함. **74.000s · 1080×1920 · 30fps · 2220프레임 · -14.0 LUFS (TP -1.3dBFS)** — 미로테일식 5단계 스토리 쇼츠(레퍼런스 https://youtube.com/shorts/PlDnNwippyU · `docs/campaigns/story-longform-mirotale-template.md`).
+  - 5단계: ① 0:00~0:10 규칙 1줄 "Every snowy egg has an N! Find all three before Coco gets cold!" ② 0:10~0:25 첫 N 알 → NEST 🪺(파란 장난감 알 3개, 진짜 새 없음) "N is for nest!" ③ 0:25~0:48 둘째 N 알 → NET 🥅(눈송이 잡기 + 코코 점프) → 3초 퀴즈 "Which word starts with N? Ball or Net?" → "Three, two, one... It's a net! Good job!" ④ 0:48~0:58 셋째 N 알 들썩 → "Ready? Five, four, three, two, one..." ⑤ 0:58~1:14 NOSE 👃(빛나는 하트 스파클 → 비보가 코코의 검은 네모 코에 "Boop!" → "N is for nest, net, and Coco's nose!") + `Like & Follow to get smarter! 🧠` · `Team 🪺, Team 🥅 or Team 👃? Comment below! 👇` · `Next: Phonics #13`.
+  - 제작: 15클립(5×9·4·4·5·5·4·7초, 1080×1920 30fps 정규화)·나레이션 42줄(edge-tts en-US-AnaNeural -8%)·커스텀 `work/d28b/story_template.py`·믹스 `base_path=None`. 검수: faster-whisper 전 구간 일치("Every snowy egg has an N, letter N, letter N … N is for nest, net, and Coco's nose" — "Boop!"→"Ooh"·"Bibo"→"Bibble" 표기 변형만), 0.35초↑ 무음 없음, 스틸 24장 확인(`ep48-verify-sheet1.jpg`·`ep48-verify-sheet2.jpg`).
+  - 경량본 `ep48-n-is-for-nose-story-upload-25mb.mp4`(24.86MB, crf26, 평균 PSNR 43.4dB·최소 41.5dB) 3채널 공통. 원본 `roblox-english-ep48-n-is-for-nose-story.mp4`(68.1MB) · 카피 `ep48-upload-copy.md`.
+  - 레퍼런스: kf1 `--edit work/d27a/kf1.png`, kf2~15 `--edit work/d28b/kf1.png`(kf10은 실내 재생성 `p10b.txt`), 클립 15개 `--image work/d28b/kf1~15.png`.
+  - **TTS 수정**: "N! N! N!"·"N! N!" 단독은 ASR에 "then/then"으로 잡혀 **"Letter N! Letter N!"**로 교체 · "N is for nest, net, and nose!"는 ASR "yowls"로 잡혀 **"N is for nest, net, and Coco's nose!"**로 교체 · CTA 배지 이모지 제거(`Next: Phonics #13`).
+- **첫 댓글 시드**: YouTube Ep46 `Team ⭐, Team 🧦 or Team ⛄? Comment an emoji! 👇` (0→1) · Ep45 `Hat, scarf or mittens? Comment an emoji! 👇🧣🧤` (0→1, 첫 클릭 미반영 → 재시도 후 "댓글이 추가됨") / TikTok Ep46(7723731012643032338) `Team ⭐, Team 🧦 or Team ⛄? 👇❤️` (0→1). TikTok Ep45는 이미 댓글 1개.
+- **재고 백필(YouTube, 0→1)**: Ep25 `Did you get it before 1? Comment 🎄! 👇` · Ep20 `Team 🐧, Team 👑 or Team 🤖? Comment an emoji! 👇` · Ep19 `Did you guess before 1? Comment 🐄 if you got it! 👇` · Ep18 `Team ⭐ or Team 🚗? Which is your favorite? Comment an emoji! 👇`.
+- **업로드 메모**: 유튜브 Ep48(24.9MB)는 약 12분 소요(틱톡·인스타 업로드 병행으로 느려짐) — 처리 완료까지 탭 유지. 틱톡 Ep48은 99%에서 약 8분 정체 후 완료. 인스타 Ep48은 95%→5% 재시작 1회 → 약 4분 정체 → 100% 후 1회 예약 성공(오후 7:30, 오전/오후 스핀 ArrowDown). 인스타 예약됨 목록 ep47 8:00 · ep48 7:30 확인.
+
+### 전날(12/27) 반응 (12/28 07:00~07:30 KST 확인)
+
+- **틱톡**: Ep46 S 스토리(74초, 공개 ≈11.5시간) **105회 · ♥1 · 댓글 0→시드 1** · 롱폼 #3 크리스마스 합본 **112회 · ♥2 · 댓글 1** · Ep45 Coco Snow Clothes **297회 · ♥5 · 댓글 1**. Ep44 131(♥2) · Ep43 53(♥1) · Ep42 138(♥4) · Ep41 169(♥2) · **Ep37 Count #6 1,238(♥6)**. 계정 **팔로워 31(+1) · 게시물 52개**. 최근 7일: 동영상 조회 10.0K(-3.9K, -27.9%) · 프로필 조회 78(-22.0%) · 좋아요 61(-28.2%) · 댓글 4(+3) · 공유 4(-42.9%) · 예상 리워드 $0.00.
+- **유튜브**: Ep46 **22회** · Ep45 0회(둘 다 댓글 0→시드 1) · **Ep33 1,016회** 최고 · Ep28 17 · Ep31 8 · Ep39 6 · Ep40 4 · Ep34 4 · Ep22 4 · Ep41 3 · Ep37 3 · Ep29 3 · Ep36 2 · Ep35 2 · Ep38 2 · Ep24 2 · Ep27 1 · Ep42 1 · Ep20 1 · Ep18 1 · 롱폼 #3 1회·댓글 1 · 롱폼 #2 2회·댓글 1 · 롱폼 #1 7회.
+- **인스타**: Ep46 스토리 조회 **15**·도달 12·♥0 / Ep45 조회 **137**·도달 105·♥0. Ep44 14(11) · Ep43 54(46) · Ep42 34(31) · Ep41 42(39) · Ep37 96(78) · Ep40 134(102). 팔로워 1. 12/27 두 편 게시 성공.
+- → 74초 스토리 2편째(ep-46)는 공개 11.5시간 시점 틱톡 105·인스타 15로 첫 스토리(ep-44: 틱톡 49·인스타 9)보다 조금 높음. 짧은 Coco 편(ep-45: 틱톡 297·인스타 137)은 여전히 강세.
+
+### 오늘 영상에 반영한 개선점
+
+1. **ep-47(08:00)** — 월요일 첫 슬롯은 `Opposite Words #10`(WET vs DRY). 눈밭 젖은 코코 → 벽난로 앞 수건으로 뽀송한 코코 → 문간 왕복 4연타. 한 사물 한 단어 대응 유지, 젖은 쪽 감정은 웃는 표정으로(춥거나 우울해 보이지 않게).
+2. **ep-48(19:30)** — 저녁 65~90초 스토리 확정 체제로 `Phonics #12` N is for Nose. 세 개의 N 알 → NEST·NET·NOSE 3단어 대응, 중간 3초 퀴즈(Ball or Net?) + 5→1 카운트다운, 하트 스파클·Boop 해결.
+3. **TTS 검증 절차** — 'N!' 단독은 ASR에 "then"으로 잡혀 'Letter N! Letter N!'으로 교체(브리프 지침대로). 다음 파닉스 TTS도 단독 문자음은 만들자마자 ASR로 확인.
+
+### 다음 추천 편성 (2026-12-29~)
+
+- 12/29(화) 08:00 `Learn Colors for Toddlers! 🎨 MIX COLORS | Colors #5`(ep-49 ready) / 19:30 `Guess the Animal for Toddlers! 🎁 What's in the Box? | Mystery Box #5`(ep-50 ready — 저녁 스토리는 5단계 74초 확장 편성 검토).
+- 12/31 `NEW vs OLD`(ep-53) — 새해 축 새벽 편성 준비.
+- 대기: 유튜브 외부 링크 클릭·댓글 고정(정건 인증) · 캐릭터 기준 그림 선택 · 재고 쇼츠 12/11~12/18 첫 댓글 백필 계속 · 인스타 12/14 실패 예약 1건 정리.
