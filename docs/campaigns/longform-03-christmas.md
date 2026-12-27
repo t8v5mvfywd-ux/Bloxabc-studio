@@ -1,6 +1,6 @@
 # 롱폼 합본 #3 — Christmas Words for Toddlers (5편, 1:46)
 
-작성: 듀엣 · 2026-12-21 KST · 상태: **12/22 정건 OK로 main 반영 → 하피 12/24 05:30 제작(무료 플레이트·검증 완료) · 공개는 정건님 최종 OK 후**
+작성: 듀엣 · 2026-12-21 KST · 상태: **12/22 정건 OK로 main 반영 → 하피 12/24 05:30 제작 → 12/24 08:45 AI 플레이트 재제작·검증 완료 → 2026-12-27 17:00 KST 유튜브·틱톡 예약 완료**(유튜브 https://www.youtube.com/watch?v=p4gHNKw36aE · 틱톡 https://www.tiktok.com/@bloxabc_kids/video/7723798824409533703 · 상세 `analytics/channel-status.md` 합본 #3)
 
 설정 `examples/longform-compilation/christmas_wide.json` · 세로판 도구 `examples/longform-compilation/portrait_from_wide.py`
 

@@ -111,6 +111,19 @@
 - 첫 댓글: `Which letter is your favorite, A to Z? 🥚👇` (@bloxabc_kids, 게시 직후) 확인.
 - **남은 것**: 설명란의 `https://t8v5mvfywd-ux.github.io/` 링크는 전화번호 인증(중급 기능) 후에도 클릭 불가 — 유튜브가 **일회성 인증**(6초 셀피 영상 촬영 또는 신분증, 또는 채널 기록 2개월)을 요구. 본인 촬영이 필요해 정건님 몫. 썸네일·플레이리스트·챕터 링크는 정상 동작.
 
+### 합본 #3 — Christmas Words for Toddlers (크리스마스 5편, 1:46.3)
+
+| 채널 | 공개 | 링크 | 비고 |
+| --- | --- | --- | --- |
+| 유튜브 | 2026-12-27 17:00 KST 예약 | https://www.youtube.com/watch?v=p4gHNKw36aE | 일반 동영상(16:9 1920×1080 풀화면, 1:47 표시) · 제목 `Christmas Words for Toddlers! 🎄 Santa Coco, Snowman & 3 2 1 Countdown (2-Minute Compilation)` · 재생목록 `Compilations`(PLA7DXs-tOQFU) + `Coco's Silly Weekend`(PLZNlkmRHbBv8) · 시청자층 "아니요, 아동용이 아닙니다" · 맞춤 썸네일 B 등록 · 태그 10개 · 동영상 언어 영어 · 카테고리 교육 · 유료 프로모션 없음 |
+| 틱톡 | 2026-12-27 오후 5:00 (GMT+9) Seoul 예약 | https://www.tiktok.com/@bloxabc_kids/video/7723798824409533703 | 01:46 세로(1080×1920) · 공개 상태 모두 · `upload-copy.md` 캡션 그대로 · 예약 목록(12월 27일 오후 5:00 Seoul) 확인 |
+
+- 정건님 최종 승인("롱폼 #3 크리스마스 합본을 오늘 17:00 KST로 공개 진행해 줘")으로 2026-12-27 11:01 KST 유튜브 예약, 11:04 KST 틱톡 예약 등록.
+- 파일: 유튜브 업로드본 `downloads/longform3/BloxABC_Christmas-Words_16x9_1080p_upload.mp4`(23.51MiB·106.3s·-14.01 LUFS), 틱톡 업로드본 `downloads/longform3/BloxABC_Christmas-Words_9x16_1080x1920_tiktok_upload.mp4`(23.53MiB), 썸네일 B `downloads/longform3/BloxABC_Christmas-Words_thumbnail_1280x720_b.jpg`, 문안 `downloads/longform3/upload-copy.md`. 12/24 08:45 AI 플레이트 20장 재제작본.
+- 설명: `upload-copy.md` 설명 전문 그대로(챕터 5개 0:00·0:23·0:43·1:03·1:23, 무료 학습지·재생목록 링크, 해시태그 4개).
+- 첫 댓글: 예약(비공개) 상태라 게시 불가 — Studio 댓글창 "이 계정에는 댓글을 작성할 권한이 없습니다", 비공개 시청 페이지 "비공개 동영상에서는 댓글이 지원되지 않습니다". 공개 후 작성할 문구: `Team 🎅, Team ⛄ or Team 🧸? Which one is your favorite? 👇❤️`.
+- 증거 스크린샷: `downloads/longform3/evidence/` (yt-longform3-scheduled-confirm-2026-12-27-110125.png · tiktok-studio-content-list-scheduled-2026-12-27-110500.png 외 6장).
+
 ## 2026-12-16 (수) — Ep 18~21 제작·예약 (총 10건)
 
 | 편 | 제목 | 유튜브 | 틱톡 | 인스타 |
@@ -456,7 +469,7 @@
 
 - 12/27(일) 08:00 `Toddler English for Winter 🧣 Coco's Snow Clothes | Coco's Weekend #6`(ep-45 ready) / 19:30 ep-46 ready(또는 ep-47~52 겨울·새해 축) — 일요일도 Coco 주말 편 1편 유지.
 - **토요일 21:00 틱톡 미니 합본**은 오늘 브리프(하루 2편·총 6건)에 포함되지 않아 진행하지 않음 — 필요하면 12/27~28 21:00 슬롯에 상위 4편(Count #6 769 · Opposite #8 161 · Mystery Box #4 115 · Colors #4 162) 65~80초 합본 제안.
-- **롱폼 #3 크리스마스 합본**은 정건님 최종 OK 전까지 미공개·미예약 유지.
+- **롱폼 #3 크리스마스 합본**은 12/27 11:01 KST 정건님 최종 OK로 2026-12-27 17:00 KST 예약 완료(위 `합본 #3` 참고).
 - 대기: 유튜브 외부 링크 클릭·댓글 고정(정건 인증) · 캐릭터 기준 그림 선택 · 재고 쇼츠 12/11~12/18 첫 댓글 백필.
 
 ## 2026-12-27 (일) 예약 완료 — 하루 2편 · 총 6건 (유튜브 2 · 틱톡 2 · 인스타 2) · 저녁 파닉스 74초 스토리 쇼츠
@@ -494,5 +507,5 @@
 
 - 12/28(월) 08:00 ep-47 / 19:30 ep-48 — ep-47~52 ready(겨울·새해 축). 월요일 08:00은 Count/Colors 축, 19:30은 새해 스토리(카운트다운 10→1 변주) 제안.
 - **12/27(일) 21:00 틱톡 미니 합본** 제안: 상위 4편(Ep37 Count #6 1,177 · Ep41 165 · Ep36 161 · Ep42 137) 65~80초 합본(오늘 브리프에는 미포함이라 진행 안 함).
-- **롱폼 #3 크리스마스 합본**은 정건님 최종 OK 전까지 미공개·미예약 유지.
+- **롱폼 #3 크리스마스 합본**은 12/27 11:01 KST 정건님 최종 OK로 2026-12-27 17:00 KST 예약 완료(유튜브 https://www.youtube.com/watch?v=p4gHNKw36aE · 틱톡 https://www.tiktok.com/@bloxabc_kids/video/7723798824409533703).
 - 대기: 유튜브 외부 링크 클릭·댓글 고정(정건 인증) · 캐릭터 기준 그림 선택 · 재고 쇼츠 12/11~12/18 첫 댓글 백필 · 인스타 12/14 실패 예약 1건 정리.
