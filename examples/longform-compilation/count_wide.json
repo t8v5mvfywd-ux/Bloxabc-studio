@@ -3,7 +3,7 @@
   "kind": "longform-compilation-wide",
   "channel": "BloxABC",
   "title_working": "Counting for Toddlers! 🔢 Count 1 to 10 with Coco (2-Minute Compilation)",
-  "note": "Compilation #4 (2026-12-28 duet): Count with Coco #1~#6 (ep-13·18·32·35·36·37), 1 to 10 in one pass. Shots written from queue.json scenes; check them against the originals (cfg + upload copy) before rendering — ep-32 counting TTS was sped up by hapi. Same 16:9 full-frame method as christmas_wide.json. 6 chapters, about 2:06. Portrait (TikTok/Reels) file: portrait_from_wide.py.",
+  "note": "Compilation #4 (2026-12-28 duet): Count with Coco #1~#6 (ep-13·18·32·35·36·37), 1 to 10 in one pass. Shots written from queue.json scenes; check them against the originals (cfg + upload copy) before rendering — ep-32 counting TTS was sped up by hapi. Same 16:9 full-frame method as christmas_wide.json. 6 chapters, about 2:06. Portrait (TikTok/Reels) file: portrait_from_wide.py. Updated 2026-12-29 hapi: file names for ep13/ep18 fixed; shots/colors/sub checked against cfg + upload copies + 24 centre stills (shots_estimated false).",
   "output_stem": "bloxabc_count_1to10_wide",
   "picture": "picture_count_w.mp4",
   "audio_mix": "mix_count.wav",
@@ -123,7 +123,7 @@
       "series": "COUNT WITH COCO",
       "series_no": 1,
       "source_ep": "ep-13",
-      "file": "roblox-english-ep13-count-with-coco1.mp4",
+      "file": "roblox-english-ep13-count-coco.mp4",
       "shoot_cuts": [
         4.0,
         9.0,
@@ -135,13 +135,13 @@
         "ep13_s3.png",
         "ep13_s4.png"
       ],
-      "shots_estimated": true,
-      "shots_checked": "",
+      "shots_estimated": false,
+      "shots_checked": "2026-12-29 (하피: 원본 cfg·업로드 카피·중앙 스틸 24장 대조)",
       "shots": [
         {
           "kind": "letters",
           "letters": "123",
-          "sub": "Count with us!",
+          "sub": "Count with Coco!",
           "colors": [
             "red",
             "blue",
@@ -164,7 +164,7 @@
           "kind": "word",
           "text": "THREE DUCKS",
           "size": 170,
-          "color": "yellow"
+          "color": "orange"
         }
       ]
     },
@@ -174,7 +174,7 @@
       "series": "COUNT WITH COCO",
       "series_no": 2,
       "source_ep": "ep-18",
-      "file": "roblox-english-ep18-count-with-coco2.mp4",
+      "file": "roblox-english-ep18-count-coco2.mp4",
       "shoot_cuts": [
         4.0,
         9.0,
@@ -186,13 +186,13 @@
         "ep18_s3.png",
         "ep18_s4.png"
       ],
-      "shots_estimated": true,
-      "shots_checked": "",
+      "shots_estimated": false,
+      "shots_checked": "2026-12-29 (하피: 원본 cfg·업로드 카피·중앙 스틸 24장 대조)",
       "shots": [
         {
           "kind": "letters",
           "letters": "45",
-          "sub": "Count with us!",
+          "sub": "Count with Coco!",
           "colors": [
             "yellow",
             "blue"
@@ -202,19 +202,19 @@
           "kind": "word",
           "text": "FOUR STARS",
           "size": 180,
-          "color": "yellow"
+          "color": "red"
         },
         {
           "kind": "word",
           "text": "FIVE CARS",
           "size": 180,
-          "color": "red"
+          "color": "blue"
         },
         {
           "kind": "word",
-          "text": "1 TO 5!",
-          "size": 190,
-          "color": "green"
+          "text": "1 2 3 4 5",
+          "size": 180,
+          "color": "orange"
         }
       ]
     },
@@ -236,13 +236,13 @@
         "ep32_s3.png",
         "ep32_s4.png"
       ],
-      "shots_estimated": true,
-      "shots_checked": "",
+      "shots_estimated": false,
+      "shots_checked": "2026-12-29 (하피: 원본 cfg·업로드 카피·중앙 스틸 24장 대조)",
       "shots": [
         {
           "kind": "letters",
           "letters": "67",
-          "sub": "Count with us!",
+          "sub": "Count with Coco!",
           "colors": [
             "orange",
             "green"
@@ -258,13 +258,13 @@
           "kind": "word",
           "text": "SEVEN BELLS",
           "size": 170,
-          "color": "green"
+          "color": "blue"
         },
         {
           "kind": "word",
-          "text": "1 TO 7!",
+          "text": "1 TO 7",
           "size": 190,
-          "color": "purple"
+          "color": "pink"
         }
       ]
     },
@@ -286,8 +286,8 @@
         "ep35_s3.png",
         "ep35_s4.png"
       ],
-      "shots_estimated": true,
-      "shots_checked": "",
+      "shots_estimated": false,
+      "shots_checked": "2026-12-29 (하피: 원본 cfg·업로드 카피·중앙 스틸 24장 대조)",
       "shots": [
         {
           "kind": "letters",
@@ -301,19 +301,19 @@
           "kind": "word",
           "text": "EIGHT SNOWFLAKES",
           "size": 130,
-          "color": "blue"
+          "color": "orange"
         },
         {
           "kind": "word",
           "text": "5 + 3 = 8",
           "size": 180,
-          "color": "mint"
+          "color": "blue"
         },
         {
           "kind": "word",
-          "text": "1 TO 8!",
+          "text": "1 TO 8",
           "size": 190,
-          "color": "purple"
+          "color": "pink"
         }
       ]
     },
@@ -335,8 +335,8 @@
         "ep36_s3.png",
         "ep36_s4.png"
       ],
-      "shots_estimated": true,
-      "shots_checked": "",
+      "shots_estimated": false,
+      "shots_checked": "2026-12-29 (하피: 원본 cfg·업로드 카피·중앙 스틸 24장 대조)",
       "shots": [
         {
           "kind": "letters",
@@ -356,13 +356,13 @@
           "kind": "word",
           "text": "5 + 4 = 9",
           "size": 180,
-          "color": "mint"
+          "color": "blue"
         },
         {
           "kind": "word",
-          "text": "1 TO 9!",
+          "text": "1 TO 9",
           "size": 190,
-          "color": "purple"
+          "color": "pink"
         }
       ]
     },
@@ -384,12 +384,12 @@
         "ep37_s3.png",
         "ep37_s4.png"
       ],
-      "shots_estimated": true,
-      "shots_checked": "",
+      "shots_estimated": false,
+      "shots_checked": "2026-12-29 (하피: 원본 cfg·업로드 카피·중앙 스틸 24장 대조)",
       "shots": [
         {
           "kind": "wordsub",
-          "text": "10",
+          "text": "TEN!",
           "size": 220,
           "color": "red",
           "sub": "We made it to ten!"
@@ -398,19 +398,19 @@
           "kind": "word",
           "text": "1 2 3 4 5",
           "size": 180,
-          "color": "orange"
+          "color": "red"
         },
         {
           "kind": "word",
           "text": "6 7 8 9 10",
           "size": 180,
-          "color": "green"
+          "color": "blue"
         },
         {
           "kind": "word",
           "text": "5 + 5 = 10",
           "size": 180,
-          "color": "purple"
+          "color": "pink"
         }
       ]
     }

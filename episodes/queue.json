@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T07:30:00+09:00",
+  "updated_at": "2026-12-29T08:00:00+09:00",
   "updated_by": "hapi",
   "brand": {
     "channel": "BloxABC",
@@ -4526,7 +4526,7 @@
         "tiktok": "08:00",
         "instagram": "08:00"
       },
-      "status": "ready",
+      "status": "scheduled",
       "date": "2026-12-29",
       "hook": "Badge `Colors #5` + three paint pots, red, yellow and blue, and one big empty glass bowl, Coco holding a paintbrush. 「Mix the colors!」",
       "scenes": [
@@ -4594,9 +4594,14 @@
         ]
       ],
       "cta": "Like & Follow to get smarter! 🧠 · Team Orange, Team Green or Team Purple? Comment below! 👇 · Next: Colors #6",
-      "notes": "[카피] 설명문: Red and yellow make orange! Mix colors with Bibo, Bobi and Coco 🎨🟠🟢🟣 / 해시태그: #shorts #colors #colormixing #colorsforkids #englishforkids #엄마표영어 #유아영어 / 틱톡 첫 댓글: Team 🟠, Team 🟢 or Team 🟣? 👇❤️ · ep-39(Colors #4) CTA 'Next: Colors #5'를 잇는 편. Colors가 유튜브 최강 축(Ep33 1,008회, 12/24 하피 기록)이라 08:00 편성. 3원색이 이미 나와서(#1) 이번엔 섞기로 한 단계 올림 — 'A and B... C!' 한 문장 구조로 짧게. 물감은 그릇 안에서만(지저분하거나 놀라는 느낌 없이). 마지막 'Purple!'은 17.2초 CTA 전에 끝나야 함. · 12/24 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 하루 2편(08:00·19:30 3채널 공통) 편성 유지 — 12/20 개편 후 하피가 13:30을 쓰지 않음. 12/24 하피 추천대로 12/26 이후 크리스마스 소재 정리, 겨울·새해 축. 12/21 주간 리포트대로 수수께끼·카운트다운 형식은 뺌. 캐릭터 v1: visual은 engine/characters.py still_prompt(scene, cast=등장 캐릭터)로 생성. #lego 태그 안 씀. · 12/29 듀엣 카피: CTA를 이모지 투표형으로(틱톡 댓글 7일 4건 +3, 모두 투표형 첫 댓글에서). 배지 글꼴이 이모지를 못 그려 색 이름은 글자로(ep-47 'Team Wet or Team Dry?'와 같은 방식). 순서도 다른 편처럼 Like & Follow 먼저.",
+      "notes": "[카피] 설명문: Red and yellow make orange! Mix colors with Bibo, Bobi and Coco 🎨🟠🟢🟣 / 해시태그: #shorts #colors #colormixing #colorsforkids #englishforkids #엄마표영어 #유아영어 / 틱톡 첫 댓글: Team 🟠, Team 🟢 or Team 🟣? 👇❤️ · ep-39(Colors #4) CTA 'Next: Colors #5'를 잇는 편. Colors가 유튜브 최강 축(Ep33 1,008회, 12/24 하피 기록)이라 08:00 편성. 3원색이 이미 나와서(#1) 이번엔 섞기로 한 단계 올림 — 'A and B... C!' 한 문장 구조로 짧게. 물감은 그릇 안에서만(지저분하거나 놀라는 느낌 없이). 마지막 'Purple!'은 17.2초 CTA 전에 끝나야 함. · 12/24 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 하루 2편(08:00·19:30 3채널 공통) 편성 유지 — 12/20 개편 후 하피가 13:30을 쓰지 않음. 12/24 하피 추천대로 12/26 이후 크리스마스 소재 정리, 겨울·새해 축. 12/21 주간 리포트대로 수수께끼·카운트다운 형식은 뺌. 캐릭터 v1: visual은 engine/characters.py still_prompt(scene, cast=등장 캐릭터)로 생성. #lego 태그 안 씀. · 12/29 듀엣 카피: CTA를 이모지 투표형으로(틱톡 댓글 7일 4건 +3, 모두 투표형 첫 댓글에서). 배지 글꼴이 이모지를 못 그려 색 이름은 글자로(ep-47 'Team Wet or Team Dry?'와 같은 방식). 순서도 다른 편처럼 Like & Follow 먼저. · 12/29 하피: 19초 루프형 제작(work/d29a, 4클립 4·5·5·5초), 19.000s·-14.1 LUFS·ASR 일치. 3채널 08:00 KST 예약(YouTube A6oNbZbRXtg · 재생목록 Colors). CTA 질문은 이모지 없이 글자만(Team Orange, Team Green or Team Purple?).",
       "playlist": "Colors",
-      "char_lock": "v1"
+      "char_lock": "v1",
+      "links": {
+        "youtube": "https://youtube.com/shorts/A6oNbZbRXtg",
+        "tiktok": "scheduled 2026-12-29 08:00 KST",
+        "instagram": "scheduled 2026-12-29 08:00 KST"
+      }
     },
     {
       "id": "ep-50",
@@ -4608,7 +4613,7 @@
         "tiktok": "19:30",
         "instagram": "19:30"
       },
-      "status": "ready",
+      "status": "scheduled",
       "date": "2026-12-29",
       "hook": "Badge `Mystery Box #5` + Bobi nudging a big white box with pink stripes and a gold bow by the snowy window. 「What's in the box?」",
       "scenes": [
@@ -4684,9 +4689,14 @@
         ]
       ],
       "cta": "Like & Follow to get smarter! 🧠 · Open Box #5 on our site! (link in profile) · Next: Mystery Box #6 🎁",
-      "notes": "[카피] 설명문: What's in the striped box? Listen, look at the shadow, and guess in 3 seconds! 🎁🐷 / 해시태그: #shorts #guessinggame #farmanimals #englishforkids #kidslearning #엄마표영어 #유아영어 / 틱톡 첫 댓글: Did you guess before 1? Comment 🐷 if you got it! 👇❤️ · ep-42(Mystery Box #4, 양) CTA 'Next: Mystery Box #5'를 잇는 편, 구조·타이밍 Ep 30·42 그대로(소리 → 그림자 → 3초 → 단어 하나). 사이트 games/mystery-box.html Box #5 = 돼지(pig, 'Oink, oink!', 담당 Bobi)와 맞춤 — 그래서 훅에서 Bobi가 상자를 밂. 첫 프레임과 4초 장면에 돼지가 보이면 안 됨. 크리스마스 트리 대신 눈 오는 창가. · 12/24 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 하루 2편(08:00·19:30 3채널 공통) 편성 유지 — 12/20 개편 후 하피가 13:30을 쓰지 않음. 12/24 하피 추천대로 12/26 이후 크리스마스 소재 정리, 겨울·새해 축. 12/21 주간 리포트대로 수수께끼·카운트다운 형식은 뺌. 캐릭터 v1: visual은 engine/characters.py still_prompt(scene, cast=등장 캐릭터)로 생성. #lego 태그 안 씀. · 12/29 듀엣 카피: 제목에 상자 이름('Striped Box')을 넣어 ep-58(같은 형식 #6)과 겹치지 않게. 답(돼지)은 제목에 안 씀. 대본·장면은 그대로.",
+      "notes": "[카피] 설명문: What's in the striped box? Listen, look at the shadow, and guess in 3 seconds! 🎁🐷 / 해시태그: #shorts #guessinggame #farmanimals #englishforkids #kidslearning #엄마표영어 #유아영어 / 틱톡 첫 댓글: Did you guess before 1? Comment 🐷 if you got it! 👇❤️ · ep-42(Mystery Box #4, 양) CTA 'Next: Mystery Box #5'를 잇는 편, 구조·타이밍 Ep 30·42 그대로(소리 → 그림자 → 3초 → 단어 하나). 사이트 games/mystery-box.html Box #5 = 돼지(pig, 'Oink, oink!', 담당 Bobi)와 맞춤 — 그래서 훅에서 Bobi가 상자를 밂. 첫 프레임과 4초 장면에 돼지가 보이면 안 됨. 크리스마스 트리 대신 눈 오는 창가. · 12/24 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 하루 2편(08:00·19:30 3채널 공통) 편성 유지 — 12/20 개편 후 하피가 13:30을 쓰지 않음. 12/24 하피 추천대로 12/26 이후 크리스마스 소재 정리, 겨울·새해 축. 12/21 주간 리포트대로 수수께끼·카운트다운 형식은 뺌. 캐릭터 v1: visual은 engine/characters.py still_prompt(scene, cast=등장 캐릭터)로 생성. #lego 태그 안 씀. · 12/29 듀엣 카피: 제목에 상자 이름('Striped Box')을 넣어 ep-58(같은 형식 #6)과 겹치지 않게. 답(돼지)은 제목에 안 씀. 대본·장면은 그대로. · 12/29 하피: 74초 미로테일식 5단계 스토리 쇼츠로 확장 제작(work/d29b, 15클립 5×9·3·5·5·5·4·7초, 나레이션 38+2줄). 돼지 실물은 0:58 클립 13부터 공개(1~12는 그림자만). 74.000s·-14.1 LUFS·ASR 일치. 유튜브 제목은 브리프의 94자 제목 사용. 3채널 19:30 KST 예약(YouTube y2e5lwWSwHs · 재생목록 Mystery Box). 경량본 crf25 23.3MB.",
       "playlist": "Mystery Box",
-      "char_lock": "v1"
+      "char_lock": "v1",
+      "links": {
+        "youtube": "https://youtube.com/shorts/y2e5lwWSwHs",
+        "tiktok": "scheduled 2026-12-29 19:30 KST",
+        "instagram": "scheduled 2026-12-29 19:30 KST"
+      }
     },
     {
       "id": "ep-51",
