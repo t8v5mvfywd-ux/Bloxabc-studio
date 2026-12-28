@@ -4593,14 +4593,14 @@
           "Purple!"
         ]
       ],
-      "cta": "Which color is your favorite? Comment! 👇 · Like & Follow · Next: Colors #6",
-      "notes": "[카피] 설명문: Red and yellow make orange! Mix colors with Bibo, Bobi and Coco 🎨🟠🟢🟣 / 해시태그: #shorts #colors #colormixing #colorsforkids #englishforkids #엄마표영어 #유아영어 / 틱톡 첫 댓글: Team 🟠, Team 🟢 or Team 🟣? 👇❤️ · ep-39(Colors #4) CTA 'Next: Colors #5'를 잇는 편. Colors가 유튜브 최강 축(Ep33 1,008회, 12/24 하피 기록)이라 08:00 편성. 3원색이 이미 나와서(#1) 이번엔 섞기로 한 단계 올림 — 'A and B... C!' 한 문장 구조로 짧게. 물감은 그릇 안에서만(지저분하거나 놀라는 느낌 없이). 마지막 'Purple!'은 17.2초 CTA 전에 끝나야 함. · 12/24 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 하루 2편(08:00·19:30 3채널 공통) 편성 유지 — 12/20 개편 후 하피가 13:30을 쓰지 않음. 12/24 하피 추천대로 12/26 이후 크리스마스 소재 정리, 겨울·새해 축. 12/21 주간 리포트대로 수수께끼·카운트다운 형식은 뺌. 캐릭터 v1: visual은 engine/characters.py still_prompt(scene, cast=등장 캐릭터)로 생성. #lego 태그 안 씀.",
+      "cta": "Like & Follow to get smarter! 🧠 · Team Orange, Team Green or Team Purple? Comment below! 👇 · Next: Colors #6",
+      "notes": "[카피] 설명문: Red and yellow make orange! Mix colors with Bibo, Bobi and Coco 🎨🟠🟢🟣 / 해시태그: #shorts #colors #colormixing #colorsforkids #englishforkids #엄마표영어 #유아영어 / 틱톡 첫 댓글: Team 🟠, Team 🟢 or Team 🟣? 👇❤️ · ep-39(Colors #4) CTA 'Next: Colors #5'를 잇는 편. Colors가 유튜브 최강 축(Ep33 1,008회, 12/24 하피 기록)이라 08:00 편성. 3원색이 이미 나와서(#1) 이번엔 섞기로 한 단계 올림 — 'A and B... C!' 한 문장 구조로 짧게. 물감은 그릇 안에서만(지저분하거나 놀라는 느낌 없이). 마지막 'Purple!'은 17.2초 CTA 전에 끝나야 함. · 12/24 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 하루 2편(08:00·19:30 3채널 공통) 편성 유지 — 12/20 개편 후 하피가 13:30을 쓰지 않음. 12/24 하피 추천대로 12/26 이후 크리스마스 소재 정리, 겨울·새해 축. 12/21 주간 리포트대로 수수께끼·카운트다운 형식은 뺌. 캐릭터 v1: visual은 engine/characters.py still_prompt(scene, cast=등장 캐릭터)로 생성. #lego 태그 안 씀. · 12/29 듀엣 카피: CTA를 이모지 투표형으로(틱톡 댓글 7일 4건 +3, 모두 투표형 첫 댓글에서). 배지 글꼴이 이모지를 못 그려 색 이름은 글자로(ep-47 'Team Wet or Team Dry?'와 같은 방식). 순서도 다른 편처럼 Like & Follow 먼저.",
       "playlist": "Colors",
       "char_lock": "v1"
     },
     {
       "id": "ep-50",
-      "title": "Guess the Animal for Toddlers! 🎁 What's in the Box? | Mystery Box #5 | BloxABC #shorts",
+      "title": "Guess the Animal for Toddlers! 🎁 Striped Box | Mystery Box #5 | BloxABC #shorts",
       "series": "Mystery Box",
       "target_age": "3-5",
       "platforms": {
@@ -4684,7 +4684,7 @@
         ]
       ],
       "cta": "Like & Follow to get smarter! 🧠 · Open Box #5 on our site! (link in profile) · Next: Mystery Box #6 🎁",
-      "notes": "[카피] 설명문: What's in the striped box? Listen, look at the shadow, and guess in 3 seconds! 🎁🐷 / 해시태그: #shorts #guessinggame #farmanimals #englishforkids #kidslearning #엄마표영어 #유아영어 / 틱톡 첫 댓글: Did you guess before 1? Comment 🐷 if you got it! 👇❤️ · ep-42(Mystery Box #4, 양) CTA 'Next: Mystery Box #5'를 잇는 편, 구조·타이밍 Ep 30·42 그대로(소리 → 그림자 → 3초 → 단어 하나). 사이트 games/mystery-box.html Box #5 = 돼지(pig, 'Oink, oink!', 담당 Bobi)와 맞춤 — 그래서 훅에서 Bobi가 상자를 밂. 첫 프레임과 4초 장면에 돼지가 보이면 안 됨. 크리스마스 트리 대신 눈 오는 창가. · 12/24 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 하루 2편(08:00·19:30 3채널 공통) 편성 유지 — 12/20 개편 후 하피가 13:30을 쓰지 않음. 12/24 하피 추천대로 12/26 이후 크리스마스 소재 정리, 겨울·새해 축. 12/21 주간 리포트대로 수수께끼·카운트다운 형식은 뺌. 캐릭터 v1: visual은 engine/characters.py still_prompt(scene, cast=등장 캐릭터)로 생성. #lego 태그 안 씀.",
+      "notes": "[카피] 설명문: What's in the striped box? Listen, look at the shadow, and guess in 3 seconds! 🎁🐷 / 해시태그: #shorts #guessinggame #farmanimals #englishforkids #kidslearning #엄마표영어 #유아영어 / 틱톡 첫 댓글: Did you guess before 1? Comment 🐷 if you got it! 👇❤️ · ep-42(Mystery Box #4, 양) CTA 'Next: Mystery Box #5'를 잇는 편, 구조·타이밍 Ep 30·42 그대로(소리 → 그림자 → 3초 → 단어 하나). 사이트 games/mystery-box.html Box #5 = 돼지(pig, 'Oink, oink!', 담당 Bobi)와 맞춤 — 그래서 훅에서 Bobi가 상자를 밂. 첫 프레임과 4초 장면에 돼지가 보이면 안 됨. 크리스마스 트리 대신 눈 오는 창가. · 12/24 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 하루 2편(08:00·19:30 3채널 공통) 편성 유지 — 12/20 개편 후 하피가 13:30을 쓰지 않음. 12/24 하피 추천대로 12/26 이후 크리스마스 소재 정리, 겨울·새해 축. 12/21 주간 리포트대로 수수께끼·카운트다운 형식은 뺌. 캐릭터 v1: visual은 engine/characters.py still_prompt(scene, cast=등장 캐릭터)로 생성. #lego 태그 안 씀. · 12/29 듀엣 카피: 제목에 상자 이름('Striped Box')을 넣어 ep-58(같은 형식 #6)과 겹치지 않게. 답(돼지)은 제목에 안 씀. 대본·장면은 그대로.",
       "playlist": "Mystery Box",
       "char_lock": "v1"
     },
@@ -4976,7 +4976,7 @@
     },
     {
       "id": "ep-54",
-      "title": "New Year Countdown for Toddlers! 🎆 10 to 1 | Count with Coco #8 | BloxABC #shorts",
+      "title": "New Year Countdown Story for Toddlers! 🎆 10 to 1 | Count with Coco #8 | BloxABC #shorts",
       "series": "Count with Coco",
       "target_age": "3-5",
       "platforms": {
@@ -5044,7 +5044,7 @@
         ]
       ],
       "cta": "Like & Follow to get smarter! 🧠 · Can you count down from ten? Comment 🎆! 👇 · Next: Count with Coco #9",
-      "notes": "[카피] 설명문: Ten, nine, eight... Happy New Year! Count down from 10 with Bibo, Bobi and Coco 🎆🔢 / 해시태그: #shorts #counting #newyear #numbersforkids #englishforkids #엄마표영어 #유아영어 / 틱톡 첫 댓글: Team 🎆 or Team 🎉? Can you count down from 10? 👇❤️ · ep-52(Count #7) CTA 'Next: Count with Coco #8'을 잇는 편. 12/31 저녁. 하피 12/27 추천('19:30은 새해 스토리, 카운트다운 10→1 변주')대로 거꾸로 세기 — 12/21 주간 리포트의 카운트다운 제외보다 최신 추천을 따름. Count가 틱톡 최강 축(Ep37 Count #6 1,177회). 불꽃은 창밖에 부드럽게만(큰 소리·번쩍임 없이). 세기 다섯 개씩 +20% TTS로 각 컷 전 종료. · [저녁 스토리] 12/26 정건 확정('적어도 1분 이상')에 따라 하피가 19:30 편을 65~90초 스토리(미로테일 5단계)로 늘림 — 아래 19초 장면은 그 뼈대이고, 5단계 제안: ① 0:00~0:10 규칙 1줄 'When Coco lights all ten blocks, the New Year comes!' ② 0:10~0:25 10·9·8 — 블록마다 겨울 사물 하나(스노글로브·장갑·핫초코) ③ 0:25~0:48 7·6·5·4 — 코코가 4에서 미끄러져 7로 돌아가는 실수 1회 + 3초 퀴즈 'What comes after four?' → 'Three!' ④ 0:48~0:58 'Ready? Three, two, one!' ⑤ 0:58~1:14 창밖 불꽃·'Happy New Year!' → 코코가 파티 모자 쓴 채 1 블록 위에서 잠드는 여운 + CTA. · 12/27 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 하루 2편(08:00·19:30 3채널 공통). 캐릭터 v1: visual은 engine/characters.py still_prompt(scene, cast=등장 캐릭터)로 생성. #lego 태그 안 씀. · 12/28 듀엣 카피: 제목 앞에 검색어 'New Year Countdown for Toddlers!'(12/31 시즌 검색어). 대본·장면은 그대로. · [이벤트 12/28] 틱톡 첫 댓글은 새해 1~10 챌린지 고정 댓글로 바꿔 달고 고정(문구·확인 사항: docs/campaigns/new-year-count-challenge.md 0절).",
+      "notes": "[카피] 설명문: Ten, nine, eight... Happy New Year! Count down from 10 with Bibo, Bobi and Coco 🎆🔢 / 해시태그: #shorts #counting #newyear #numbersforkids #englishforkids #엄마표영어 #유아영어 / 틱톡 첫 댓글: Team 🎆 or Team 🎉? Can you count down from 10? 👇❤️ · ep-52(Count #7) CTA 'Next: Count with Coco #8'을 잇는 편. 12/31 저녁. 하피 12/27 추천('19:30은 새해 스토리, 카운트다운 10→1 변주')대로 거꾸로 세기 — 12/21 주간 리포트의 카운트다운 제외보다 최신 추천을 따름. Count가 틱톡 최강 축(Ep37 Count #6 1,177회). 불꽃은 창밖에 부드럽게만(큰 소리·번쩍임 없이). 세기 다섯 개씩 +20% TTS로 각 컷 전 종료. · [저녁 스토리] 12/26 정건 확정('적어도 1분 이상')에 따라 하피가 19:30 편을 65~90초 스토리(미로테일 5단계)로 늘림 — 아래 19초 장면은 그 뼈대이고, 5단계 제안: ① 0:00~0:10 규칙 1줄 'When Coco lights all ten blocks, the New Year comes!' ② 0:10~0:25 10·9·8 — 블록마다 겨울 사물 하나(스노글로브·장갑·핫초코) ③ 0:25~0:48 7·6·5·4 — 코코가 4에서 미끄러져 7로 돌아가는 실수 1회 + 3초 퀴즈 'What comes after four?' → 'Three!' ④ 0:48~0:58 'Ready? Three, two, one!' ⑤ 0:58~1:14 창밖 불꽃·'Happy New Year!' → 코코가 파티 모자 쓴 채 1 블록 위에서 잠드는 여운 + CTA. · 12/27 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 하루 2편(08:00·19:30 3채널 공통). 캐릭터 v1: visual은 engine/characters.py still_prompt(scene, cast=등장 캐릭터)로 생성. #lego 태그 안 씀. · 12/28 듀엣 카피: 제목 앞에 검색어 'New Year Countdown for Toddlers!'(12/31 시즌 검색어). 대본·장면은 그대로. · [이벤트 12/28] 틱톡 첫 댓글은 새해 1~10 챌린지 고정 댓글로 바꿔 달고 고정(문구·확인 사항: docs/campaigns/new-year-count-challenge.md 0절). · 12/29 듀엣 카피: 19:30 74초 스토리 편이라 하피의 저녁 편 제목(ep-46·48 'Story')처럼 'Story'를 넣음. 대본·장면은 그대로.",
       "playlist": "Count with Coco",
       "char_lock": "v1"
     },
@@ -5129,14 +5129,14 @@
           "Good morning, Coco!"
         ]
       ],
-      "cta": "Which color is your favorite? Comment! 👇 · Like & Follow · Next: Colors #7",
-      "notes": "[카피] 설명문: Dark blue, pink, light blue! Watch the New Year sunrise colors with Bibo, Bobi and Coco 🌅 / 해시태그: #shorts #colors #colorsforkids #newyear #englishforkids #엄마표영어 #유아영어 / 틱톡 첫 댓글: Team 🔵, Team 🩷 or Team 🩵? 👇❤️ · ep-49(Colors #5) CTA 'Next: Colors #6'을 잇는 편. 1/1 아침 해돋이 소재. Colors가 유튜브 최강 축(Ep33 1,016회)이라 08:00. 분홍은 12/14 틱톡 전용 편에만 나와 유튜브·인스타에는 처음. dark/light 대비로 한 단계 올림. 밤하늘은 어둡지 않게 별로 밝힘. · 12/27 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 하루 2편(08:00·19:30 3채널 공통). 캐릭터 v1: visual은 engine/characters.py still_prompt(scene, cast=등장 캐릭터)로 생성. #lego 태그 안 씀.",
+      "cta": "Like & Follow to get smarter! 🧠 · Team Dark Blue, Team Pink or Team Light Blue? Comment below! 👇 · Next: Colors #7",
+      "notes": "[카피] 설명문: Dark blue, pink, light blue! Watch the New Year sunrise colors with Bibo, Bobi and Coco 🌅 / 해시태그: #shorts #colors #colorsforkids #newyear #englishforkids #엄마표영어 #유아영어 / 틱톡 첫 댓글: Team 🔵, Team 🩷 or Team 🩵? 👇❤️ · ep-49(Colors #5) CTA 'Next: Colors #6'을 잇는 편. 1/1 아침 해돋이 소재. Colors가 유튜브 최강 축(Ep33 1,016회)이라 08:00. 분홍은 12/14 틱톡 전용 편에만 나와 유튜브·인스타에는 처음. dark/light 대비로 한 단계 올림. 밤하늘은 어둡지 않게 별로 밝힘. · 12/27 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 하루 2편(08:00·19:30 3채널 공통). 캐릭터 v1: visual은 engine/characters.py still_prompt(scene, cast=등장 캐릭터)로 생성. #lego 태그 안 씀. · 12/29 듀엣 카피: CTA를 이모지 투표형으로(틱톡 댓글 7일 4건 +3, 모두 투표형 첫 댓글에서). 배지 글꼴이 이모지를 못 그려 색 이름은 글자로. 순서도 다른 편처럼 Like & Follow 먼저.",
       "playlist": "Colors",
       "char_lock": "v1"
     },
     {
       "id": "ep-56",
-      "title": "New Year Phonics for Toddlers! 🎩 H is for Hug | Phonics #13 | BloxABC #shorts",
+      "title": "New Year Phonics for Toddlers! 🎩 H is for Hug Story | Phonics #13 | BloxABC #shorts",
       "series": "Phonics Egg",
       "target_age": "3-5",
       "platforms": {
@@ -5236,7 +5236,7 @@
         ]
       ],
       "cta": "Like & Follow to get smarter! 🧠 · Team 🎩, Team 📯 or Team 🤗? Comment an emoji! 👇 · Next: Phonics #14 🥚",
-      "notes": "[카피] 설명문: H, H, H! Hat, horn and a big New Year hug from the phonics eggs 🥚🎩📯🤗 / 해시태그: #shorts #phonics #alphabet #abc #newyear #englishforkids #엄마표영어 #유아영어 / 틱톡 첫 댓글: Team 🎩, Team 📯 or Team 🤗? 👇❤️ · ep-48(Phonics #12, N) CTA 'Next: Phonics #13'을 잇는 편, '한 글자 세 단어' 구조. 1/1 저녁 새해 편. 'H'는 en-US TTS로 'aitch' — ASR에서 흔들리면 'Letter H!'로. 파티 나팔은 부드러운 소리만. 마지막 'Happy New Year!'는 17.2초 CTA 전에 끝나야 함. · [저녁 스토리] 12/26 정건 확정('적어도 1분 이상')에 따라 하피가 19:30 편을 65~90초 스토리(미로테일 5단계)로 늘림 — 아래 19초 장면은 그 뼈대이고, 5단계 제안: ① 0:00~0:10 규칙 1줄 'Three H-eggs hide New Year surprises! Open them all before the party starts!' ② 0:10~0:25 첫 알 → HAT 코코 머리에 착지 ③ 0:25~0:48 두 번째 알 → HORN, 코코가 나팔을 불다 모자가 날아가는 실수 1회 + 3초 퀴즈 'Which word starts with H — Hat or Cat?' → 'Hat!' ④ 0:48~0:58 세 번째 큰 알 들썩 'Ready? Five, four, three, two, one!' ⑤ 0:58~1:14 하트가 터지며 HUG → 'H is for hat, horn and hug!' + 코코가 모자를 Bibo에게 씌워 주는 여운 + CTA. · 12/27 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 하루 2편(08:00·19:30 3채널 공통). 캐릭터 v1: visual은 engine/characters.py still_prompt(scene, cast=등장 캐릭터)로 생성. #lego 태그 안 씀.",
+      "notes": "[카피] 설명문: H, H, H! Hat, horn and a big New Year hug from the phonics eggs 🥚🎩📯🤗 / 해시태그: #shorts #phonics #alphabet #abc #newyear #englishforkids #엄마표영어 #유아영어 / 틱톡 첫 댓글: Team 🎩, Team 📯 or Team 🤗? 👇❤️ · ep-48(Phonics #12, N) CTA 'Next: Phonics #13'을 잇는 편, '한 글자 세 단어' 구조. 1/1 저녁 새해 편. 'H'는 en-US TTS로 'aitch' — ASR에서 흔들리면 'Letter H!'로. 파티 나팔은 부드러운 소리만. 마지막 'Happy New Year!'는 17.2초 CTA 전에 끝나야 함. · [저녁 스토리] 12/26 정건 확정('적어도 1분 이상')에 따라 하피가 19:30 편을 65~90초 스토리(미로테일 5단계)로 늘림 — 아래 19초 장면은 그 뼈대이고, 5단계 제안: ① 0:00~0:10 규칙 1줄 'Three H-eggs hide New Year surprises! Open them all before the party starts!' ② 0:10~0:25 첫 알 → HAT 코코 머리에 착지 ③ 0:25~0:48 두 번째 알 → HORN, 코코가 나팔을 불다 모자가 날아가는 실수 1회 + 3초 퀴즈 'Which word starts with H — Hat or Cat?' → 'Hat!' ④ 0:48~0:58 세 번째 큰 알 들썩 'Ready? Five, four, three, two, one!' ⑤ 0:58~1:14 하트가 터지며 HUG → 'H is for hat, horn and hug!' + 코코가 모자를 Bibo에게 씌워 주는 여운 + CTA. · 12/27 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 하루 2편(08:00·19:30 3채널 공통). 캐릭터 v1: visual은 engine/characters.py still_prompt(scene, cast=등장 캐릭터)로 생성. #lego 태그 안 씀. · 12/29 듀엣 카피: 19:30 74초 스토리 편이라 하피의 저녁 편 제목(ep-46·48 'Story')처럼 'Story'를 넣음. 대본·장면은 그대로.",
       "playlist": "Phonics Egg",
       "char_lock": "v1"
     },
@@ -5324,7 +5324,7 @@
     },
     {
       "id": "ep-58",
-      "title": "Guess the Animal for Toddlers! 🎁 What's in the Box? | Mystery Box #6 | BloxABC #shorts",
+      "title": "Guess the Animal Story for Toddlers! 🎁 Blue Dotted Box | Mystery Box #6 | BloxABC #shorts",
       "series": "Mystery Box",
       "target_age": "3-5",
       "platforms": {
@@ -5404,7 +5404,7 @@
         ]
       ],
       "cta": "Like & Follow to get smarter! 🧠 · Open Box #6 on our site! (link in profile) · Next: Mystery Box #7 🎁",
-      "notes": "[카피] 설명문: Woof, woof! What's in the box? Coco finds a new friend! 🎁🐶 / 해시태그: #shorts #guessinggame #animals #englishforkids #kidslearning #엄마표영어 #유아영어 / 틱톡 첫 댓글: Did you guess before 1? Comment 🐶 if you got it! 👇❤️ · ep-50(Mystery Box #5, 돼지) CTA 'Next: Mystery Box #6'을 잇는 편, 구조·타이밍 같음. 사이트 games/mystery-box.html Box #6 = 강아지(dog, 'Woof, woof!', 담당 Coco)와 맞춤 — 그래서 훅에서 Coco가 상자를 밂. 새 강아지는 갈색 몸·파란 목걸이로 Coco(크림 몸·노란 귀·빨간 목걸이)와 확실히 다르게. 사이트 Box는 6개까지라 #7부터는 사이트 언급 빼거나 사이트에 Box 7 추가 필요(듀엣 작업). · [저녁 스토리] 12/26 정건 확정('적어도 1분 이상')에 따라 하피가 19:30 편을 65~90초 스토리(미로테일 5단계)로 늘림 — 아래 19초 장면은 그 뼈대이고, 5단계 제안: ① 0:00~0:10 규칙 1줄 'Listen, look, and guess before the box opens!' ② 0:10~0:25 소리 힌트 'Woof, woof!' — 코코가 자기 소리인 줄 알고 따라 짖음 ③ 0:25~0:48 그림자 힌트(펄럭 귀·짧은 꼬리) + 코코가 상자를 열려다 리본에 감기는 실수 1회 + 3초 퀴즈 'Is it a cat or a dog?' ④ 0:48~0:58 'Ready? Five, four, three, two, one!' ⑤ 0:58~1:14 'It's a dog!' 새 친구와 코코가 같이 꼬리 흔들며 상자 안에서 잠드는 여운 + CTA. · 12/27 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 하루 2편(08:00·19:30 3채널 공통). 캐릭터 v1: visual은 engine/characters.py still_prompt(scene, cast=등장 캐릭터)로 생성. #lego 태그 안 씀.",
+      "notes": "[카피] 설명문: Woof, woof! What's in the box? Coco finds a new friend! 🎁🐶 / 해시태그: #shorts #guessinggame #animals #englishforkids #kidslearning #엄마표영어 #유아영어 / 틱톡 첫 댓글: Did you guess before 1? Comment 🐶 if you got it! 👇❤️ · ep-50(Mystery Box #5, 돼지) CTA 'Next: Mystery Box #6'을 잇는 편, 구조·타이밍 같음. 사이트 games/mystery-box.html Box #6 = 강아지(dog, 'Woof, woof!', 담당 Coco)와 맞춤 — 그래서 훅에서 Coco가 상자를 밂. 새 강아지는 갈색 몸·파란 목걸이로 Coco(크림 몸·노란 귀·빨간 목걸이)와 확실히 다르게. 사이트 Box는 6개까지라 #7부터는 사이트 언급 빼거나 사이트에 Box 7 추가 필요(듀엣 작업). · [저녁 스토리] 12/26 정건 확정('적어도 1분 이상')에 따라 하피가 19:30 편을 65~90초 스토리(미로테일 5단계)로 늘림 — 아래 19초 장면은 그 뼈대이고, 5단계 제안: ① 0:00~0:10 규칙 1줄 'Listen, look, and guess before the box opens!' ② 0:10~0:25 소리 힌트 'Woof, woof!' — 코코가 자기 소리인 줄 알고 따라 짖음 ③ 0:25~0:48 그림자 힌트(펄럭 귀·짧은 꼬리) + 코코가 상자를 열려다 리본에 감기는 실수 1회 + 3초 퀴즈 'Is it a cat or a dog?' ④ 0:48~0:58 'Ready? Five, four, three, two, one!' ⑤ 0:58~1:14 'It's a dog!' 새 친구와 코코가 같이 꼬리 흔들며 상자 안에서 잠드는 여운 + CTA. · 12/27 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 하루 2편(08:00·19:30 3채널 공통). 캐릭터 v1: visual은 engine/characters.py still_prompt(scene, cast=등장 캐릭터)로 생성. #lego 태그 안 씀. · 12/29 듀엣 카피: 19:30 74초 스토리 편이라 'Story'를 넣고, 상자 이름('Blue Dotted Box')으로 ep-50과 제목이 겹치지 않게. 답(강아지)은 제목에 안 씀. 대본·장면은 그대로.",
       "playlist": "Mystery Box",
       "char_lock": "v1"
     }
