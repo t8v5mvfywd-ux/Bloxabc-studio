@@ -43,11 +43,18 @@ SCENES = {
     8: "snowy winter village at golden hour, wooden log cabin, snow covered pine trees, soft blue sky",
     9: "toy-block park with green grass, block trees, playground slide, balloons and paint buckets, blue sky",
     11: "bright toy-block house kitchen, pastel block cabinets, a big window with blue sky, a kite and a toy lion nearby",
+    13: "bright toy-block park with green grass, block trees, a red apple tree, a ball and a small pond with ducks, blue sky",
+    18: "toy-block park at dusk with twinkling stars in the sky, a grey toy road with small colorful toy cars, block trees",
+    32: "cozy toy-block kitchen with a plate of gingerbread cookies, golden jingle bells hanging in a row, warm light",
+    35: "snowy toy-block park with falling snowflakes, snow covered block trees, pale blue winter sky",
+    36: "cozy living room with a brick fireplace, Christmas stockings hanging on the mantel, warm light",
+    37: "cozy living room with a decorated Christmas tree and wrapped presents under it, warm light",
     16: "snowy toy-block park, a friendly snowman, snow covered block trees, soft falling snow, pale blue winter sky",
 }
 
 EPS = list(range(1, 10)) + [11, 16]          # 11 = J K L, 16 = M N O (Phonics Egg A~O compilation)
-JOBS = {n: [(f"s{i}", n) for i in (1, 2, 3, 4)] for n in EPS}
+EXTRA_EPS = [13, 18, 32, 35, 36, 37]          # Count with Coco #1~#6 (compilation #4) — only when named, never in "all"
+JOBS = {n: [(f"s{i}", n) for i in (1, 2, 3, 4)] for n in EPS + EXTRA_EPS}
 
 
 def gen(ep, shot, scene_ep):

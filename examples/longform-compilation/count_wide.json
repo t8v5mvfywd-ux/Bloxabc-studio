@@ -1,0 +1,447 @@
+{
+  "schema_version": 1,
+  "kind": "longform-compilation-wide",
+  "channel": "BloxABC",
+  "title_working": "Counting for Toddlers! 🔢 Count 1 to 10 with Coco (2-Minute Compilation)",
+  "note": "Compilation #4 (2026-12-28 duet): Count with Coco #1~#6 (ep-13·18·32·35·36·37), 1 to 10 in one pass. Shots written from queue.json scenes; check them against the originals (cfg + upload copy) before rendering — ep-32 counting TTS was sped up by hapi. Same 16:9 full-frame method as christmas_wide.json. 6 chapters, about 2:06. Portrait (TikTok/Reels) file: portrait_from_wide.py.",
+  "output_stem": "bloxabc_count_1to10_wide",
+  "picture": "picture_count_w.mp4",
+  "audio_mix": "mix_count.wav",
+  "spec": {
+    "fps": 30,
+    "width": 1920,
+    "height": 1080,
+    "video_codec": "h264 high, yuv420p, crf 18",
+    "audio_codec": "aac-lc 48kHz stereo 192kbps",
+    "lufs_target": -14.0,
+    "true_peak_target_dbtp": -1.0
+  },
+  "timing": {
+    "intro_s": 3.9,
+    "episode_s": 19.0,
+    "chapter_bumper_s": 0.8,
+    "outro_s": 4.2
+  },
+  "layout": {
+    "caption_y": 872,
+    "caption_max_w": 1600,
+    "safe_top": 60,
+    "safe_bottom": 1010
+  },
+  "palette": {
+    "coral": [
+      255,
+      92,
+      92
+    ],
+    "yellow": [
+      255,
+      205,
+      60
+    ],
+    "green": [
+      86,
+      200,
+      120
+    ],
+    "blue": [
+      72,
+      149,
+      255
+    ],
+    "purple": [
+      160,
+      120,
+      240
+    ],
+    "mint": [
+      94,
+      214,
+      190
+    ],
+    "pink": [
+      255,
+      148,
+      190
+    ],
+    "orange": [
+      255,
+      152,
+      62
+    ],
+    "red": [
+      255,
+      72,
+      72
+    ],
+    "ink": [
+      28,
+      42,
+      66
+    ]
+  },
+  "intro": {
+    "l1": [
+      "BIBO, BOBI & COCO'S",
+      "coral"
+    ],
+    "l2": [
+      "COUNT",
+      "green"
+    ],
+    "l3": [
+      "1 TO 10!",
+      "orange"
+    ],
+    "chips": [
+      [
+        "APPLES",
+        "red"
+      ],
+      [
+        "SNOWFLAKES",
+        "blue"
+      ],
+      [
+        "PRESENTS",
+        "purple"
+      ]
+    ]
+  },
+  "audio": {
+    "intro_tts": "tts_count_intro.mp3",
+    "outro_tts": "tts_count_outro.mp3"
+  },
+  "tts_lines": {
+    "tts_count_intro.mp3": "Let's count with Coco! One to ten!",
+    "tts_count_outro.mp3": "Great counting! See you tomorrow!"
+  },
+  "chapters": [
+    {
+      "n": 1,
+      "title": "1 2 3",
+      "series": "COUNT WITH COCO",
+      "series_no": 1,
+      "source_ep": "ep-13",
+      "file": "roblox-english-ep13-count-with-coco1.mp4",
+      "shoot_cuts": [
+        4.0,
+        9.0,
+        14.0
+      ],
+      "plates": [
+        "ep13_s1.png",
+        "ep13_s2.png",
+        "ep13_s3.png",
+        "ep13_s4.png"
+      ],
+      "shots_estimated": true,
+      "shots_checked": "",
+      "shots": [
+        {
+          "kind": "letters",
+          "letters": "123",
+          "sub": "Count with us!",
+          "colors": [
+            "red",
+            "blue",
+            "yellow"
+          ]
+        },
+        {
+          "kind": "word",
+          "text": "ONE APPLE",
+          "size": 180,
+          "color": "red"
+        },
+        {
+          "kind": "word",
+          "text": "TWO BALLS",
+          "size": 180,
+          "color": "blue"
+        },
+        {
+          "kind": "word",
+          "text": "THREE DUCKS",
+          "size": 170,
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "4 5",
+      "series": "COUNT WITH COCO",
+      "series_no": 2,
+      "source_ep": "ep-18",
+      "file": "roblox-english-ep18-count-with-coco2.mp4",
+      "shoot_cuts": [
+        4.0,
+        9.0,
+        14.0
+      ],
+      "plates": [
+        "ep18_s1.png",
+        "ep18_s2.png",
+        "ep18_s3.png",
+        "ep18_s4.png"
+      ],
+      "shots_estimated": true,
+      "shots_checked": "",
+      "shots": [
+        {
+          "kind": "letters",
+          "letters": "45",
+          "sub": "Count with us!",
+          "colors": [
+            "yellow",
+            "blue"
+          ]
+        },
+        {
+          "kind": "word",
+          "text": "FOUR STARS",
+          "size": 180,
+          "color": "yellow"
+        },
+        {
+          "kind": "word",
+          "text": "FIVE CARS",
+          "size": 180,
+          "color": "red"
+        },
+        {
+          "kind": "word",
+          "text": "1 TO 5!",
+          "size": 190,
+          "color": "green"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "6 7",
+      "series": "COUNT WITH COCO",
+      "series_no": 3,
+      "source_ep": "ep-32",
+      "file": "roblox-english-ep32-count-with-coco3.mp4",
+      "shoot_cuts": [
+        4.0,
+        9.0,
+        14.0
+      ],
+      "plates": [
+        "ep32_s1.png",
+        "ep32_s2.png",
+        "ep32_s3.png",
+        "ep32_s4.png"
+      ],
+      "shots_estimated": true,
+      "shots_checked": "",
+      "shots": [
+        {
+          "kind": "letters",
+          "letters": "67",
+          "sub": "Count with us!",
+          "colors": [
+            "orange",
+            "green"
+          ]
+        },
+        {
+          "kind": "word",
+          "text": "SIX COOKIES",
+          "size": 170,
+          "color": "orange"
+        },
+        {
+          "kind": "word",
+          "text": "SEVEN BELLS",
+          "size": 170,
+          "color": "green"
+        },
+        {
+          "kind": "word",
+          "text": "1 TO 7!",
+          "size": 190,
+          "color": "purple"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "8",
+      "series": "COUNT WITH COCO",
+      "series_no": 4,
+      "source_ep": "ep-35",
+      "file": "roblox-english-ep35-count-with-coco4.mp4",
+      "shoot_cuts": [
+        4.0,
+        9.0,
+        14.0
+      ],
+      "plates": [
+        "ep35_s1.png",
+        "ep35_s2.png",
+        "ep35_s3.png",
+        "ep35_s4.png"
+      ],
+      "shots_estimated": true,
+      "shots_checked": "",
+      "shots": [
+        {
+          "kind": "letters",
+          "letters": "8",
+          "sub": "Count with us!",
+          "colors": [
+            "blue"
+          ]
+        },
+        {
+          "kind": "word",
+          "text": "EIGHT SNOWFLAKES",
+          "size": 130,
+          "color": "blue"
+        },
+        {
+          "kind": "word",
+          "text": "5 + 3 = 8",
+          "size": 180,
+          "color": "mint"
+        },
+        {
+          "kind": "word",
+          "text": "1 TO 8!",
+          "size": 190,
+          "color": "purple"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "9",
+      "series": "COUNT WITH COCO",
+      "series_no": 5,
+      "source_ep": "ep-36",
+      "file": "roblox-english-ep36-count-with-coco5.mp4",
+      "shoot_cuts": [
+        4.0,
+        9.0,
+        14.0
+      ],
+      "plates": [
+        "ep36_s1.png",
+        "ep36_s2.png",
+        "ep36_s3.png",
+        "ep36_s4.png"
+      ],
+      "shots_estimated": true,
+      "shots_checked": "",
+      "shots": [
+        {
+          "kind": "letters",
+          "letters": "9",
+          "sub": "Count with us!",
+          "colors": [
+            "red"
+          ]
+        },
+        {
+          "kind": "word",
+          "text": "NINE STOCKINGS",
+          "size": 140,
+          "color": "red"
+        },
+        {
+          "kind": "word",
+          "text": "5 + 4 = 9",
+          "size": 180,
+          "color": "mint"
+        },
+        {
+          "kind": "word",
+          "text": "1 TO 9!",
+          "size": 190,
+          "color": "purple"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "10",
+      "series": "COUNT WITH COCO",
+      "series_no": 6,
+      "source_ep": "ep-37",
+      "file": "roblox-english-ep37-count-with-coco6.mp4",
+      "shoot_cuts": [
+        4.0,
+        9.0,
+        14.0
+      ],
+      "plates": [
+        "ep37_s1.png",
+        "ep37_s2.png",
+        "ep37_s3.png",
+        "ep37_s4.png"
+      ],
+      "shots_estimated": true,
+      "shots_checked": "",
+      "shots": [
+        {
+          "kind": "wordsub",
+          "text": "10",
+          "size": 220,
+          "color": "red",
+          "sub": "We made it to ten!"
+        },
+        {
+          "kind": "word",
+          "text": "1 2 3 4 5",
+          "size": 180,
+          "color": "orange"
+        },
+        {
+          "kind": "word",
+          "text": "6 7 8 9 10",
+          "size": 180,
+          "color": "green"
+        },
+        {
+          "kind": "word",
+          "text": "5 + 5 = 10",
+          "size": 180,
+          "color": "purple"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "headline": "GREAT COUNTING!",
+    "sub": "You counted to ten!",
+    "chips": [
+      [
+        "APPLE",
+        "red"
+      ],
+      [
+        "STAR",
+        "yellow"
+      ],
+      [
+        "COOKIE",
+        "orange"
+      ],
+      [
+        "BELL",
+        "green"
+      ],
+      [
+        "PRESENT",
+        "purple"
+      ]
+    ],
+    "line": "New shorts every day at 8 AM!",
+    "cta": "SEE YOU TOMORROW!",
+    "site": "Free worksheets & games: t8v5mvfywd-ux.github.io"
+  }
+}

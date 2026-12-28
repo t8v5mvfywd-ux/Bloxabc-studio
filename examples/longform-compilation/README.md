@@ -199,3 +199,8 @@ python3 free_plates.py 11 16 --mode crop --y 0.5 --force --sheet   # 16:9 띠로
 ```
 
 이미 있는 플레이트는 `--force` 없이는 덮어쓰지 않습니다. `--sheet`는 편마다 2×2 확인용 `contact_epNN.png`를 만듭니다.
+
+### 합본 #4 Count 1 to 10 (`count_wide.json`)
+
+Count with Coco #1~#6(ep-13·18·32·35·36·37), 6챕터 2:06. 기획·하피 메모는 `docs/campaigns/longform-04-count-1to10.md`.
+`gen_plates.py all`에는 이 6편이 들어가지 않습니다(유료 AI는 편 번호를 직접 적을 때만).
