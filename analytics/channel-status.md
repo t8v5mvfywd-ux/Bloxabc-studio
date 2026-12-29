@@ -581,3 +581,44 @@
 - 12/31 `NEW vs OLD`(ep-53) — 새해 축.
 - **롱폼 #4 `Count 1 to 10 with Coco`** — 무료 플레이트·로컬 렌더 완료. 정건님 OK(아동용 설정 포함) 후 17:00 KST 공개·예약.
 - 대기: 유튜브 외부 링크 클릭·댓글 고정(정건 인증) · 캐릭터 기준 그림 선택 · 새해 챌린지 댓글 틱톡 앱 고정(정건) · 인스타 12/14 실패 예약 1건 정리 · 재고 쇼츠 12/11~18 첫 댓글 백필 계속.
+
+## 2026-12-30 (수) 예약 완료 — 하루 2편 · 총 6건 (유튜브 2 · 틱톡 2 · 인스타 2) · 저녁 Count with Coco #7 74초 스토리
+
+- **Ep 51** `Party Opposites for Toddlers! 📯 LOUD vs QUIET | Opposite Words #11 | BloxABC #shorts` — 유튜브 08:00 https://youtube.com/shorts/TORHKvueZ7g (재생목록 `Opposite Words` PLJMBifZ3hsiY, 시청자층 "아니요, 아동용이 아닙니다", "2026년 12월 30일 8:00 공개 설정" 확인) · 틱톡 12월 30일 오전 8:00 (GMT+9) Seoul https://www.tiktok.com/@bloxabc_kids/video/7724829363966872840 · 인스타 2026-12-30 8:00 예약(전체 공개·교차 게시 안 함). 배지 `Opposite #11`, CTA `Like & Follow / to get smarter! / Team Loud or Team Quiet? / Next: Opposite Words #12`. LOUD 📯 · QUIET 🤫 · LOUD → QUIET 🔁. `#lego` 태그 안 씀. **19.000s · 1080×1920 · 30fps · 570프레임 · -14.0 LUFS (TP -1.4dBFS)**.
+  - 제작: `work/d30a` + `work/shorts-vlib/short_template.py`; kf1 `--edit work/d29a/kf1.png`, kf2~4 `--edit work/d30a/kf1.png`, 클립 4개 `--image work/d30a/kf1~4.png`(4·5·5·5초), 믹스 `base_path=None` + QUIET 구간(9.0~14.0초) BGM 0.42배(섹션 게인 램프 0.4초). 나레이션 13줄(0.40 Loud! · 1.00 Quiet! · 1.80 Opposites! · 4.20 Loud! · 5.00 Honk, honk! · 6.60 So loud! · 9.20 Quiet! · 10.00 Shh... quiet, Coco. · 13.05 Tiptoe! · 14.20 Loud! · 14.90 Quiet! · 15.60 Loud! · 16.30 Quiet!).
+  - 검수: faster-whisper 일치("Loud. Quiet. Opposites. / Loud. Honk, honk. So loud. / Quiet. [Shh→Sure] Quiet, Coco. Tiptoe. / Loud. Quiet. Loud. Quiet."), 0.35초↑ 무음 없음(최대 0.03초), 스틸 10장 확인(`ep51-verify-sheet.jpg`).
+  - TTS·렌더 수정: ① "Toot, toot!"가 ASR에 "Choo! Choo!"로 잡혀 **"Honk, honk!"**(1.30s)로 교체 ② 세 번째 단어 `LOUD ↔ QUIET`의 ↔ 기호가 글꼴에 없어 □로 깨져 **`LOUD → QUIET`**(🔁)로 재렌더 ③ 'LOUD' SFX는 장난감 나팔·북 합성음으로 부드럽게 제한.
+  - 파일 `downloads/shorts-2026-12-30/roblox-english-ep51-loud-vs-quiet.mp4`(15.5MB) · 카피 `ep51-upload-copy.md`.
+- **Ep 52** `Count to 10 for Toddlers! 🎈 10 Balloons Story | 1-Minute Kids English | Count with Coco #7 #shorts` (98자) — 유튜브 19:30 https://youtube.com/shorts/-A6Kbxx47ms (재생목록 `Count with Coco` PLRvanP4d-gNw, 시청자층 "아니요, 아동용이 아닙니다", "2026년 12월 30일 19:30 공개 설정" 확인) · 틱톡 12월 30일 오후 7:30 (GMT+9) Seoul https://www.tiktok.com/@bloxabc_kids/video/7724837748766428424 · 인스타 2026-12-30 19:30 예약(전체 공개·교차 게시 안 함). 배지 `Count #7`, CTA `Like & Follow / to get smarter! / Team Red or Team Blue? / Next: Count with Coco #8`. 설명문에 사이트 링크 https://t8v5mvfywd-ux.github.io/ 포함. **74.000s · 1080×1920 · 30fps · 2220프레임 · -14.0 LUFS (TP -0.4dBFS)** — 미로테일식 5단계 스토리 쇼츠(레퍼런스 https://youtube.com/shorts/PlDnNwippyU · `docs/campaigns/story-longform-mirotale-template.md`).
+  - 5단계: ① 0:00~0:10 규칙 "We need ten balloons before the party starts!" (10 블록 + 코코, 빨간 풍선 1개) ② 0:10~0:25 Bobi가 빨간 풍선 1·2·3·4·5개를 의자에 묶음(kf3=1개·kf4=4개·kf5=5개) → 5번째 풍선이 코코 귀를 간질여 "One balloon tickles Coco! / Silly Coco!" ③ 0:25~0:48 Bibo가 파란 풍선 6·7·8·9·10을 묶다(kf6=5+1=6개·kf7=5+3=8개) 바람에 10번이 날아감(kf8=의자 9개+날아가는 파란 풍선 1개) → "Five and five make ten! How many more do we need?" 3·2·1 퀴즈 → "One more! Good job!"(Coco가 입에 문 파란 풍선, kf10) ④ 0:48~0:58 "Coco found it! Ready for the New Year?" 5,4,3,2,1 → "POP!" 천장 콘페티(kf11~12) ⑤ 0:58~1:14 빨강 5 + 파랑 5 = 10 풍선이 함께 떠오름(kf13~15) → "Ten balloons, ten smiles! Happy New Year, everyone!" + CTA
+  - 제작: 15클립(5×9·3·5·5·5·4·7초, 1080×1920 30fps 정규화)·나레이션 47줄(edge-tts en-US-AnaNeural -8%)·커스텀 `work/d30b/story_template.py`·믹스 `base_path=None`. 검수: faster-whisper 전 구간 일치("We need 10 balloons before the party starts. 10 balloons. Can you help us count? Red balloons and blue balloons? / Bobby(Bobi) ties them on the chair. One red balloon. / two three four four red balloons. / five red balloons. One balloon tickles Coco. Silly Coco. Now blue balloons. / Bibo(Ripple) ties them on. Six. / Seven. Eight. / Five red and three blue. / Nine. Ten. Whoosh. The wind took ten. Where did ten go? Five and five make ten. / How many more do we need? Three two one. One more. Good job. / Coco found it. Ready for the New Year? Five four three two / One. / Happy New Year. Ten balloons. Five red and five blue. Up, up, up. Ten balloons, ten smiles. / Yay! / Happy New Year, everyone."), 0.35초↑ 무음 없음(최대 0.10초), 스틸 41장+수정본 확인(`ep52-verify-sheet1~4.jpg`).
+  - 경량본 `ep52-ten-balloons-story-upload-23mb.mp4`(23.39MB, crf26, 평균 PSNR 44.3dB·최소 40.2dB) 3채널 공통. 원본 `roblox-english-ep52-ten-balloons-story.mp4`(60.4MB) · 카피 `ep52-upload-copy.md`.
+  - 레퍼런스: kf1 `--edit work/d30a/kf1.png`, kf2~15 `--edit work/d30b/kf1.png`, 클립 15개 `--image work/d30b/kf1~15.png`.
+  - 수정: ① 카운트업 구간의 큰 숫자 오버레이(2·3·4·6·7·8·9·10)가 스틸의 실제 풍선 수(4·6·8·9개)와 어긋나 보여 **일반 캡션(Two!~Ten!)으로 교체** ② 내가 그린 콘페티가 캡션 위에 겹쳐 'Happy New Year!'가 가려져 **콘페티를 캡션 아래 레이어로 이동 후 재렌더**. kf13은 빨강 5 + 파랑 5 확인.
+  - TTS 검증: 47줄 ASR 확인. "Toot" 대신 "Honk" 등 ASR 확인 단어만 사용, "Two"→"Chew", "Pop"→"Pa", "Nine"→"Night" 등 단음절 변형만.
+- **첫 댓글 시드(0→1)**: YouTube Ep49 `Team 🟠, Team 🟢 or Team 🟣? Comment an emoji! 👇🎨` · Ep50 `Did you guess it before 1? Comment 🐷 if you got it! 👇🎁` / TikTok Ep50(7724474216380222728) `Did you guess before 1? Comment 🐷 if you got it! 👇❤️` · Ep49(7724460557201444114) `Team 🟠, Team 🟢 or Team 🟣? 👇❤️`.
+- **재고 백필(YouTube, 0→1)**: Ep1 `Big 🐘 or small 🐭? Comment an emoji! 👇🍎` · Ep3 `Up 🎈 or down ⬇️? Comment an emoji! 👇` · Ep5 `Fast 🐇 or slow 🐢? Comment an emoji! 👇` · Ep12 `Did you guess before 1? Comment 🎁 if you got it! 👇`.
+- **업로드 메모**: 유튜브 Ep51(15.5MB) 업로드 약 9분, Ep52(23.4MB) 약 25분(틱톡·인스타 병행으로 약 3%/분) → 처리 완료 후 예약. 틱톡 Ep51 즉시 완료·Ep52 99%에서 약 3분 정체 후 완료. 인스타 Ep51 1회 성공·Ep52 86%→95%→5% 재시작 1회 후 완료. 업로드 도중 브라우저 세션 1회 재시작(로그인 유지). 인스타 예약됨 목록 ep51 8:00 · ep52 7:30 확인.
+- **저장소**: `chore(daily): 2026-12-30 ep-51 & ep-52(story) scheduled` push (queue.json ep-51·ep-52 `scheduled`+links, analytics/channel-status.md).
+
+### 전날(12/29) 반응 (12/30 06:30~07:30 KST 확인)
+
+- **틱톡**: Ep50 Mystery Box #5 스토리(74초, 공개 ≈11.5시간) **236회 · ♥2 · 댓글 0→시드 1** · Ep49 MIX COLORS **177회 · ♥2 · 댓글 0→시드 1**. Ep48 158(♥1) · Ep47 155(♥2) · Ep46 197(♥3) · 롱폼 #3 135(♥2) · Ep45 314(♥5) · Ep37 1,238(♥6) · Ep44 131(♥2) · Ep43 53(♥1). 계정 **팔로워 32 · 좋아요 127**. 최근 7일: 동영상 조회 9.6K(-4K, -29.5%) · 프로필 91(+8, 9.6%) · 좋아요 69(+5, 7.8%) · 댓글 5(+3, 150%) · 공유 4(-2, -33.3%) · 예상 리워드 $0.00.
+- **유튜브**: Ep50 **2회**(게시 11시간·평균 조회율 48%·♥0) · Ep49 4회 · Ep48 135회 · Ep47 13회 · Ep46 39회 · **Ep33 1,016회** 최고 · 롱폼 #3 1회(댓글 1) · 롱폼 #2 2회(댓글 1) · 롱폼 #1 7회. **총 구독자 1명** · 28일 조회 1.3천 · 시청 시간 2.6시간 · 48시간 조회 205 · 월간 시청자 335 · 유입 직접/알 수 없음 60%·채널 페이지 40%.
+- **인스타**: Ep49 조회 **155**·도달 107·평균 9초·시청 15분 55초·팔로우 1 / Ep50 스토리 조회 **11**·도달 9·평균 7초·시청 1분 8초. Ep48 6(4·2초) · Ep47 139(103·12초) · Ep46 16(13) · Ep45 144(110·♥1) · Ep44 14(11) · Ep43 54(46) · Ep42 34(31). 팔로워 1. (인스타 12/14 `J is for Juice` 게시 실패 건은 정리 안 됨.)
+- → 74초 스토리는 틱톡 236회(전날 156 → 236)로 계속 상승, 인스타는 짧은 편 155 vs 스토리 11로 격차 지속. 유튜브는 Ep50 2회지만 평균 조회율 48%로 스토리 1분 시청 유지가 강함.
+- **외부 반응**: TikTok Studio 최근 댓글에 새 외부 댓글 없음(채널 자체 시드 댓글만). `kidstoonworld75` 신규 댓글 없음.
+
+### 오늘 영상에 반영한 개선점
+
+1. **ep-51(08:00)** — `Opposite Words #11` LOUD vs QUIET. 'LOUD' SFX는 장난감 나팔·북 합성음으로 부드럽게(아이 귀 보호), 'QUIET' 구간(9~14초)은 BGM 0.42배·작은 숨소리·발소리만으로 음향 대비. CTA 투표 문구는 글자만.
+2. **ep-52(19:30)** — 74초 5단계 스토리 `Count with Coco #7`. 빨강 5 + 파랑 5 = 10 풍선, 바람에 1개 날아가 9개 → "Five and five make ten! How many more do we need?" 3·2·1 퀴즈 → "One more!" → Coco가 찾아 10개 → 5→1 카운트다운 → POP → 10개 풍선 상승. 스틸 개수(1·4·5 / 6·8 / 9+1·10개) 직접 세어 검증.
+3. **댓글/백필** — 12/29 공개분 4건(유튜브 2·틱톡 2) 댓글 0→1, 재고 쇼츠 Ep1·3·5·12 백필.
+
+### 다음 추천 편성 (2026-12-31~)
+
+- 12/31(목) 08:00 `New Year Opposites for Toddlers! 📅 NEW vs OLD | Opposite Words #12`(ep-53 ready) / 19:30 `New Year Countdown Story for Toddlers! 🎆 10 to 1 | Count with Coco #8`(ep-54 ready — 5단계 74초 확장).
+- 1/1(금) 08:00 `Learn Colors for Toddlers! 🌅 NEW YEAR SUNRISE | Colors #6`(ep-55) / 19:30 `New Year Phonics for Toddlers! 🎩 H is for Hug Story | Phonics #13`(ep-56).
+- 1/2(토) 08:00 `Toddler English Words! 🫧 Coco Chases Bubbles | Coco's Weekend #7`(ep-57, Coco's Silly Weekend) / 19:30 `Guess the Animal Story for Toddlers! 🎁 Blue Dotted Box | Mystery Box #6`(ep-58).
+- **롱폼 #4 `Count 1 to 10 with Coco`** — 무료 플레이트·로컬 렌더 완료. 정건님 OK(아동용 설정 포함) 후 17:00 KST 공개·예약.
+- 대기: 유튜브 외부 링크 클릭·댓글 고정(정건 인증) · 캐릭터 기준 그림 선택 · 새해 챌린지 댓글 틱톡 앱 고정(정건) · 인스타 12/14 실패 예약 1건 정리 · 재고 쇼츠 12/11~18 첫 댓글 백필 계속 · YouTube Studio `size test` 처리 중단 업로드 정리.

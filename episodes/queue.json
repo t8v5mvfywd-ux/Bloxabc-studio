@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T08:00:00+09:00",
+  "updated_at": "2026-12-30T07:30:00+09:00",
   "updated_by": "hapi",
   "brand": {
     "channel": "BloxABC",
@@ -4708,7 +4708,7 @@
         "tiktok": "08:00",
         "instagram": "08:00"
       },
-      "status": "ready",
+      "status": "scheduled",
       "date": "2026-12-30",
       "hook": "Badge `Opposite #11` + split screen: Bibo blowing a party horn with big sound waves / Coco asleep on a cushion with tiny Zzz. 「Loud! Quiet! Opposites!」",
       "scenes": [
@@ -4798,7 +4798,12 @@
       "cta": "Like & Follow to get smarter! 🧠 · Team Loud or Team Quiet? Comment below! 👇 · Next: Opposite Words #12",
       "notes": "[카피] 설명문: Loud or quiet? Get ready for the New Year party with Bibo, Bobi and Coco 📯🤫 / 해시태그: #shorts #opposites #newyear #englishforkids #kidsvideo #엄마표영어 #유아영어 / 틱톡 첫 댓글: Team 📯 or Team 🤫? Loud or quiet? 👇❤️ · ep-47(Opposite Words #10) CTA 'Next: Opposite Words #11'을 잇는 편, 구조·타이밍 같음. 새해 파티 준비(종이 장식·파티 나팔) 소재로 새해 축 시작. 'LOUD' 장면 효과음은 크게 들리는 느낌만 주고 실제 음량은 -14 LUFS 기준을 넘지 않게(아이 귀 보호, 놀라지 않게). 'Quiet' 구간은 BGM도 살짝 줄이면 대비가 살아남. · 12/24 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 하루 2편(08:00·19:30 3채널 공통) 편성 유지 — 12/20 개편 후 하피가 13:30을 쓰지 않음. 12/24 하피 추천대로 12/26 이후 크리스마스 소재 정리, 겨울·새해 축. 12/21 주간 리포트대로 수수께끼·카운트다운 형식은 뺌. 캐릭터 v1: visual은 engine/characters.py still_prompt(scene, cast=등장 캐릭터)로 생성. #lego 태그 안 씀. · 12/28 듀엣 카피: 제목 앞을 'Party Opposites for Toddlers!'로(ep-47 'Winter Opposites for Toddlers!'처럼 검색어+대상 먼저). 대본·장면은 그대로. · 12/30 듀엣 카피: CTA 투표 문구의 이모지를 글자로 바꿈(배지 글꼴이 이모지를 못 그려 하피가 ep-47·49·50에서 글자로 다시 렌더함). 대본·장면은 그대로.",
       "playlist": "Opposite Words",
-      "char_lock": "v1"
+      "char_lock": "v1",
+      "links": {
+        "youtube": "https://youtube.com/shorts/TORHKvueZ7g",
+        "tiktok": "https://www.tiktok.com/@bloxabc_kids/video/7724829363966872840",
+        "instagram": "scheduled 2026-12-30 08:00 KST"
+      }
     },
     {
       "id": "ep-52",
@@ -4810,7 +4815,7 @@
         "tiktok": "19:30",
         "instagram": "19:30"
       },
-      "status": "ready",
+      "status": "scheduled",
       "date": "2026-12-30",
       "hook": "Badge `Count #7` + Blox House with New Year party streamers, one big glossy 10 block, Coco on top holding a balloon string. 「Ten balloons! Count with us!」",
       "scenes": [
@@ -4880,7 +4885,12 @@
       "cta": "Like & Follow to get smarter! 🧠 · Can you count to ten? Comment 10! 👇 · Next: Count with Coco #8",
       "notes": "[카피] 설명문: Five red and five blue! Count 10 party balloons with Bibo, Bobi and Coco 🎈🎉 / 해시태그: #shorts #counting #numbersforkids #newyear #englishforkids #엄마표영어 #유아영어 #kidslearning / 틱톡 첫 댓글: Team 🔴 or Team 🔵? Can you count to 10? 👇❤️ · ep-37(Count #6) CTA 'Count 1 to 10 again!'을 잇는 편 — Count가 틱톡 최강 축(Ep32 2,123회, 12/24 하피 기록)이라 1~10 다시 세기를 새해 파티 풍선으로. 구조·타이밍 Ep 37 그대로(5개 + 5개, 세기는 +20% TTS로 각 장면 컷 전 종료). 스틸 프롬프트에 'exactly five … in a single neat row'(하피 12/20·24 메모: 개수 어긋나면 재생성). 'Number Blocks' 표현 안 씀. 카운트다운(10→1) 형식은 12/21 주간 리포트대로 쓰지 않음. 'Happy New Year!'는 17.2초 CTA 전에 끝나야 함. · 12/24 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 하루 2편(08:00·19:30 3채널 공통) 편성 유지 — 12/20 개편 후 하피가 13:30을 쓰지 않음. 12/24 하피 추천대로 12/26 이후 크리스마스 소재 정리, 겨울·새해 축. 12/21 주간 리포트대로 수수께끼·카운트다운 형식은 뺌. 캐릭터 v1: visual은 engine/characters.py still_prompt(scene, cast=등장 캐릭터)로 생성. #lego 태그 안 씀. · 12/28 듀엣 카피: 제목 앞에 검색어 'Count to 10 for Toddlers!'(틱톡 최강 축 Count: Ep37 1,238회 — 숫자만 있는 제목보다 검색어 먼저). 대본·장면은 그대로.",
       "playlist": "Count with Coco",
-      "char_lock": "v1"
+      "char_lock": "v1",
+      "links": {
+        "youtube": "https://youtube.com/shorts/-A6Kbxx47ms",
+        "tiktok": "https://www.tiktok.com/@bloxabc_kids/video/7724837748766428424",
+        "instagram": "scheduled 2026-12-30 19:30 KST"
+      }
     },
     {
       "id": "ep-53",
