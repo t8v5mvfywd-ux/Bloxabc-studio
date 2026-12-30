@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T07:30:00+09:00",
+  "updated_at": "2026-12-31T07:30:00+09:00",
   "updated_by": "hapi",
   "brand": {
     "channel": "BloxABC",
@@ -4902,7 +4902,7 @@
         "tiktok": "08:00",
         "instagram": "08:00"
       },
-      "status": "ready",
+      "status": "scheduled",
       "date": "2026-12-31",
       "hook": "Badge `Opposite #12` + split screen: a worn, crumpled old wall calendar / a shiny new wall calendar with a gold star, Coco peeking. 「New! Old! Opposites!」",
       "scenes": [
@@ -4992,7 +4992,12 @@
       "cta": "Like & Follow to get smarter! 🧠 · Team New or Team Old? Comment below! 👇 · Next: Opposite Words #13",
       "notes": "[카피] 설명문: New or old? Bibo, Bobi and Coco hang a brand-new calendar for the New Year! 📅✨ / 해시태그: #shorts #opposites #newyear #englishforkids #kidsvideo #엄마표영어 #유아영어 / 틱톡 첫 댓글: Team ✨ or Team 📜? New or old? 👇❤️ · ep-51(Opposite Words #11) CTA 'Next: Opposite Words #12'를 잇는 편. 12/31 아침, 새 달력을 거는 새해 준비 소재. 구조·타이밍 Ep 28·38·47 그대로(분할 훅 → A → B → 4연타). 달력에는 글자·숫자를 크게 보이지 않게(AI 글자 깨짐 방지, 금별 스티커로 구분). · 12/27 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 하루 2편(08:00·19:30 3채널 공통). 캐릭터 v1: visual은 engine/characters.py still_prompt(scene, cast=등장 캐릭터)로 생성. #lego 태그 안 씀. · 12/30 듀엣 카피: CTA 투표 문구의 이모지를 글자로 바꿈(배지 글꼴이 이모지를 못 그려 하피가 ep-47·49·50에서 글자로 다시 렌더함). 대본·장면은 그대로.",
       "playlist": "Opposite Words",
-      "char_lock": "v1"
+      "char_lock": "v1",
+      "links": {
+        "youtube": "https://youtube.com/shorts/kH98TtbBK4A",
+        "tiktok": "https://www.tiktok.com/@bloxabc_kids/video/7725202575980547380",
+        "instagram": "scheduled 2026-12-31 08:00 KST"
+      }
     },
     {
       "id": "ep-54",
@@ -5004,7 +5009,7 @@
         "tiktok": "19:30",
         "instagram": "19:30"
       },
-      "status": "ready",
+      "status": "scheduled",
       "date": "2026-12-31",
       "hook": "Badge `Count #8` + Blox House window at night with soft snow, ten glowing number blocks 10 to 1 in a row, Coco in a tiny party hat. 「Ten to one! Happy New Year!」",
       "scenes": [
@@ -5066,7 +5071,12 @@
       "cta": "Like & Follow to get smarter! 🧠 · Can you count down from ten? Comment below! 👇 · Next: Count with Coco #9",
       "notes": "[카피] 설명문: Ten, nine, eight... Happy New Year! Count down from 10 with Bibo, Bobi and Coco 🎆🔢 / 해시태그: #shorts #counting #newyear #numbersforkids #englishforkids #엄마표영어 #유아영어 / 틱톡 첫 댓글: Team 🎆 or Team 🎉? Can you count down from 10? 👇❤️ · ep-52(Count #7) CTA 'Next: Count with Coco #8'을 잇는 편. 12/31 저녁. 하피 12/27 추천('19:30은 새해 스토리, 카운트다운 10→1 변주')대로 거꾸로 세기 — 12/21 주간 리포트의 카운트다운 제외보다 최신 추천을 따름. Count가 틱톡 최강 축(Ep37 Count #6 1,177회). 불꽃은 창밖에 부드럽게만(큰 소리·번쩍임 없이). 세기 다섯 개씩 +20% TTS로 각 컷 전 종료. · [저녁 스토리] 12/26 정건 확정('적어도 1분 이상')에 따라 하피가 19:30 편을 65~90초 스토리(미로테일 5단계)로 늘림 — 아래 19초 장면은 그 뼈대이고, 5단계 제안: ① 0:00~0:10 규칙 1줄 'When Coco lights all ten blocks, the New Year comes!' ② 0:10~0:25 10·9·8 — 블록마다 겨울 사물 하나(스노글로브·장갑·핫초코) ③ 0:25~0:48 7·6·5·4 — 코코가 4에서 미끄러져 7로 돌아가는 실수 1회 + 3초 퀴즈 'What comes after four?' → 'Three!' ④ 0:48~0:58 'Ready? Three, two, one!' ⑤ 0:58~1:14 창밖 불꽃·'Happy New Year!' → 코코가 파티 모자 쓴 채 1 블록 위에서 잠드는 여운 + CTA. · 12/27 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 하루 2편(08:00·19:30 3채널 공통). 캐릭터 v1: visual은 engine/characters.py still_prompt(scene, cast=등장 캐릭터)로 생성. #lego 태그 안 씀. · 12/28 듀엣 카피: 제목 앞에 검색어 'New Year Countdown for Toddlers!'(12/31 시즌 검색어). 대본·장면은 그대로. · [이벤트 12/28] 틱톡 첫 댓글은 새해 1~10 챌린지 고정 댓글로 바꿔 달고 고정(문구·확인 사항: docs/campaigns/new-year-count-challenge.md 0절). · 12/29 듀엣 카피: 19:30 74초 스토리 편이라 하피의 저녁 편 제목(ep-46·48 'Story')처럼 'Story'를 넣음. 대본·장면은 그대로. · 12/30 듀엣 카피: CTA 투표 문구의 이모지를 글자로 바꿈(배지 글꼴이 이모지를 못 그려 하피가 ep-47·49·50에서 글자로 다시 렌더함). 대본·장면은 그대로.",
       "playlist": "Count with Coco",
-      "char_lock": "v1"
+      "char_lock": "v1",
+      "links": {
+        "youtube": "https://youtube.com/shorts/N8gRTRpPWL4",
+        "tiktok": "https://www.tiktok.com/@bloxabc_kids/video/7725214396087127303",
+        "instagram": "scheduled 2026-12-31 19:30 KST"
+      }
     },
     {
       "id": "ep-55",
