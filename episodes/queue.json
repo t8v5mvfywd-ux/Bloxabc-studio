@@ -5088,7 +5088,7 @@
         "tiktok": "08:00",
         "instagram": "08:00"
       },
-      "status": "ready",
+      "status": "scheduled",
       "date": "2027-01-01",
       "hook": "Badge `Colors #6` + Blox Park hilltop before sunrise: dark blue sky, a pink glow and a light blue edge, Coco on a blanket. 「Dark blue! Pink! Light blue!」",
       "scenes": [
@@ -5162,7 +5162,12 @@
       "cta": "Like & Follow to get smarter! 🧠 · Team Dark Blue, Team Pink or Team Light Blue? Comment below! 👇 · Next: Colors #7",
       "notes": "[카피] 설명문: Dark blue, pink, light blue! Watch the New Year sunrise colors with Bibo, Bobi and Coco 🌅 / 해시태그: #shorts #colors #colorsforkids #newyear #englishforkids #엄마표영어 #유아영어 / 틱톡 첫 댓글: Team 🔵, Team 🩷 or Team 🩵? 👇❤️ · ep-49(Colors #5) CTA 'Next: Colors #6'을 잇는 편. 1/1 아침 해돋이 소재. Colors가 유튜브 최강 축(Ep33 1,016회)이라 08:00. 분홍은 12/14 틱톡 전용 편에만 나와 유튜브·인스타에는 처음. dark/light 대비로 한 단계 올림. 밤하늘은 어둡지 않게 별로 밝힘. · 12/27 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 하루 2편(08:00·19:30 3채널 공통). 캐릭터 v1: visual은 engine/characters.py still_prompt(scene, cast=등장 캐릭터)로 생성. #lego 태그 안 씀. · 12/29 듀엣 카피: CTA를 이모지 투표형으로(틱톡 댓글 7일 4건 +3, 모두 투표형 첫 댓글에서). 배지 글꼴이 이모지를 못 그려 색 이름은 글자로. 순서도 다른 편처럼 Like & Follow 먼저.",
       "playlist": "Colors",
-      "char_lock": "v1"
+      "char_lock": "v1",
+      "links": {
+        "youtube": "https://youtube.com/shorts/Fh5Yo2ksWvk",
+        "tiktok": "scheduled 2027-01-01 08:00 KST",
+        "instagram": "scheduled 2027-01-01 08:00 KST"
+      }
     },
     {
       "id": "ep-56",
@@ -5174,7 +5179,7 @@
         "tiktok": "19:30",
         "instagram": "19:30"
       },
-      "status": "ready",
+      "status": "scheduled",
       "date": "2027-01-01",
       "hook": "Badge `Phonics #13` + three big speckled eggs, each lettered H, on the rug among party streamers. 「H! H! H! New Year eggs!」",
       "scenes": [
@@ -5268,7 +5273,12 @@
       "cta": "Like & Follow to get smarter! 🧠 · Team Hat, Team Horn or Team Hug? Comment below! 👇 · Next: Phonics #14",
       "notes": "[카피] 설명문: H, H, H! Hat, horn and a big New Year hug from the phonics eggs 🥚🎩📯🤗 / 해시태그: #shorts #phonics #alphabet #abc #newyear #englishforkids #엄마표영어 #유아영어 / 틱톡 첫 댓글: Team 🎩, Team 📯 or Team 🤗? 👇❤️ · ep-48(Phonics #12, N) CTA 'Next: Phonics #13'을 잇는 편, '한 글자 세 단어' 구조. 1/1 저녁 새해 편. 'H'는 en-US TTS로 'aitch' — ASR에서 흔들리면 'Letter H!'로. 파티 나팔은 부드러운 소리만. 마지막 'Happy New Year!'는 17.2초 CTA 전에 끝나야 함. · [저녁 스토리] 12/26 정건 확정('적어도 1분 이상')에 따라 하피가 19:30 편을 65~90초 스토리(미로테일 5단계)로 늘림 — 아래 19초 장면은 그 뼈대이고, 5단계 제안: ① 0:00~0:10 규칙 1줄 'Three H-eggs hide New Year surprises! Open them all before the party starts!' ② 0:10~0:25 첫 알 → HAT 코코 머리에 착지 ③ 0:25~0:48 두 번째 알 → HORN, 코코가 나팔을 불다 모자가 날아가는 실수 1회 + 3초 퀴즈 'Which word starts with H — Hat or Cat?' → 'Hat!' ④ 0:48~0:58 세 번째 큰 알 들썩 'Ready? Five, four, three, two, one!' ⑤ 0:58~1:14 하트가 터지며 HUG → 'H is for hat, horn and hug!' + 코코가 모자를 Bibo에게 씌워 주는 여운 + CTA. · 12/27 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 하루 2편(08:00·19:30 3채널 공통). 캐릭터 v1: visual은 engine/characters.py still_prompt(scene, cast=등장 캐릭터)로 생성. #lego 태그 안 씀. · 12/29 듀엣 카피: 19:30 74초 스토리 편이라 하피의 저녁 편 제목(ep-46·48 'Story')처럼 'Story'를 넣음. 대본·장면은 그대로. · 12/30 듀엣 카피: CTA 투표 문구의 이모지를 글자로 바꿈(배지 글꼴이 이모지를 못 그려 하피가 ep-47·49·50에서 글자로 다시 렌더함). 대본·장면은 그대로.",
       "playlist": "Phonics Egg",
-      "char_lock": "v1"
+      "char_lock": "v1",
+      "links": {
+        "youtube": "https://youtube.com/shorts/x-4kvvf5VhI",
+        "tiktok": "scheduled 2027-01-01 19:30 KST",
+        "instagram": "scheduled 2027-01-01 19:30 KST"
+      }
     },
     {
       "id": "ep-57",
