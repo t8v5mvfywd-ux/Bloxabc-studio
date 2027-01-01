@@ -5290,7 +5290,7 @@
         "tiktok": "08:00",
         "instagram": "08:00"
       },
-      "status": "ready",
+      "status": "scheduled",
       "date": "2027-01-02",
       "hook": "Badge `Coco's Weekend #7` + Bobi blowing big soap bubbles in Blox House, Coco leaping to catch one. 「Bubbles! Catch them, Coco!」",
       "scenes": [
@@ -5360,7 +5360,12 @@
       "cta": "Like & Follow to get smarter! 🧠 · Team Bubble, Team Pop or Team Hat? Comment below! 👇 · Next: Coco's Weekend #8",
       "notes": "[카피] 설명문: Silly Coco chases bubbles... and gets a foam hat! 🫧🐶 / 해시태그: #shorts #bubbles #englishforkids #kidsvideo #엄마표영어 #유아영어 #kidslearning / 틱톡 첫 댓글: Team 🫧, Team 💥 or Team 🎩? 👇❤️ · ep-45 CTA 'Next: Coco's Weekend #7'을 잇는 편, 1/2(토) 주말 아침. 하피 메모대로 '한 사물 = 한 단어' 자막(BUBBLE · POP · FOAM HAT)과 Coco 개그 3연속. 비눗방울은 눈·입에 들어가지 않게, 터질 때는 반짝이만. 'Bubble!' 단독이 ASR에서 흔들리면 'A bubble!'로. · 12/27 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 하루 2편(08:00·19:30 3채널 공통). 캐릭터 v1: visual은 engine/characters.py still_prompt(scene, cast=등장 캐릭터)로 생성. #lego 태그 안 씀. · 12/28 듀엣 카피: 제목을 하피의 Coco 주말 편 형식('Toddler English for Winter 🧣 … | Coco's Weekend #6', 틱톡 297회)에 맞추고 배지와 같은 'Coco's Weekend #7' 표기. 대본·장면은 그대로. · 12/30 듀엣 카피: CTA 투표 문구의 이모지를 글자로 바꿈(배지 글꼴이 이모지를 못 그려 하피가 ep-47·49·50에서 글자로 다시 렌더함). 대본·장면은 그대로.",
       "playlist": "Coco's Silly Weekend",
-      "char_lock": "v1"
+      "char_lock": "v1",
+      "links": {
+        "youtube": "https://youtube.com/shorts/GKllGBJsAb0",
+        "tiktok": "https://www.tiktok.com/@bloxabc_kids/video/7725946045728836882",
+        "instagram": "scheduled 2027-01-02 08:00 KST"
+      }
     },
     {
       "id": "ep-58",
@@ -5372,7 +5377,7 @@
         "tiktok": "19:30",
         "instagram": "19:30"
       },
-      "status": "ready",
+      "status": "scheduled",
       "date": "2027-01-02",
       "hook": "Badge `Mystery Box #6` + Coco nudging a big blue box with yellow dots and a red bow in Blox House. 「What's in the box?」",
       "scenes": [
@@ -5446,7 +5451,12 @@
       "cta": "Like & Follow to get smarter! 🧠 · Team Dog or Team Coco? Comment below! 👇 · Next: Mystery Box #7",
       "notes": "[카피] 설명문: Woof, woof! What's in the box? Coco finds a new friend! 🎁🐶 / 해시태그: #shorts #guessinggame #animals #englishforkids #kidslearning #엄마표영어 #유아영어 / 틱톡 첫 댓글: Did you guess before 1? Comment 🐶 if you got it! 👇❤️ · ep-50(Mystery Box #5, 돼지) CTA 'Next: Mystery Box #6'을 잇는 편, 구조·타이밍 같음. 사이트 games/mystery-box.html Box #6 = 강아지(dog, 'Woof, woof!', 담당 Coco)와 맞춤 — 그래서 훅에서 Coco가 상자를 밂. 새 강아지는 갈색 몸·파란 목걸이로 Coco(크림 몸·노란 귀·빨간 목걸이)와 확실히 다르게. 사이트 Box는 6개까지라 #7부터는 사이트 언급 빼거나 사이트에 Box 7 추가 필요(듀엣 작업). · [저녁 스토리] 12/26 정건 확정('적어도 1분 이상')에 따라 하피가 19:30 편을 65~90초 스토리(미로테일 5단계)로 늘림 — 아래 19초 장면은 그 뼈대이고, 5단계 제안: ① 0:00~0:10 규칙 1줄 'Listen, look, and guess before the box opens!' ② 0:10~0:25 소리 힌트 'Woof, woof!' — 코코가 자기 소리인 줄 알고 따라 짖음 ③ 0:25~0:48 그림자 힌트(펄럭 귀·짧은 꼬리) + 코코가 상자를 열려다 리본에 감기는 실수 1회 + 3초 퀴즈 'Is it a cat or a dog?' ④ 0:48~0:58 'Ready? Five, four, three, two, one!' ⑤ 0:58~1:14 'It's a dog!' 새 친구와 코코가 같이 꼬리 흔들며 상자 안에서 잠드는 여운 + CTA. · 12/27 듀엣 작성(정건 규칙: 대본은 묻지 말고 작업). 하루 2편(08:00·19:30 3채널 공통). 캐릭터 v1: visual은 engine/characters.py still_prompt(scene, cast=등장 캐릭터)로 생성. #lego 태그 안 씀. · 12/29 듀엣 카피: 19:30 74초 스토리 편이라 'Story'를 넣고, 상자 이름('Blue Dotted Box')으로 ep-50과 제목이 겹치지 않게. 답(강아지)은 제목에 안 씀. 대본·장면은 그대로. · 12/30 듀엣 카피: CTA를 사이트 안내에서 투표형('Team Dog or Team Coco?')으로 — 하피가 ep-50을 'Team Pig or Team Coco?'로 바꾼 형식과 맞춤, 틱톡 댓글은 투표형에서 나옴. 사이트 링크는 설명문에 그대로 둠. 대본·장면은 그대로.",
       "playlist": "Mystery Box",
-      "char_lock": "v1"
+      "char_lock": "v1",
+      "links": {
+        "youtube": "https://youtube.com/shorts/wLFiZN8FssE",
+        "tiktok": "https://www.tiktok.com/@bloxabc_kids/video/7725962354399153416",
+        "instagram": "scheduled 2027-01-02 19:30 KST"
+      }
     },
     {
       "id": "ep-59",
